@@ -162,7 +162,8 @@
           "source": "Hindustan Times",
           "url": "https://www.hindustantimes.com/feeds/rss/opinion/rssfeed.xml"
         }
-      ]
+      ],
+      "maxAgeHours": 96
     },
     {
       "id": "scitech",
@@ -192,9 +193,14 @@
       "feeds": [
         {
           "source": "PIB (Govt of India)",
-          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+          "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+        },
+        {
+          "source": "PIB via Google News",
+          "url": "https://news.google.com/rss/search?q=site:pib.gov.in+when:3d&hl=en-IN&gl=IN&ceid=IN:en"
         }
-      ]
+      ],
+      "maxAgeHours": 72
     },
     {
       "id": "tourism",
@@ -213,7 +219,8 @@
           "source": "India Today",
           "url": "https://www.indiatoday.in/rss/1206551"
         }
-      ]
+      ],
+      "maxAgeHours": 168
     }
   ],
   "cities": [

@@ -64,6 +64,11 @@
   .save { width: 100%; margin-top: 16px; padding: 13px; border: 0; border-radius: 12px; background: var(--brand);
     color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
   .save:disabled { opacity: .5; }
+  .citypick { display: flex; align-items: center; gap: 10px; padding: 12px 4px 4px; font-size: 15px; }
+  .citypick select { flex: 1; font: inherit; font-size: 16px; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+  .meta .ev { background: var(--accent); color: #fff; border-radius: 6px; padding: 1px 7px; font-weight: 600; }
+  .cityhead { display: flex; justify-content: space-between; align-items: center; margin: 2px 4px 10px; color: var(--muted); font-size: 13.5px; }
+  .cityhead button { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; padding: 4px; }
 </style>
 </head>
 <body>
@@ -89,6 +94,7 @@
     <h3 id="sheetTitle">Choose your news</h3>
     <p class="hint">Pick the categories you want to see. You can change this any time with ⚙.</p>
     <div id="opts"></div>
+    <label class="citypick" for="citySel">Your city <select id="citySel"></select></label>
     <button class="save" id="saveBtn">Show my news</button>
   </div>
 </div>
@@ -109,7 +115,16 @@ const CATEGORIES = [
   { id: "entertainment", name: "Entertainment & Celebrity" },
   { id: "health", name: "Health & Fitness" },
   { id: "music", name: "Music" },
+  { id: "city", name: "My City" },
 ];
+const CITIES = [
+  { id: "delhi", name: "Delhi" }, { id: "mumbai", name: "Mumbai" }, { id: "bengaluru", name: "Bengaluru" },
+  { id: "chennai", name: "Chennai" }, { id: "kolkata", name: "Kolkata" }, { id: "pune", name: "Pune" },
+  { id: "hyderabad", name: "Hyderabad" }, { id: "shillong", name: "Shillong" },
+];
+const CITY_KEY = "ca-city";
+let city = null;
+try { city = localStorage.getItem(CITY_KEY); } catch {}
 const KEY = "ca-categories";
 let data = null, chosen = null, current = null;
 
@@ -142,22 +157,26 @@ function ago(iso) {
   return d + (d === 1 ? " day ago" : " days ago");
 }
 
+const cityName = () => (CITIES.find((c) => c.id === city) || {}).name || "";
 const active = () => chosen || CATEGORIES.map((c) => c.id);
 
 function renderTabs() {
   $("tabs").innerHTML = CATEGORIES.filter((c) => active().includes(c.id))
-    .map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.name)}</button>`).join("");
+    .map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.id === "city" && cityName() ? "My City: " + cityName() : c.name)}</button>`).join("");
 }
 
 function renderList() {
-  const items = (data && data.categories && data.categories[current]) || [];
+  const key = current === "city" ? "city-" + city : current;
+  const items = (data && data.categories && data.categories[key]) || [];
   const banner = data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "";
   if (!data) { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
-  if (!items.length) { $("list").innerHTML = banner + `<div class="empty">No headlines here yet. They update every 30 minutes — please check back soon.</div>`; return; }
+  if (current === "city" && !cityName()) { $("list").innerHTML = `<div class="empty">Choose your city to see what's new there.<br><br><button class="save" style="max-width:260px" onclick="openSheet()">Choose city</button></div>`; return; }
+  const head = current === "city" ? `<div class="cityhead"><span>Events and local news in ${esc(cityName())}</span><button onclick="openSheet()">Change city</button></div>` : "";
+  if (!items.length) { $("list").innerHTML = banner + head + `<div class="empty">No headlines here yet. They update every 30 minutes — please check back soon.</div>`; return; }
   const nameOf = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || "";
-  $("list").innerHTML = banner + items.map((i) => `
+  $("list").innerHTML = banner + head + items.map((i) => `
     <a class="card" href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">
-      <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${current === "flash" && i.category ? `<span class="tag">${esc(nameOf(i.category))}</span>` : ""}</div>
+      <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${current === "flash" && i.category ? `<span class="tag">${esc(nameOf(i.category))}</span>` : ""}${i.event ? `<span class="ev">Event</span>` : ""}</div>
       <h2>${esc(i.title)}</h2>
       ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
       <div class="read">Read on ${esc(i.source)} →</div>
@@ -189,6 +208,7 @@ function openSheet() {
   const sel = chosen || CATEGORIES.map((c) => c.id);
   $("opts").innerHTML = CATEGORIES.map((c) => `
     <label class="opt"><input type="checkbox" value="${c.id}" ${sel.includes(c.id) ? "checked" : ""}> ${esc(c.name)}</label>`).join("");
+  $("citySel").innerHTML = `<option value="">Choose…</option>` + CITIES.map((c) => `<option value="${c.id}" ${c.id === city ? "selected" : ""}>${esc(c.name)}</option>`).join("");
   document.body.classList.add("open");
   updateSave();
 }
@@ -199,6 +219,9 @@ $("opts").addEventListener("change", updateSave);
 $("saveBtn").addEventListener("click", () => {
   chosen = [...$("opts").querySelectorAll("input:checked")].map((i) => i.value);
   store(chosen);
+  city = $("citySel").value || null;
+  try { city ? localStorage.setItem(CITY_KEY, city) : localStorage.removeItem(CITY_KEY); } catch {}
+  if (city && chosen.includes("city") && current !== "city" && !chosen.includes(current)) current = "city";
   document.body.classList.remove("open");
   render();
   window.scrollTo(0, 0);

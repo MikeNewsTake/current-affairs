@@ -146,28 +146,72 @@
       ]
     },
     {
-      "id": "music",
-      "name": "Music",
+      "id": "editorials",
+      "name": "Editorials",
+      "flash": false,
       "feeds": [
         {
           "source": "The Hindu",
-          "url": "https://www.thehindu.com/entertainment/music/feeder/default.rss"
+          "url": "https://www.thehindu.com/opinion/editorial/feeder/default.rss"
         },
         {
-          "source": "Rolling Stone India",
-          "url": "https://rollingstoneindia.com/feed/"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/opinion/feeder/default.rss"
         },
         {
-          "source": "Billboard",
-          "url": "https://www.billboard.com/feed/"
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/feeds/rss/opinion/rssfeed.xml"
+        }
+      ]
+    },
+    {
+      "id": "scitech",
+      "name": "Science & Tech",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss"
         },
         {
-          "source": "Rolling Stone",
-          "url": "https://www.rollingstone.com/music/feed/"
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss"
         },
         {
-          "source": "NME",
-          "url": "https://www.nme.com/news/music/feed"
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206688"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+        }
+      ]
+    },
+    {
+      "id": "govt",
+      "name": "Govt Announcements",
+      "feeds": [
+        {
+          "source": "PIB (Govt of India)",
+          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"
+        }
+      ]
+    },
+    {
+      "id": "tourism",
+      "name": "Tourism",
+      "flash": false,
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/life-and-style/travel/feeder/default.rss"
+        },
+        {
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/feeds/rss/lifestyle/travel/rssfeed.xml"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206551"
         }
       ]
     }

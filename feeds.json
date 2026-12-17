@@ -10,10 +10,6 @@
           "url": "https://www.thehindu.com/news/national/feeder/default.rss"
         },
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/india/feed/"
-        },
-        {
           "source": "Hindustan Times",
           "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
         },
@@ -24,6 +20,10 @@
         {
           "source": "Frontline",
           "url": "https://frontline.thehindu.com/feeder/default.rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206578"
         }
       ]
     },
@@ -40,16 +40,16 @@
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
         },
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/world/feed/"
-        },
-        {
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/xml/rss/all.xml"
         },
         {
           "source": "Times of India",
           "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206577"
         }
       ]
     },
@@ -62,16 +62,16 @@
           "url": "https://www.thehindu.com/sport/feeder/default.rss"
         },
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/sports/feed/"
-        },
-        {
           "source": "BBC Sport",
           "url": "https://feeds.bbci.co.uk/sport/rss.xml"
         },
         {
           "source": "Times of India",
           "url": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206550"
         }
       ]
     },
@@ -84,16 +84,16 @@
           "url": "https://www.thehindu.com/business/feeder/default.rss"
         },
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/business/feed/"
-        },
-        {
           "source": "Hindustan Times",
           "url": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml"
         },
         {
           "source": "Times of India",
           "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206574"
         }
       ]
     },
@@ -106,16 +106,16 @@
           "url": "https://www.thehindu.com/entertainment/feeder/default.rss"
         },
         {
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/section/entertainment/feed/"
-        },
-        {
           "source": "Hindustan Times",
           "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml"
         },
         {
           "source": "Times of India",
           "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1837848"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:33:37.490Z",
+ "updated": "2026-12-17T11:34:56.716Z",
  "categories": {
   "national": [
    {
@@ -285,6 +285,13 @@
   ],
   "international": [
    {
+    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-17T11:22:57.000Z"
+   },
+   {
     "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -304,6 +311,13 @@
     "link": "https://timesofindia.indiatimes.com/world/uk/prince-harry-and-meghan-markles-archewell-charity-raised-just-over-2-million-but-spent-more-than-6-6-million-in-2025-records-2-55-million-deficit-as-donations-plunge-from-13-million/articleshow/136818560.cms",
     "source": "Times of India",
     "date": "2026-12-17T11:03:17.000Z"
+   },
+   {
+    "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+    "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+    "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-17T10:59:20.000Z"
    },
    {
     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
@@ -549,20 +563,6 @@
     "link": "https://www.indiatoday.in/world/us-news/story/los-angeles-homelessness-crisis-indian-origin-nithya-raman-proposes-city-department-itspc-3063150-2026-12-17?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-17T09:22:11.000Z"
-   },
-   {
-    "title": "High-speed chase uncovers $200m in stolen Nvidia chips",
-    "summary": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T09:20:46.000Z"
-   },
-   {
-    "title": "With time running out, UN fails to agree on successor to Antonio Guterres for the 11th time",
-    "summary": "The council's 15 members could try again, but its last day of business is Friday (December 18, 2026) before the Christmas and New Year's break",
-    "link": "https://www.thehindu.com/news/international/with-time-running-out-un-fails-to-agree-on-successor-to-antonio-guterres-for-the-11th-time/article71826054.ece",
-    "source": "The Hindu",
-    "date": "2026-12-17T09:16:57.000Z"
    }
   ],
   "sports": [
@@ -3751,6 +3751,14 @@
     "category": "national"
    },
    {
+    "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-17T11:22:57.000Z",
+    "category": "international"
+   },
+   {
     "title": "Sara Duterte ousted as Philippines Vice-President and banned from politics",
     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
@@ -3781,14 +3789,6 @@
     "source": "India Today",
     "date": "2026-12-17T11:12:02.000Z",
     "category": "sports"
-   },
-   {
-    "title": "Prime Minister Modi meets Ukrainian President Zelenskyy in Brussels to discuss peace and regional stability",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/video/prime-minister-modi-meets-ukrainian-president-zelenskyy-in-brussels-ytvd-3063356-2026-12-17?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-17T11:12:00.000Z",
-    "category": "international"
    },
    {
     "title": "Dune 3 X reviews: A 'visual masterpiece' but Part Two was still better, say viewers",

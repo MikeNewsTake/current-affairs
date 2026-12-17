@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-17T12:43:56.179Z",
+ "updated": "2026-12-17T12:44:57.655Z",
  "categories": {
   "national": [
+   {
+    "title": "High-intensity explosion at Chinakuri pit in Asansol delays rescue efforts",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/video/high-intensity-explosion-at-chinakuri-number-3-pit-in-asansol-ytvd-3063451-2026-12-17?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-17T12:44:14.000Z"
+   },
    {
     "title": "Rescue at Chinakuri mine in Asansol in fifth day after 15 more bodies found",
     "summary": "",
@@ -274,13 +281,6 @@
     "link": "https://timesofindia.indiatimes.com/india/burnt-to-remove-all-data-mamata-seeks-court-intervention-in-kolkata-poll-office-fire/articleshow/136819327.cms",
     "source": "Times of India",
     "date": "2026-12-17T11:22:49.000Z"
-   },
-   {
-    "title": "SC Collegium recommends appointment of judges in seven High Courts",
-    "summary": "Collegium approves the proposal to appoint 15 advocates as judges of the Allahabad High Court",
-    "link": "https://www.thehindu.com/news/national/sc-collegium-recommends-appointment-of-judges-in-seven-high-courts/article71826832.ece",
-    "source": "The Hindu",
-    "date": "2026-12-17T11:22:25.000Z"
    }
   ],
   "international": [
@@ -292,25 +292,11 @@
     "date": "2026-12-17T12:34:37.000Z"
    },
    {
-    "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-    "summary": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T12:30:24.000Z"
-   },
-   {
     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
     "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-17T12:29:05.000Z"
-   },
-   {
-    "title": "‘Streets on fire’: Political violence grips Israel for another night",
-    "summary": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T12:27:16.000Z"
    },
    {
     "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
@@ -563,6 +549,20 @@
     "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
     "source": "Al Jazeera",
     "date": "2026-12-17T10:10:11.000Z"
+   },
+   {
+    "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+    "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-17T10:07:29.000Z"
+   },
+   {
+    "title": "Sara Duterte removed as Philippines vice-president after impeachment conviction over unexplained wealth",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/rest-of-world/sara-duterte-removed-as-philippines-vice-president-after-impeachment-conviction-over-unexplained-wealth/articleshow/136816903.cms",
+    "source": "Times of India",
+    "date": "2026-12-17T10:01:24.000Z"
    }
   ],
   "sports": [
@@ -1977,6 +1977,13 @@
     "date": "2026-12-17T12:38:11.000Z"
    },
    {
+    "title": "India’s sole island-dwelling cobra faces conservation challenges",
+    "summary": "The Andaman cobra is highly venomous, and on top of that is capable of spitting venom as a defence mechanism, raising the probability of people killing it out of fear",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/india-sole-island-dwelling-andaman-cobra-faces-conservation-challenges/article71711485.ece",
+    "source": "The Hindu",
+    "date": "2026-12-17T12:05:40.000Z"
+   },
+   {
     "title": "Hyderabad user tipped Rs 72053 on Instamart and another made Rs 10 order, reveals annual report",
     "summary": "",
     "link": "https://www.indiatoday.in/technology/news/story/hyderabad-user-tipped-rs-72053-on-instamart-and-another-made-rs-10-order-reveals-swiggy-annual-report-3063405-2026-12-17?utm_source=rss",
@@ -2241,13 +2248,6 @@
     "link": "https://www.thehindu.com/sci-tech/technology/australia-probes-criminal-links-to-cyberattacks-pm-albanese-urges-ai-safeguards/article71820828.ece",
     "source": "The Hindu",
     "date": "2026-12-16T05:01:30.000Z"
-   },
-   {
-    "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules, sources say",
-    "summary": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, the people ‌said",
-    "link": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
-    "source": "The Hindu",
-    "date": "2026-12-16T04:42:21.000Z"
    }
   ],
   "govt": [
@@ -2691,25 +2691,11 @@
     "event": true
    },
    {
-    "title": "Delhi mayor Pravesh Wahi defends Rs 871 crore litter picker project, says each machine costs Rs 14-15 lakh",
-    "summary": "Mayor Pravesh Wahi defended the MCD litter-picker project, saying machines cost around Rs 14-15 lakh each. The eight-year plan covered staffing, maintenance, batteries, charging, repairs, parts, monitoring, and costs…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-mayor-pravesh-wahi-defends-rs-871-crore-litter-picker-project-says-each-machine-costs-rs-14-15-lakh/articleshow/136821469.cms",
-    "source": "Times of India",
-    "date": "2026-12-17T12:28:25.000Z"
-   },
-   {
     "title": "Supreme Court bans construction in entire 100-year floodplain zone of Ganga, directs satellite surveillance",
     "summary": "The latest amendment removes the “construction free zone” wording and instead says that the banks of the Ganga and its tributaries and their floodplains shall be maintained to reduce pollution sources and pressures, and…",
     "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
     "source": "The Hindu",
     "date": "2026-12-17T12:20:54.000Z"
-   },
-   {
-    "title": "World Spirituality Summit 2026 day 2: Swami Ramdev calls for a return to Sanatan values and spiritual living; religious leaders emphasise unity and harmony",
-    "summary": "The second day of the World Spirituality Summit 2026 brought faith leaders together in Delhi to discuss peace. Spirituality speakers emphasized inner awareness, responsibility, yoga, and living Lord Ram’s ideals in…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/world-spirituality-summit-2026-day-2-swami-ramdev-calls-for-a-return-to-sanatan-values-and-spiritual-living-religious-leaders-emphasise-unity-and-harmony/articleshow/136821147.cms",
-    "source": "Times of India",
-    "date": "2026-12-17T12:20:45.000Z"
    },
    {
     "title": "Supreme Court says Delhi SIR notices seem ‘machine-generated’ and mechanically issued",
@@ -2864,6 +2850,20 @@
     "link": "https://timesofindia.indiatimes.com/city/delhi/minor-stabbed-over-scuffle-by-relative-3-held/articleshow/136802382.cms",
     "source": "Times of India",
     "date": "2026-12-17T00:24:00.000Z"
+   },
+   {
+    "title": "Waqf Board case: Court to hear arguments afresh after judge recuses",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/waqf-board-case-court-to-hear-arguments-afresh-after-judge-recuses/articleshow/136802313.cms",
+    "source": "Times of India",
+    "date": "2026-12-17T00:22:00.000Z"
+   },
+   {
+    "title": "Delivery agent stole bikes to buy drugs, held",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/delivery-agent-stole-bikes-to-buy-drugs-held/articleshow/136802323.cms",
+    "source": "Times of India",
+    "date": "2026-12-17T00:22:00.000Z"
    },
    {
     "title": "Delhi CM directs to form special task force to boost implementation of PM-UDAY scheme",
@@ -4434,6 +4434,14 @@
   ],
   "flash": [
    {
+    "title": "High-intensity explosion at Chinakuri pit in Asansol delays rescue efforts",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/video/high-intensity-explosion-at-chinakuri-number-3-pit-in-asansol-ytvd-3063451-2026-12-17?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-17T12:44:14.000Z",
+    "category": "national"
+   },
+   {
     "title": "Rescue at Chinakuri mine in Asansol in fifth day after 15 more bodies found",
     "summary": "",
     "link": "https://www.indiatoday.in/india/video/rescue-operation-at-chinakuri-mine-in-asansol-enters-fifth-day-ytvd-3063447-2026-12-17?utm_source=rss",
@@ -4466,19 +4474,11 @@
     "category": "international"
    },
    {
-    "title": "SC reserves order on whether practice in HC, SC counts towards civil judge exam",
-    "summary": "The applicant's counsel pointed out that the directions in the Bhumika Trust judgment specifically require candidates to submit a certificate establishing completion of a year of practice before district courts",
-    "link": "https://www.thehindu.com/news/national/sc-reserves-order-on-whether-practice-in-hc-sc-makes-you-eligible-for-civil-judge-exam/article71827022.ece",
-    "source": "The Hindu",
-    "date": "2026-12-17T12:32:17.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-    "summary": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-    "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-17T12:30:24.000Z",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-17T12:29:05.000Z",
     "category": "international"
    },
    {
@@ -4522,6 +4522,14 @@
     "category": "govt"
    },
    {
+    "title": "India’s sole island-dwelling cobra faces conservation challenges",
+    "summary": "The Andaman cobra is highly venomous, and on top of that is capable of spitting venom as a defence mechanism, raising the probability of people killing it out of fear",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/india-sole-island-dwelling-andaman-cobra-faces-conservation-challenges/article71711485.ece",
+    "source": "The Hindu",
+    "date": "2026-12-17T12:05:40.000Z",
+    "category": "scitech"
+   },
+   {
     "title": "Septicaemia killed more people than heart disease in Delhi hospitals: Govt report",
     "summary": "",
     "link": "https://www.indiatoday.in/health/story/septicaemia-caused-14444-deaths-in-delhi-in-2025-symptoms-causes-and-risks-of-sepsis-3063404-2026-12-17?utm_source=rss",
@@ -4536,14 +4544,6 @@
     "source": "The Hindu",
     "date": "2026-12-17T12:02:52.000Z",
     "category": "business"
-   },
-   {
-    "title": "Hyderabad user tipped Rs 72053 on Instamart and another made Rs 10 order, reveals annual report",
-    "summary": "",
-    "link": "https://www.indiatoday.in/technology/news/story/hyderabad-user-tipped-rs-72053-on-instamart-and-another-made-rs-10-order-reveals-swiggy-annual-report-3063405-2026-12-17?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-17T11:54:58.000Z",
-    "category": "scitech"
    },
    {
     "title": "Doctor shares 7 tips for reheating leftovers safely and suggests this 2-hour rule to follow for cooked food",

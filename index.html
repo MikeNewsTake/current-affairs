@@ -37,7 +37,7 @@
   main { max-width: 760px; margin: 0 auto; padding: 12px 12px 24px; }
   .card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
     padding: 14px 16px; margin-bottom: 10px; color: inherit; text-decoration: none; }
-  .card:active { transform: scale(.995); }
+  .cardlink:active { opacity: .85; }
   .meta { font-size: 12.5px; color: var(--muted); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
   .meta .src { color: var(--accent); font-weight: 600; }
   .meta .tag { background: var(--chip); border-radius: 6px; padding: 1px 7px; }
@@ -69,6 +69,12 @@
   .meta .ev { background: var(--accent); color: #fff; border-radius: 6px; padding: 1px 7px; font-weight: 600; }
   .cityhead { display: flex; justify-content: space-between; align-items: center; margin: 2px 4px 10px; color: var(--muted); font-size: 13.5px; }
   .cityhead button { border: 0; background: none; color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; padding: 4px; }
+  .cardlink { display: block; color: inherit; text-decoration: none; }
+  .actions { display: flex; align-items: center; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .actions .read { margin: 0; text-decoration: none; flex: 1; min-width: 140px; }
+  .act { border: 1px solid var(--line); background: none; color: var(--text); border-radius: 999px; padding: 6px 12px;
+    font: inherit; font-size: 13px; cursor: pointer; text-decoration: none; }
+  .act.on { color: var(--accent); border-color: var(--accent); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -114,8 +120,11 @@ const CATEGORIES = [
   { id: "business", name: "Business & Finance" },
   { id: "entertainment", name: "Entertainment & Celebrity" },
   { id: "health", name: "Health & Fitness" },
-  { id: "music", name: "Music" },
-  { id: "city", name: "My City" },
+  { id: "editorials", name: "Editorials" },
+  { id: "scitech", name: "Science & Tech" },
+  { id: "govt", name: "Govt Announcements" },
+  { id: "tourism", name: "Tourism" },
+  { id: "city", name: "Local News" },
 ];
 const CITIES = [
   { id: "delhi", name: "Delhi" }, { id: "mumbai", name: "Mumbai" }, { id: "bengaluru", name: "Bengaluru" },
@@ -125,6 +134,7 @@ const CITIES = [
 const CITY_KEY = "ca-city";
 let city = null;
 try { city = localStorage.getItem(CITY_KEY); } catch {}
+const SAVED_KEY = "ca-saved";
 const KEY = "ca-categories";
 let data = null, chosen = null, current = null;
 
@@ -134,8 +144,10 @@ const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 
 function load() {
   try {
-    const v = JSON.parse(localStorage.getItem(KEY));
-    if (!Array.isArray(v) || !v.length) return null;
+    let v = JSON.parse(localStorage.getItem(KEY));
+    if (!Array.isArray(v)) return null;
+    v = v.filter((id) => CATEGORIES.some((c) => c.id === id));
+    if (!v.length) return null;
     // Show categories added after this reader made their choice, once, so they notice them.
     const seen = JSON.parse(localStorage.getItem(KEY + "-seen") || "null") || ["flash", "national", "international", "sports", "business", "entertainment"];
     const fresh = CATEGORIES.map((c) => c.id).filter((id) => !seen.includes(id));
@@ -158,33 +170,62 @@ function ago(iso) {
 }
 
 const cityName = () => (CITIES.find((c) => c.id === city) || {}).name || "";
-const active = () => chosen || CATEGORIES.map((c) => c.id);
+function loadSaved() { try { const v = JSON.parse(localStorage.getItem(SAVED_KEY)); return Array.isArray(v) ? v : []; } catch { return []; } }
+let saved = loadSaved();
+function toggleSave(item) {
+  const i = saved.findIndex((s) => s.link === item.link);
+  if (i >= 0) saved.splice(i, 1); else saved.unshift({ ...item, savedAt: new Date().toISOString() });
+  saved = saved.slice(0, 300);
+  try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved)); } catch {}
+}
+const appUrl = () => location.origin + location.pathname;
+
+const active = () => (chosen || CATEGORIES.map((c) => c.id)).concat("saved");
 
 function renderTabs() {
-  $("tabs").innerHTML = CATEGORIES.filter((c) => active().includes(c.id))
-    .map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.id === "city" && cityName() ? "My City: " + cityName() : c.name)}</button>`).join("");
+  const tabs = CATEGORIES.filter((c) => active().includes(c.id)).concat({ id: "saved", name: `Saved (${saved.length})` });
+  $("tabs").innerHTML = tabs.map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.id === "city" && cityName() ? "Local News: " + cityName() : c.name)}</button>`).join("");
 }
 
+let shown = [];
 function renderList() {
-  const key = current === "city" ? "city-" + city : current;
-  const items = (data && data.categories && data.categories[key]) || [];
+  if (!data && current !== "saved") { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
   const banner = data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "";
-  if (!data) { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
-  if (current === "city" && !cityName()) { $("list").innerHTML = `<div class="empty">Choose your city to see what's new there.<br><br><button class="save" style="max-width:260px" onclick="openSheet()">Choose city</button></div>`; return; }
-  const head = current === "city" ? `<div class="cityhead"><span>Events and local news in ${esc(cityName())}</span><button onclick="openSheet()">Change city</button></div>` : "";
-  if (!items.length) { $("list").innerHTML = banner + head + `<div class="empty">No headlines here yet. They update every 30 minutes — please check back soon.</div>`; return; }
-  const nameOf = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || "";
-  $("list").innerHTML = banner + head + items.map((i) => `
-    <a class="card" href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">
-      <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${current === "flash" && i.category ? `<span class="tag">${esc(nameOf(i.category))}</span>` : ""}${i.event ? `<span class="ev">Event</span>` : ""}</div>
-      <h2>${esc(i.title)}</h2>
-      ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
-      <div class="read">Read on ${esc(i.source)} →</div>
-    </a>`).join("");
+  if (current === "city" && !cityName()) { $("list").innerHTML = `<div class="empty">Choose your city to see its local news.<br><br><button class="save" style="max-width:260px" onclick="openSheet()">Choose city</button></div>`; return; }
+  const head = current === "city" ? `<div class="cityhead"><span>Local news in ${esc(cityName())}</span><button onclick="openSheet()">Change city</button></div>` : "";
+  const key = current === "city" ? "city-" + city : current;
+  shown = current === "saved" ? saved : ((data && data.categories && data.categories[key]) || []);
+  if (!shown.length) {
+    $("list").innerHTML = banner + head + (current === "saved"
+      ? `<div class="empty">Nothing saved yet. Tap ☆ Save on any story to keep it here for revision.</div>`
+      : `<div class="empty">No headlines here yet. They update every 30 minutes — please check back soon.</div>`);
+    return;
+  }
+  const nameOf = (id) => (id && id.startsWith("city-") ? "Local News" : (CATEGORIES.find((c) => c.id === id) || {}).name || "");
+  const links = new Set(saved.map((s) => s.link));
+  $("list").innerHTML = banner + head + shown.map((i, n) => {
+    const url = esc(safeUrl(i.link));
+    const share = "https://wa.me/?text=" + encodeURIComponent(`${i.title}\n${i.link}\n\nvia ${APP_NAME}: ${appUrl()}`);
+    const tag = (current === "flash" || current === "saved") && i.category ? `<span class="tag">${esc(nameOf(i.category))}</span>` : "";
+    const on = links.has(i.link);
+    return `<article class="card">
+      <a class="cardlink" href="${url}" target="_blank" rel="noopener noreferrer">
+        <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${tag}${i.event ? `<span class="ev">Event</span>` : ""}</div>
+        <h2>${esc(i.title)}</h2>
+        ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
+      </a>
+      <div class="actions">
+        <a class="read" href="${url}" target="_blank" rel="noopener noreferrer">Read on ${esc(i.source)} →</a>
+        <button class="act${on ? " on" : ""}" data-n="${n}">${on ? "★ Saved" : "☆ Save"}</button>
+        <a class="act" href="${esc(share)}" target="_blank" rel="noopener noreferrer">Share</a>
+      </div>
+    </article>`;
+  }).join("");
 }
 
 function render() {
   if (!active().includes(current)) current = active()[0];
+  saved = loadSaved();
   renderTabs(); renderList();
   $("updated").textContent = data && data.updated ? "Updated " + ago(data.updated) : (data ? "" : "Loading…");
 }
@@ -225,6 +266,13 @@ $("saveBtn").addEventListener("click", () => {
   document.body.classList.remove("open");
   render();
   window.scrollTo(0, 0);
+});
+$("list").addEventListener("click", (e) => {
+  const b = e.target.closest("button[data-n]"); if (!b) return;
+  const item = shown[+b.dataset.n]; if (!item) return;
+  const cat = current === "flash" || current === "saved" ? item.category : current === "city" ? "city-" + city : current;
+  toggleSave({ category: cat, ...item });
+  render();
 });
 $("sheetBg").addEventListener("click", closeSheet);
 $("settingsBtn").addEventListener("click", openSheet);

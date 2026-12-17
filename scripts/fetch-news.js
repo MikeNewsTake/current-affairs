@@ -86,6 +86,10 @@ async function fetchText(url) {
   }
 }
 
+// Stories about things to go and see in the city: shown first in "My City" and marked "Event".
+const EVENT_WORDS = /\b(theatre|theater|drama|skits?|concerts?|gigs?|live music|music festival|recitals?|stand-?up|comedy|comedian|open mic|exhibitions?|art show|art fair|festivals?|fest|carnival|performances?|dance show|film festival|screenings?|book launch|lit fest|workshops?|musical)\b/i;
+const isEvent = (i) => EVENT_WORDS.test(i.title + " " + (i.summary || ""));
+
 const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim().slice(0, 70);
 
 function tidy(items) {
@@ -123,6 +127,24 @@ async function main() {
     out.categories[cat.id] = items.length ? items : (previous[cat.id] || []);
   }
 
+  out.cities = [];
+  for (const city of config.cities || []) {
+    out.cities.push({ id: city.id, name: city.name });
+    const results = await Promise.all(city.feeds.map(async (f) => {
+      try {
+        const items = parseFeed(await fetchText(f.url), f.source);
+        report.push(`ok   city:${city.id.padEnd(9)} ${String(items.length).padStart(3)}  ${f.source}`);
+        return items;
+      } catch (e) {
+        report.push(`FAIL city:${city.id.padEnd(9)}      ${f.source}  (${e.message})`);
+        return [];
+      }
+    }));
+    const items = tidy(results.flat()).map((i) => (isEvent(i) ? { ...i, event: true } : i));
+    const sorted = [...items.filter((i) => i.event), ...items.filter((i) => !i.event)];
+    out.categories["city-" + city.id] = sorted.length ? sorted : (previous["city-" + city.id] || []);
+  }
+
   const flash = [];
   for (const cat of config.categories) {
     for (const i of out.categories[cat.id].slice(0, FLASH_PER_CATEGORY)) flash.push({ ...i, category: cat.id });
@@ -135,5 +157,5 @@ async function main() {
   console.log(`\nWrote ${OUT_FILE} with ${total} headlines.`);
 }
 
-module.exports = { parseFeed, tidy };
+module.exports = { parseFeed, tidy, isEvent };
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

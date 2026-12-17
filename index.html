@@ -107,6 +107,7 @@ const CATEGORIES = [
   { id: "sports", name: "Sports" },
   { id: "business", name: "Business & Finance" },
   { id: "entertainment", name: "Entertainment & Celebrity" },
+  { id: "health", name: "Health & Fitness" },
 ];
 const KEY = "ca-categories";
 let data = null, chosen = null, current = null;
@@ -115,8 +116,19 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
 
-function load() { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) && v.length ? v : null; } catch { return null; } }
-function store(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} }
+function load() {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY));
+    if (!Array.isArray(v) || !v.length) return null;
+    // Show categories added after this reader made their choice, once, so they notice them.
+    const seen = JSON.parse(localStorage.getItem(KEY + "-seen") || "null") || ["flash", "national", "international", "sports", "business", "entertainment"];
+    const fresh = CATEGORIES.map((c) => c.id).filter((id) => !seen.includes(id));
+    localStorage.setItem(KEY + "-seen", JSON.stringify(CATEGORIES.map((c) => c.id)));
+    if (fresh.length) { const out = v.concat(fresh); localStorage.setItem(KEY, JSON.stringify(out)); return out; }
+    return v;
+  } catch { return null; }
+}
+function store(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); localStorage.setItem(KEY + "-seen", JSON.stringify(CATEGORIES.map((c) => c.id))); } catch {} }
 
 function ago(iso) {
   if (!iso) return "";

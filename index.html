@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YOs Current Affairs</title>
+<meta name="description" content="Today's headlines from India and the world, by category. Tap any story to read it on the publisher's website.">
+<meta name="theme-color" content="#0f3d5e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+  :root {
+    --bg: #f4f6f8; --card: #ffffff; --text: #16202a; --muted: #5d6b78; --line: #e3e8ee;
+    --brand: #0f3d5e; --brand-text: #ffffff; --accent: #e8792b; --chip: #e9eef3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e1418; --card: #172128; --text: #e7edf2; --muted: #93a3b0; --line: #24323c; --brand: #0b2b42; --chip: #22303a; }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--brand); color: var(--brand-text);
+    padding: calc(env(safe-area-inset-top) + 12px) 16px 0; }
+  .top { display: flex; align-items: center; gap: 8px; max-width: 760px; margin: 0 auto; }
+  .top h1 { font-size: 19px; margin: 0; flex: 1; letter-spacing: .2px; }
+  .top small { display: block; font-weight: 400; font-size: 12px; opacity: .75; }
+  .iconbtn { background: rgba(255,255,255,.12); border: 0; color: inherit; width: 38px; height: 38px;
+    border-radius: 50%; font-size: 18px; cursor: pointer; display: grid; place-items: center; }
+  .iconbtn:active { background: rgba(255,255,255,.25); }
+  nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0; max-width: 760px; margin: 0 auto;
+    scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  nav button { flex: none; border: 0; border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 14px;
+    background: rgba(255,255,255,.12); color: inherit; cursor: pointer; white-space: nowrap; }
+  nav button.on { background: #fff; color: var(--brand); font-weight: 600; }
+  main { max-width: 760px; margin: 0 auto; padding: 12px 12px 24px; }
+  .card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+    padding: 14px 16px; margin-bottom: 10px; color: inherit; text-decoration: none; }
+  .card:active { transform: scale(.995); }
+  .meta { font-size: 12.5px; color: var(--muted); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .meta .src { color: var(--accent); font-weight: 600; }
+  .meta .tag { background: var(--chip); border-radius: 6px; padding: 1px 7px; }
+  .card h2 { font-size: 16.5px; line-height: 1.35; margin: 6px 0 4px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; display: -webkit-box; -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical; overflow: hidden; }
+  .read { font-size: 13px; color: var(--accent); margin-top: 8px; font-weight: 600; }
+  .empty { text-align: center; color: var(--muted); padding: 48px 16px; }
+  footer { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; color: var(--muted); font-size: 12.5px; text-align: center; }
+  footer a { color: inherit; }
+  .banner { background: #fff4e5; color: #6b4300; border: 1px solid #f3d19c; border-radius: 10px;
+    padding: 10px 12px; margin-bottom: 12px; font-size: 13.5px; }
+  /* settings sheet */
+  .sheet-bg { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: none; z-index: 10; }
+  .sheet { position: fixed; left: 0; right: 0; bottom: 0; z-index: 11; background: var(--card); color: var(--text);
+    border-radius: 18px 18px 0 0; padding: 20px 20px calc(env(safe-area-inset-bottom) + 20px);
+    max-width: 560px; margin: 0 auto; transform: translateY(110%); transition: transform .25s ease; }
+  .open .sheet-bg { display: block; }
+  .open .sheet { transform: none; }
+  .sheet h3 { margin: 0 0 4px; font-size: 18px; }
+  .sheet .hint { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+  .opt { display: flex; align-items: center; gap: 12px; padding: 12px 4px; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .opt input { width: 22px; height: 22px; accent-color: var(--brand); }
+  .save { width: 100%; margin-top: 16px; padding: 13px; border: 0; border-radius: 12px; background: var(--brand);
+    color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  .save:disabled { opacity: .5; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <h1><span id="appName">YOs Current Affairs</span><small id="updated">Loading…</small></h1>
+    <button class="iconbtn" id="refreshBtn" aria-label="Refresh">⟳</button>
+    <button class="iconbtn" id="settingsBtn" aria-label="Choose categories">⚙</button>
+  </div>
+  <nav id="tabs" aria-label="Categories"></nav>
+</header>
+
+<main id="list" aria-live="polite"></main>
+
+<footer>
+  Headlines and short summaries come from the publishers named on each story. Tap a story to read it in full on their website.<br>
+  <a href="privacy.html">Privacy</a><span id="contactWrap"> · <a id="contact" href="#">Contact</a></span>
+</footer>
+
+<div id="sheetWrap">
+  <div class="sheet-bg" id="sheetBg"></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <h3 id="sheetTitle">Choose your news</h3>
+    <p class="hint">Pick the categories you want to see. You can change this any time with ⚙.</p>
+    <div id="opts"></div>
+    <button class="save" id="saveBtn">Show my news</button>
+  </div>
+</div>
+
+<script>
+// ---- Settings you can change ----
+const APP_NAME = "YOs Current Affairs";
+const CONTACT_EMAIL = "";   // optional: a contact email shown in the app. Leave "" to hide it. Use a separate email made for the app, not your personal one.
+const DATA_URL = "news.json";
+// ---------------------------------
+
+const CATEGORIES = [
+  { id: "flash", name: "Daily Flash" },
+  { id: "national", name: "National" },
+  { id: "international", name: "International" },
+  { id: "sports", name: "Sports" },
+  { id: "business", name: "Business & Finance" },
+  { id: "entertainment", name: "Entertainment & Celebrity" },
+];
+const KEY = "ca-categories";
+let data = null, chosen = null, current = null;
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
+
+function load() { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) && v.length ? v : null; } catch { return null; } }
+function store(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} }
+
+function ago(iso) {
+  if (!iso) return "";
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (m < 1) return "just now";
+  if (m < 60) return m + " min ago";
+  const h = Math.round(m / 60);
+  if (h < 24) return h + (h === 1 ? " hour ago" : " hours ago");
+  const d = Math.round(h / 24);
+  return d + (d === 1 ? " day ago" : " days ago");
+}
+
+const active = () => chosen || CATEGORIES.map((c) => c.id);
+
+function renderTabs() {
+  $("tabs").innerHTML = CATEGORIES.filter((c) => active().includes(c.id))
+    .map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.name)}</button>`).join("");
+}
+
+function renderList() {
+  const items = (data && data.categories && data.categories[current]) || [];
+  const banner = data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "";
+  if (!data) { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
+  if (!items.length) { $("list").innerHTML = banner + `<div class="empty">No headlines here yet. They update every 30 minutes — please check back soon.</div>`; return; }
+  const nameOf = (id) => (CATEGORIES.find((c) => c.id === id) || {}).name || "";
+  $("list").innerHTML = banner + items.map((i) => `
+    <a class="card" href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer">
+      <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${current === "flash" && i.category ? `<span class="tag">${esc(nameOf(i.category))}</span>` : ""}</div>
+      <h2>${esc(i.title)}</h2>
+      ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
+      <div class="read">Read on ${esc(i.source)} →</div>
+    </a>`).join("");
+}
+
+function render() {
+  if (!active().includes(current)) current = active()[0];
+  renderTabs(); renderList();
+  $("updated").textContent = data && data.updated ? "Updated " + ago(data.updated) : (data ? "" : "Loading…");
+}
+
+async function fetchNews() {
+  $("updated").textContent = "Updating…";
+  try {
+    if (window.NEWS_DATA) { data = window.NEWS_DATA; }
+    else {
+      const r = await fetch(DATA_URL + "?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) throw new Error(r.status);
+      data = await r.json();
+    }
+  } catch (e) {
+    if (!data) data = { categories: {} };
+  }
+  render();
+}
+
+function openSheet() {
+  const sel = chosen || CATEGORIES.map((c) => c.id);
+  $("opts").innerHTML = CATEGORIES.map((c) => `
+    <label class="opt"><input type="checkbox" value="${c.id}" ${sel.includes(c.id) ? "checked" : ""}> ${esc(c.name)}</label>`).join("");
+  document.body.classList.add("open");
+  updateSave();
+}
+function closeSheet() { if (chosen) document.body.classList.remove("open"); }
+function updateSave() { $("saveBtn").disabled = !$("opts").querySelector("input:checked"); }
+
+$("opts").addEventListener("change", updateSave);
+$("saveBtn").addEventListener("click", () => {
+  chosen = [...$("opts").querySelectorAll("input:checked")].map((i) => i.value);
+  store(chosen);
+  document.body.classList.remove("open");
+  render();
+  window.scrollTo(0, 0);
+});
+$("sheetBg").addEventListener("click", closeSheet);
+$("settingsBtn").addEventListener("click", openSheet);
+$("refreshBtn").addEventListener("click", fetchNews);
+$("tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  current = b.dataset.id; render(); window.scrollTo(0, 0);
+});
+document.addEventListener("visibilitychange", () => { if (!document.hidden && data && data.updated && Date.now() - new Date(data.updated) > 30 * 60000) fetchNews(); });
+
+document.title = APP_NAME; $("appName").textContent = APP_NAME;
+if (CONTACT_EMAIL) $("contact").href = "mailto:" + CONTACT_EMAIL; else $("contactWrap").remove();
+chosen = load();
+current = chosen ? chosen[0] : "flash";
+render();
+if (!chosen) openSheet();
+fetchNews();
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>

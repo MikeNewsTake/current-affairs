@@ -1,0 +1,50 @@
+{
+  "_note": "Edit this file to add, remove or change news sources. Each feed must be the publisher's own official RSS feed, and its terms must allow showing headlines with a link back. Feeds that stop working are skipped automatically.",
+  "categories": [
+    {
+      "id": "national",
+      "name": "National",
+      "feeds": [
+        { "source": "The Hindu", "url": "https://www.thehindu.com/news/national/feeder/default.rss" },
+        { "source": "The Indian Express", "url": "https://indianexpress.com/section/india/feed/" },
+        { "source": "Hindustan Times", "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml" }
+      ]
+    },
+    {
+      "id": "international",
+      "name": "International",
+      "feeds": [
+        { "source": "The Hindu", "url": "https://www.thehindu.com/news/international/feeder/default.rss" },
+        { "source": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+        { "source": "The Indian Express", "url": "https://indianexpress.com/section/world/feed/" }
+      ]
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "feeds": [
+        { "source": "The Hindu", "url": "https://www.thehindu.com/sport/feeder/default.rss" },
+        { "source": "The Indian Express", "url": "https://indianexpress.com/section/sports/feed/" },
+        { "source": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & Finance",
+      "feeds": [
+        { "source": "The Hindu", "url": "https://www.thehindu.com/business/feeder/default.rss" },
+        { "source": "The Indian Express", "url": "https://indianexpress.com/section/business/feed/" },
+        { "source": "Hindustan Times", "url": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml" }
+      ]
+    },
+    {
+      "id": "entertainment",
+      "name": "Entertainment & Celebrity",
+      "feeds": [
+        { "source": "The Hindu", "url": "https://www.thehindu.com/entertainment/feeder/default.rss" },
+        { "source": "The Indian Express", "url": "https://indianexpress.com/section/entertainment/feed/" },
+        { "source": "Hindustan Times", "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml" }
+      ]
+    }
+  ]
+}

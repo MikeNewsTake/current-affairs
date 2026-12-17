@@ -171,5 +171,111 @@
         }
       ]
     }
+  ],
+  "cities": [
+    {
+      "id": "delhi",
+      "name": "Delhi",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/Delhi/feeder/default.rss"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms"
+        }
+      ]
+    },
+    {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/mumbai/feeder/default.rss"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms"
+        }
+      ]
+    },
+    {
+      "id": "bengaluru",
+      "name": "Bengaluru",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms"
+        }
+      ]
+    },
+    {
+      "id": "chennai",
+      "name": "Chennai",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/chennai/feeder/default.rss"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms"
+        }
+      ]
+    },
+    {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/kolkata/feeder/default.rss"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128830821.cms"
+        }
+      ]
+    },
+    {
+      "id": "pune",
+      "name": "Pune",
+      "feeds": [
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128821991.cms"
+        }
+      ]
+    },
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/feeder/default.rss"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms"
+        }
+      ]
+    },
+    {
+      "id": "shillong",
+      "name": "Shillong",
+      "feeds": [
+        {
+          "source": "The Shillong Times",
+          "url": "https://theshillongtimes.com/feed/"
+        }
+      ]
+    }
   ]
 }

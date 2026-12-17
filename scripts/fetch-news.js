@@ -147,6 +147,7 @@ async function main() {
 
   const flash = [];
   for (const cat of config.categories) {
+    if (cat.flash === false) continue;   // editorials and tourism stay out of Daily Flash
     for (const i of out.categories[cat.id].slice(0, FLASH_PER_CATEGORY)) flash.push({ ...i, category: cat.id });
   }
   out.categories.flash = flash.sort((a, b) => (b.date || "").localeCompare(a.date || ""));

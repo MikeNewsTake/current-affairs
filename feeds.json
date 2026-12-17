@@ -144,6 +144,32 @@
           "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
         }
       ]
+    },
+    {
+      "id": "music",
+      "name": "Music",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/entertainment/music/feeder/default.rss"
+        },
+        {
+          "source": "Rolling Stone India",
+          "url": "https://rollingstoneindia.com/feed/"
+        },
+        {
+          "source": "Billboard",
+          "url": "https://www.billboard.com/feed/"
+        },
+        {
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/feed/"
+        },
+        {
+          "source": "NME",
+          "url": "https://www.nme.com/news/music/feed"
+        }
+      ]
     }
   ]
 }

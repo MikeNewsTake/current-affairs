@@ -1,6 +1,6 @@
 // Lets the app open quickly and work offline with the last headlines it saw.
-const CACHE = "ca-v1";
-const SHELL = ["./", "index.html", "privacy.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "ca-v2";
+const SHELL = ["./", "index.html", "app.js", "privacy.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

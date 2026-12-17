@@ -118,6 +118,32 @@
           "url": "https://www.indiatoday.in/rss/1837848"
         }
       ]
+    },
+    {
+      "id": "health",
+      "name": "Health & Fitness",
+      "feeds": [
+        {
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/health/feeder/default.rss"
+        },
+        {
+          "source": "India Today",
+          "url": "https://www.indiatoday.in/rss/1206515"
+        },
+        {
+          "source": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/rssfeeds/3908999.cms"
+        },
+        {
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/feeds/rss/lifestyle/health/rssfeed.xml"
+        },
+        {
+          "source": "BBC News",
+          "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
+        }
+      ]
     }
   ]
 }

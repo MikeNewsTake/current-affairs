@@ -71,6 +71,9 @@ function toggleSave(item) {
   try { localStorage.setItem(SAVED_KEY, JSON.stringify(saved)); } catch {}
 }
 const appUrl = () => location.origin + location.pathname;
+// Installed on the home screen: stories open in the phone's browser (new tab).
+// Opened from a link, often inside WhatsApp's built-in browser that ignores new tabs: stories open in the same tab.
+const standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
 
 const active = () => (chosen || CATEGORIES.map((c) => c.id)).concat("saved");
 
@@ -101,18 +104,19 @@ function renderList() {
     const tag = (current === "flash" || current === "saved") && i.category ? `<span class="tag">${esc(nameOf(i.category))}</span>` : "";
     const on = links.has(i.link);
     return `<article class="card">
-      <a class="cardlink" href="${url}" target="_blank" rel="noopener noreferrer">
+      <a class="cardlink" href="${url}" rel="noopener noreferrer">
         <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${tag}${i.event ? `<span class="ev">Event</span>` : ""}</div>
         <h2>${esc(i.title)}</h2>
         ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
       </a>
       <div class="actions">
-        <a class="read" href="${url}" target="_blank" rel="noopener noreferrer">Read on ${esc(i.source)} →</a>
+        <a class="read" href="${url}" rel="noopener noreferrer">Read on ${esc(i.source)} →</a>
         <button class="act${on ? " on" : ""}" data-n="${n}">${on ? "★ Saved" : "☆ Save"}</button>
-        <a class="act" href="${esc(share)}" target="_blank" rel="noopener noreferrer">Share</a>
+        <a class="act" href="${esc(share)}" rel="noopener noreferrer">Share</a>
       </div>
     </article>`;
   }).join("");
+  if (standalone) $("list").querySelectorAll("a[href^=http]").forEach((a) => { a.target = "_blank"; });
 }
 
 function render() {

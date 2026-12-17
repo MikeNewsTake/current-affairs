@@ -92,8 +92,8 @@ const isEvent = (i) => EVENT_WORDS.test(i.title + " " + (i.summary || ""));
 
 const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim().slice(0, 70);
 
-function tidy(items) {
-  const cutoff = Date.now() - MAX_AGE_HOURS * 3600 * 1000;
+function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
+  const cutoff = Date.now() - maxAgeHours * 3600 * 1000;
   const seen = new Set();
   return items
     .filter((i) => !i.date || new Date(i.date).getTime() >= cutoff)
@@ -122,7 +122,7 @@ async function main() {
         return [];
       }
     }));
-    const items = tidy(results.flat());
+    const items = tidy(results.flat(), cat.maxAgeHours);   // slower sections (editorials, tourism) keep stories longer
     // If every feed in a category failed this time, keep the last good headlines instead of showing nothing.
     out.categories[cat.id] = items.length ? items : (previous[cat.id] || []);
   }

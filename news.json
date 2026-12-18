@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T22:42:20.386Z",
+ "updated": "2026-12-18T23:10:45.020Z",
  "categories": {
   "national": [
+   {
+    "title": "Punjab Congress leader murder: Police apprehend two suspects",
+    "summary": "Details about the suspects, though, have not been ma,e clear so far",
+    "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-police-apprehend-two-suspects/article71831803.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T22:54:15.000Z"
+   },
+   {
+    "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
+    "summary": "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
+    "link": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T22:45:18.000Z"
+   },
    {
     "title": "Wife, lover plot newlywed husband's murder 10 days after wedding in Bihar",
     "summary": "",
@@ -150,6 +164,13 @@
     "date": "2026-12-18T20:35:05.000Z"
    },
    {
+    "title": "Delhi High Court issues contempt notices to four officials over delays in veterinary hospital staffing",
+    "summary": "The order was passed on December 7 in a public interest litigation concerning the functioning of government veterinary hospitals and dispensaries in Delhi",
+    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-issues-contempt-notices-to-four-officials-over-delays-in-veterinary-hospital-staffing/article71831349.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T20:13:57.000Z"
+   },
+   {
     "title": "36-hour India-Mauritius joint operation on the Indian Ocean ends with ₹1,050 crore drug bust",
     "summary": "A joint operation by the Indian Navy and Mauritius National Coast Guard intercepted a vessel carrying 360 kg of suspected crystal meth.",
     "link": "https://www.hindustantimes.com/india-news/36hour-india-mauritius-joint-operation-on-the-indian-ocean-ends-with-1-050-crore-drug-bust-101797621601871.html",
@@ -206,13 +227,6 @@
     "date": "2026-12-18T19:43:14.000Z"
    },
    {
-    "title": "Punjab Congress leader murder: Police apprehend two suspects",
-    "summary": "Details about the suspects, though, have not been ma,e clear so far",
-    "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-police-apprehend-two-suspects/article71831803.ece",
-    "source": "The Hindu",
-    "date": "2026-12-18T19:40:38.000Z"
-   },
-   {
     "title": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
     "summary": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
     "link": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
@@ -267,23 +281,37 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/development-must-improve-peoples-lives-say-experts/article71832594.ece",
     "source": "The Hindu",
     "date": "2026-12-18T19:21:50.000Z"
-   },
-   {
-    "title": "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns",
-    "summary": "The BMC has warned of strict action against those found violating the directives",
-    "link": "https://www.thehindu.com/news/cities/mumbai/bmc-bans-use-of-drinking-water-for-construction-vehicle-washing-and-gardening-amid-water-shortage-concerns/article71832542.ece",
-    "source": "The Hindu",
-    "date": "2026-12-18T19:16:24.000Z"
-   },
-   {
-    "title": "Kerala HC grants bail to doctor accused of sexual assault in Kochi",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-grants-bail-to-doctor-accused-of-sexual-assault-in-kochi/article71832323.ece",
-    "source": "The Hindu",
-    "date": "2026-12-18T19:14:57.000Z"
    }
   ],
   "international": [
+   {
+    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+    "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-18T23:01:59.000Z"
+   },
+   {
+    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T22:43:57.000Z"
+   },
+   {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-18T22:41:40.000Z"
+   },
+   {
+    "title": "Indian-origin student wins congressional app contest with voice-controlled smart-home AI safeguards",
+    "summary": "Eleventh-grade student Akshobh Karthik won the 2026 Congressional App Challenge with VoiceShield, a voice-controlled smart-home app designed to let users manage devices while limiting assistant’s authority. Lieu said…",
+    "link": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-high-school-student-in-california-designed-an-app-that-lets-people-control-smart-home-devices-by-voice-while-limiting-what-ai-can-do-his-invention-has-won-a-us-congressional-district-contest/articleshow/136817509.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:29:00.000Z"
+   },
    {
     "title": "A Quebec mansion built for NHL star Simon Gagné in 2008 was bought by new owners in 2013 and remodelled with a stone exterior, pool and outdoor kitchen; the lakeside home is now listed for C$9.75 million",
     "summary": "Simon Gagné’s Quebec mansion, originally built in 2008, has returned to the market at C$9.75 million. Since its 2013 sale, owners have upgraded the estate with stonework, a pool, kitchen and garage. Set on 1.38 acres in…",
@@ -535,34 +563,6 @@
     "link": "https://timesofindia.indiatimes.com/science/archaeology/two-six-metre-dinosaurs-became-trapped-in-mud-more-than-200-million-years-ago-scientists-studying-their-entwined-skeletons-in-switzerland-have-also-identified-two-previously-unknown-species-of-flying-reptiles/articleshow/136859041.cms",
     "source": "Times of India",
     "date": "2026-12-18T19:27:00.000Z"
-   },
-   {
-    "title": "Ukraine strikes Putin's flagship Crimean Bridge ahead of US-brokered holiday truce",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/ukraine-hits-crimean-bridge-days-before-us-brokered-holiday-ceasefire-3064579-2026-12-19?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-18T19:26:06.000Z"
-   },
-   {
-    "title": "Australian auction firm fined A$10 million over 750 misleading car listings",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-online-auction-company-advertised-cars-with-incorrect-details-and-undisclosed-faults-after-at-least-750-misleading-descriptions-were-identified-a-court-ordered-it-to-pay-a10-million-in-penalties-and-provide-consumer-redress-/articleshow/136842171.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T19:23:00.000Z"
-   },
-   {
-    "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-18T19:09:26.000Z"
-   },
-   {
-    "title": "Sara Gonzales drops new investigation on H-1B scam, names Indian politician Kandi Srinivasa Reddy as mastermind",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/sara-gonzales-drops-new-investigation-on-h-1b-scam-names-indian-politician-kandi-srinivasa-reddy-as-mastermind/articleshow/136862128.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T18:59:46.000Z"
    }
   ],
   "sports": [
@@ -571,7 +571,14 @@
     "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "date": "2026-12-18T22:27:36.000Z"
+    "date": "2026-12-18T23:07:20.000Z"
+   },
+   {
+    "title": "World Darts Championship schedule and results",
+    "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-18T22:50:34.000Z"
    },
    {
     "title": "Eight-try Ulster thrash Ospreys in Belfast",
@@ -586,13 +593,6 @@
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2026-12-18T21:59:15.000Z"
-   },
-   {
-    "title": "World Darts Championship schedule and results",
-    "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-18T21:50:20.000Z"
    },
    {
     "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
@@ -2469,13 +2469,6 @@
     "date": "2026-12-18T06:04:00.000Z"
    },
    {
-    "title": "775 machines and toolkits distributed to 325 beneficiaries in Gujarat; Chief Guest, KVIC Chairman, Shri Manoj Goyal, called upon artisans to become self-reliant - Press Information Bureau",
-    "summary": "775 machines and toolkits distributed to 325 beneficiaries in Gujarat; Chief Guest, KVIC Chairman, Shri Manoj Goyal, called upon artisans to become self-reliant Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LRHBienJob0ZrVmc2bVpGS1MxQ3BYVm4yVlE5dlFUdkRFRkF5bHk0R0I2QWpsZHE4d0JlTEFhSHExQlpoeXY2NU9lQkVkOFE5eXUxT0NXSUQ2Q2FOS2hGVTRRUnFSZXRhZkE?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-18T05:24:00.000Z"
-   },
-   {
     "title": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol - Press Information Bureau",
     "summary": "Immediately upon return from four nation visit, PM chairs high-level meeting at airport to review ongoing rescue and recovery operations at Chinakuri No. 3 Mine of Eastern Coalfields Limited in Asansol Press Information…",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12cWxGRC1xY3RNYlNKY21aV3prVjRuaFNRd2N3bFN0bmxWVHhyNzVzY2xSS25tMGhoMnM0ZC1oUVBCT1l3THM3NjItN0hta0RNd2R2OXgyNnBvRzZyUGRrZk9saHhuNGst?oc=5",
@@ -2493,6 +2486,13 @@
     "title": "GeM Signs MoU with TICCI to Expand Public Procurement Opportunities for Tribal Entrepreneurs - Press Information Bureau",
     "summary": "GeM Signs MoU with TICCI to Expand Public Procurement Opportunities for Tribal Entrepreneurs Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOUk9TcHJVaUwzSW5sTFhUNVdycXpjdk0yUkFRNGZvN0ZUNjg0dmxpSXZSVkc0MzVsVGdkX0VWMzV1czVvOGNoNkZrUlQweWlRSEk3X1dCM09sRnRkTXpBYldaNjJoTmhvaVdvWmlqc0t5NXk0dzR1R3dwQ0FCWUtoYU9fZFVwM2w5S01tdVBHZERGSnByM0Z1MHk0R1MxQzB5dFhDaGJROTkxVHM5VDhESlhSeDRIN3RvZHVZZ1hGdmJnaUxJLW1oQjhPOWtrNThkaGszZlBvVjRxTE1kakJqWUlQaURMbVlfUnREYzVjOUtCXzF6Snc5VlVZV3phUzQ2c2FqTUQxX3Z2YmpEM1Q1YnI4ZE0zeERNMDRoMWJYWVUxWWdVM0pEMzZyd1JqSk1oYkd1Z3pTbHN0STFRN0tIX2Q1X2ozNENkVW0xV2JlVy03SWtMTmx1bjltZHJjdklOM3B1ZFNMTGhWajZzRGlhaG55ZldBRXFleU5Z?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-17T16:35:00.000Z"
+   },
+   {
+    "title": "Cabinet Approves MoU with Republic of Singapore for Aviation MRO - Press Information Bureau",
+    "summary": "Cabinet Approves MoU with Republic of Singapore for Aviation MRO Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SdFZXcXVkTDZ3R0VqRkpqOFN5dzExQXFqek5HclZJWDF5ZGk0Y3o4emY4TnBMVWphcWNYcjZJSWJ0RDRFUE5CTFRjTlh0dEZwTkRWejljNUVIMHJnSXpQREswazliSjhXVC1BT21xTklVSEJmTURZT0VnU21vdw?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-17T16:35:00.000Z"
    },
@@ -2754,6 +2754,13 @@
     "date": "2026-12-18T20:44:00.000Z"
    },
    {
+    "title": "Delhi High Court issues contempt notices to four officials over delays in veterinary hospital staffing",
+    "summary": "The order was passed on December 7 in a public interest litigation concerning the functioning of government veterinary hospitals and dispensaries in Delhi",
+    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-issues-contempt-notices-to-four-officials-over-delays-in-veterinary-hospital-staffing/article71831349.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T20:13:57.000Z"
+   },
+   {
     "title": "HC permits Zargar to leave Delhi, take law exams",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/delhi/hc-permits-zargar-to-leave-delhi-take-law-exams/articleshow/136860090.cms",
@@ -2808,6 +2815,13 @@
     "link": "https://www.thehindu.com/news/cities/Delhi/umar-khalid-seeks-interim-bail-to-attend-to-mother/article71831692.ece",
     "source": "The Hindu",
     "date": "2026-12-18T19:04:31.000Z"
+   },
+   {
+    "title": "Modi to address women’s conference in Varanasi on Dec. 22",
+    "summary": "This will be Prime Minister’s first women’s outreach programme following the passage of the women’s reservation bill",
+    "link": "https://www.thehindu.com/news/cities/Delhi/modi-to-address-womens-conference-in-varanasi-on-dec-22/article71831351.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T16:37:02.000Z"
    },
    {
     "title": "Delhi Private Universities Bill proposes 25% quota for local students",
@@ -2927,20 +2941,6 @@
     "link": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-directs-removal-of-encroachments-from-yamuna-floodplains/article71828327.ece",
     "source": "The Hindu",
     "date": "2026-12-17T16:27:59.000Z"
-   },
-   {
-    "title": "Supreme Court bars construction on Ganga floodplains, orders satellite surveillance to detect encroachments",
-    "summary": "The latest amendment removes the “construction free zone” wording and instead says that the banks of the Ganga and its tributaries and their floodplains shall be maintained to reduce pollution sources and pressures, and…",
-    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supreme-court-bans-construction-in-entire-100-year-floodplain-zone-of-ganga-directs-satellite-surveillance/article71826951.ece",
-    "source": "The Hindu",
-    "date": "2026-12-17T16:27:09.000Z"
-   },
-   {
-    "title": "Delhi High Court directs action against unauthorised banquet halls and wedding venues in Sainik Farms",
-    "summary": "The court asked the MCD and Delhi Police to continue action, including sealing premises and dismantling unauthorised structures, and submit status reports by December 23. It also permitted the use of drones, subject to…",
-    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-directs-action-against-unauthorised-banquet-halls-and-wedding-venues-in-sainik-farms/article71827711.ece",
-    "source": "The Hindu",
-    "date": "2026-12-17T15:04:38.000Z"
    }
   ],
   "city-mumbai": [
@@ -3215,6 +3215,34 @@
   ],
   "city-bengaluru": [
    {
+    "title": "Bangalore Development Authority to develop 100 play areas and 50 parks in Bengaluru under golden jubilee initiative",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/bangalore-development-authority-to-develop-100-play-areas-and-50-parks-in-bengaluru-under-golden-jubilee-initiative/articleshow/136861232.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:42:00.000Z"
+   },
+   {
+    "title": "Karnataka transport department gets 2,000+ responses on Bengaluru bike-taxi rules as auto-taxi unions object",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-transport-department-gets-2000-responses-on-bengaluru-bike-taxi-rules-as-auto-taxi-unions-object/articleshow/136861221.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:41:00.000Z"
+   },
+   {
+    "title": "Karnataka’s human-elephant conflict persists as corridors fragment and forest department faces staff shortages",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/karnatakas-human-elephant-conflict-persists-as-corridors-fragment-and-forest-department-faces-staff-shortages/articleshow/136861181.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:40:00.000Z"
+   },
+   {
+    "title": "Divya Spandana leads sit-in at Aranya Bhavan over elephant Pencil Kore’s death; forest officials assure action",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/divya-spandana-leads-sit-in-at-aranya-bhavan-over-elephant-pencil-kores-death-forest-officials-assure-action/articleshow/136861172.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:39:00.000Z"
+   },
+   {
     "title": "Bengaluru man arrested for allegedly stabbing wife to death, setting Hulimavu apartment on fire to cover up murder",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-man-arrested-for-allegedly-stabbing-wife-to-death-setting-hulimavu-apartment-on-fire-to-cover-up-murder/articleshow/136861144.cms",
@@ -3362,20 +3390,6 @@
     "date": "2026-12-18T15:44:05.000Z"
    },
    {
-    "title": "Fire breaks out at hotel, spreads to adjoining electronic shop in Bengaluru",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/fire-breaks-out-at-hotel-spreads-to-adjoining-electronic-shop-in-bengaluru/articleshow/136856590.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T15:12:57.000Z"
-   },
-   {
-    "title": "Thefts, robbery fears cast shadow over home construction at Nadaprabhu Kempegowda Layout in Bengaluru",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/thefts-robbery-fears-cast-shadow-over-home-construction-at-nadaprabhu-kempegowda-layout-in-bengaluru/articleshow/136856465.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T15:08:59.000Z"
-   },
-   {
     "title": "Minister asks Bengaluru city corporations to step up property tax collection",
     "summary": "The five corporations have identified 23,000 properties where the built-up area was “under-reported” and issued notices to their owners",
     "link": "https://www.thehindu.com/news/cities/bangalore/minister-asks-bengaluru-city-corporations-to-step-up-property-tax-collection/article71831843.ece",
@@ -3474,20 +3488,6 @@
     "date": "2026-12-18T04:11:09.000Z"
    },
    {
-    "title": "A 27-year-old Karnataka man from daily-wage labourer's family secured selection for 11 govt jobs and chose to join just one, continuing to prepare for IAS exam despite clearing prelims twice; his dream of becoming an administrator remains unchanged",
-    "summary": "Patil secured selection for 11 government posts across Karnataka departments and public sector organisations through recruitment. He chose a Second Division Assistant job in agricultural marketing while preparing for…",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/a-27-year-old-karnataka-man-from-daily-wage-labourers-family-secured-selection-for-11-govt-posts-and-chose-to-join-just-one-continuing-to-prepare-for-ias-exam-despite-clearing-prelims-twice-his-dream-of-becoming-an-administrator-remains-unchanged/articleshow/136838873.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T04:07:30.000Z"
-   },
-   {
-    "title": "In Bengaluru, authorities claimed five-star Lalit Ashok hotel charged Rs 354 for 750ml mineral water bottle with Rs 200 MRP; 3 years later, Karnataka HC quashes proceedings, says hotels can charge above printed MRP",
-    "summary": "Karnataka High Court quashed proceedings against Lalit Ashok hotel over charging above printed MRP for mineral water. The case followed a 2023 notice alleging the hotel charged Rs 354 for a 750ml bottle. Its printed…",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/in-bengaluru-authorities-claimed-five-star-lalit-ashok-hotel-charged-rs-354-for-750ml-mineral-water-bottle-with-rs-200-mrp-3-years-later-karnataka-hc-quashes-proceedings-says-hotels-can-charge-above-printed-mrp/articleshow/136837788.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T03:02:29.000Z"
-   },
-   {
     "title": "IAF sergeant allegedly shoots himself in Bengaluru",
     "summary": "",
     "link": "https://www.thehindu.com/news/cities/bangalore/iaf-sergeant-allegedly-shoots-himself-in-bengaluru/article71828276.ece",
@@ -3546,6 +3546,13 @@
     "link": "https://www.thehindu.com/news/cities/chennai/suburban-train-services-disrupted-due-to-signal-failure-near-tambaram/article71831925.ece",
     "source": "The Hindu",
     "date": "2026-12-18T19:44:41.000Z"
+   },
+   {
+    "title": "Chhattisgarh tribal stir highlights need to scrap 50% quota ceiling: PMK",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/chennai/chhattisgarh-tribal-stir-highlights-need-to-scrap-50-quota-ceiling-pmk/article71832772.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T19:30:30.000Z"
    },
    {
     "title": "Former Chennai Police Commissioner Arun seeks FIR copy in case against him over Veeramani POCSO case",
@@ -3770,13 +3777,6 @@
     "link": "https://www.thehindu.com/news/cities/chennai/100-tonne-concrete-girder-trailer-breaks-down-brings-traffic-to-a-crawl-on-poonamallee-high-road/article71826249.ece",
     "source": "The Hindu",
     "date": "2026-12-18T05:37:23.000Z"
-   },
-   {
-    "title": "Vandalur Zoo AD transferred to Nilgiris tea plantation days after GFD-22 escape probe began",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/vandalur-zoo-ad-transferred-to-nilgiris-tea-plantation-days-after-gfd-22-escape-probe-began/articleshow/136831529.cms",
-    "source": "Times of India",
-    "date": "2026-12-17T23:54:00.000Z"
    }
   ],
   "city-kolkata": [
@@ -3787,6 +3787,20 @@
     "source": "The Hindu",
     "date": "2026-12-17T10:12:50.000Z",
     "event": true
+   },
+   {
+    "title": "CEO floors had fire-safety gear but did they work? Probe is on",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/ceo-floors-had-fire-safety-gear-but-did-they-work-probe-is-on/articleshow/136861364.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:47:00.000Z"
+   },
+   {
+    "title": "SCI bldg fire origin 5m from Bengal CEO server room, IT cell",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/sci-bldg-fire-origin-5m-from-bengal-ceo-server-room-it-cell/articleshow/136861342.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:46:00.000Z"
    },
    {
     "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
@@ -3936,20 +3950,6 @@
     "date": "2026-12-18T00:11:00.000Z"
    },
    {
-    "title": "Fire-trap zone houses at least 50 key state, central govt offices",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/fire-trap-zone-houses-at-least-50-key-state-central-govt-offices/articleshow/136831548.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T00:10:00.000Z"
-   },
-   {
-    "title": "Min temp dips further to 12.2°C, second coldest Dec day in 5 yrs",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/min-temp-dips-further-to-12-2c-second-coldest-dec-day-in-5-yrs/articleshow/136831553.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T00:10:00.000Z"
-   },
-   {
     "title": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
     "summary": "",
     "link": "https://www.thehindu.com/news/cities/kolkata/faith-and-enlightenment-kiff-2026-introduces-a-new-category-to-screen-four-spiritual-films/article71827796.ece",
@@ -3986,6 +3986,13 @@
    }
   ],
   "city-pune": [
+   {
+    "title": "Retired shipping exec in Pune foils ₹1.66 crore theft attempt by crooks posing as ECI officials",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/retired-shipping-exec-in-pune-foils-1-66-crore-theft-attempt-by-crooks-posing-as-eci-officials/articleshow/136860492.cms",
+    "source": "Times of India",
+    "date": "2026-12-18T22:42:00.000Z"
+   },
    {
     "title": "Man promises govt loans, dupes five people of ₹49 lakh",
     "summary": "",
@@ -4116,13 +4123,6 @@
     "title": "Back-to-back SIR, Census duties leave teachers, govt staff strained",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/pune/back-to-back-sir-census-duties-leave-teachers-govt-staff-strained/articleshow/136831970.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T00:19:00.000Z"
-   },
-   {
-    "title": "Maha schools, junior colleges face budget and procurement hurdles as CCTVs become mandatory for practical exams",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/maha-schools-junior-colleges-face-budget-and-procurement-hurdles-as-cctvs-become-mandatory-for-practical-exams/articleshow/136831957.cms",
     "source": "Times of India",
     "date": "2026-12-18T00:19:00.000Z"
    }
@@ -4488,32 +4488,48 @@
     "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
     "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "date": "2026-12-18T22:27:36.000Z",
+    "date": "2026-12-18T23:07:20.000Z",
     "category": "sports"
    },
    {
-    "title": "A Quebec mansion built for NHL star Simon Gagné in 2008 was bought by new owners in 2013 and remodelled with a stone exterior, pool and outdoor kitchen; the lakeside home is now listed for C$9.75 million",
-    "summary": "Simon Gagné’s Quebec mansion, originally built in 2008, has returned to the market at C$9.75 million. Since its 2013 sale, owners have upgraded the estate with stonework, a pool, kitchen and garage. Set on 1.38 acres in…",
-    "link": "https://timesofindia.indiatimes.com/real-estate/news/a-quebec-mansion-built-for-nhl-star-simon-gagn-in-2008-was-bought-by-new-owners-in-2013-and-remodelled-with-a-stone-exterior-pool-and-outdoor-kitchen-the-lakeside-home-is-now-listed-for-c9-75-million/articleshow/136821264.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T22:27:00.000Z",
+    "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+    "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+    "link": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-18T23:01:59.000Z",
     "category": "international"
    },
    {
-    "title": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
-    "summary": "Ambassador Aguillera further said, ‘It is also part of the psychological war against the Cuban people’",
-    "link": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece",
+    "title": "Punjab Congress leader murder: Police apprehend two suspects",
+    "summary": "Details about the suspects, though, have not been ma,e clear so far",
+    "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-police-apprehend-two-suspects/article71831803.ece",
     "source": "The Hindu",
-    "date": "2026-12-18T22:22:03.000Z",
-    "category": "international"
+    "date": "2026-12-18T22:54:15.000Z",
+    "category": "national"
    },
    {
-    "title": "Eight-try Ulster thrash Ospreys in Belfast",
-    "summary": "Ulster cruise to a third consecutive win in all competitions as they ran in eight tries in a hugely impressive bonus-point win over Ospreys in Belfast.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
+    "title": "World Darts Championship schedule and results",
+    "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "date": "2026-12-18T22:07:28.000Z",
+    "date": "2026-12-18T22:50:34.000Z",
     "category": "sports"
+   },
+   {
+    "title": "Clinical Establishments Bill passed in Maharashtra Assembly",
+    "summary": "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
+    "link": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+    "source": "The Hindu",
+    "date": "2026-12-18T22:45:18.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+    "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-18T22:43:57.000Z",
+    "category": "international"
    },
    {
     "title": "Nagarjuna on his own divorce and Chaitanya’s separation from Samantha",
@@ -4522,22 +4538,6 @@
     "source": "Times of India",
     "date": "2026-12-18T21:59:34.000Z",
     "category": "entertainment"
-   },
-   {
-    "title": "Wife, lover plot newlywed husband's murder 10 days after wedding in Bihar",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/story/newlywed-husband-murdered-10-days-after-wedding-wife-lover-allegedly-plotted-killing-in-bihar-3064584-2026-12-19?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-18T21:38:50.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Rahul Gandhi targets PM Modi for his shoes, BJP slams him for irrelevant comments",
-    "summary": "Rahul Gandhi accused Prime Minister Narendra Modi of wearing calfskin shoes during his US tour. Congress spokesperson Pawan Khera displayed photos, alleging the shoes were by Italian brand Zegna and used leather from…",
-    "link": "https://timesofindia.indiatimes.com/india/rahul-gandhi-targets-pm-modi-for-his-shoes-bjp-slams-him-for-irrelevant-comments/articleshow/136863323.cms",
-    "source": "Times of India",
-    "date": "2026-12-18T21:19:01.000Z",
-    "category": "national"
    },
    {
     "title": "Geneviève Bujold, Oscar-nominated star of 'Anne of the Thousand Days,' dies at 84",

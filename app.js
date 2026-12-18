@@ -174,7 +174,7 @@ function count(path, title, isEvent) {
   } catch {}
 }
 const sectionName = () => (current === "saved" ? "Saved" : current === "city" ? "Local News" : (CATEGORIES.find((c) => c.id === current) || {}).name || current);
-count("/", standalone ? "App opened (home screen)" : "App opened (link)", false);
+count(standalone ? "/opened-home-screen" : "/opened-link", standalone ? "App opened (home screen)" : "App opened (link)", false);
 $("list").addEventListener("click", (e) => {
   const link = e.target.closest("a[href^=http]");
   if (link) count((link.href.startsWith("https://wa.me") ? "share/" : "story/") + current, (link.href.startsWith("https://wa.me") ? "Shared to WhatsApp: " : "Story opened: ") + sectionName(), true);

@@ -163,7 +163,21 @@ $("saveBtn").addEventListener("click", () => {
   render();
   window.scrollTo(0, 0);
 });
+// Anonymous visit counter (GoatCounter): no cookies, no names, no personal details.
+// Counts app opens, story taps and WhatsApp shares per section. No outside code is loaded.
+const COUNTER = "https://yoscurrentaffairs.goatcounter.com/count";
+function count(path, title, isEvent) {
+  try {
+    const q = new URLSearchParams({ p: path, t: title, rnd: Math.random().toString(36).slice(2) });
+    if (isEvent) q.set("e", "true"); else if (document.referrer) q.set("r", document.referrer);
+    new Image().src = COUNTER + "?" + q.toString();
+  } catch {}
+}
+const sectionName = () => (current === "saved" ? "Saved" : current === "city" ? "Local News" : (CATEGORIES.find((c) => c.id === current) || {}).name || current);
+count("/", standalone ? "App opened (home screen)" : "App opened (link)", false);
 $("list").addEventListener("click", (e) => {
+  const link = e.target.closest("a[href^=http]");
+  if (link) count((link.href.startsWith("https://wa.me") ? "share/" : "story/") + current, (link.href.startsWith("https://wa.me") ? "Shared to WhatsApp: " : "Story opened: ") + sectionName(), true);
   if (e.target.closest("[data-action=sheet]")) { openSheet(); return; }
   const b = e.target.closest("button[data-n]"); if (!b) return;
   const item = shown[+b.dataset.n]; if (!item) return;

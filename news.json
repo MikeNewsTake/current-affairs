@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:10:19.101Z",
+ "updated": "2026-12-19T21:39:52.400Z",
  "categories": {
   "national": [
    {
@@ -285,6 +285,27 @@
   ],
   "international": [
    {
+    "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
+    "summary": "A Texas truck driver left with permanent nerve damage and multiple fractures after a 2024 collision with an oilfield truck has been awarded $34.5 million along with his wife. A jury held Cudd Pressure Control…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:25:00.000Z"
+   },
+   {
+    "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
+    "summary": "A California jury has awarded veterinarian Yolanda Cassidy $6 million after finding in her favour over a sheriff's department memo that falsely claimed she had examined a police dog that died in a hot patrol car…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:20:00.000Z"
+   },
+   {
+    "title": "Three survivors rescued after US boat strike in Pacific",
+    "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+    "link": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T21:10:29.000Z"
+   },
+   {
     "title": "Melania Trump calls Republican lawmaker's Epstein files claims 'baseless lies'",
     "summary": "",
     "link": "https://www.indiatoday.in/world/story/melania-trump-calls-republican-thomas-massies-epstein-files-claims-baseless-lies-3065110-2026-12-20?utm_source=rss",
@@ -530,13 +551,6 @@
     "date": "2026-12-19T17:35:48.000Z"
    },
    {
-    "title": "The fault behind Japan's 2011 earthquake and tsunami is locked and storing strain again",
-    "summary": "New seafloor measurements suggest the Tohoku fault has resumed locking much like it did before the 2011 earthquake. Researchers combined ocean-floor and land-based data with repeating earthquakes to distinguish fault…",
-    "link": "https://timesofindia.indiatimes.com/science/earth/the-fault-behind-japans-2011-earthquake-and-tsunami-is-locked-and-storing-strain-again-14-years-of-seafloor-data-show-after-one-station-moved-31-metres-in-the-quake-though-scientists-say-no-giant-quake-is-imminent/articleshow/136846880.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T17:35:00.000Z"
-   },
-   {
     "title": "US boy, 11, raises money for Australia wildlife trip after earning $7,000 selling cookies for San Diego Zoo visit",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/world/us/a-six-year-old-american-boy-wanted-to-work-at-san-diego-zoo-so-he-sold-cookies-and-earned-over-7000-to-visit-it-at-11-he-is-taking-pet-sitting-jobs-to-fund-a-new-wildlife-adventure-in-australia/articleshow/136882285.cms",
@@ -549,23 +563,16 @@
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-19T17:22:40.000Z"
-   },
-   {
-    "title": "Gas station explosion injures several and destroys cars in Nigeria",
-    "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-19T17:22:24.000Z"
-   },
-   {
-    "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-    "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-19T17:20:20.000Z"
    }
   ],
   "sports": [
+   {
+    "title": "Virat Kohli of 2014-19 is back: Shubman Gill praises Virat Kohli after Ahmedabad ton",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-shubman-gill-india-sri-lanka-odi-series-win-3065104-2026-12-20?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-19T21:30:00.000Z"
+   },
    {
     "title": "Haaland fires Man City to victory over Hull, Liverpool sink Spurs",
     "summary": "The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season.",
@@ -624,7 +631,7 @@
    },
    {
     "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
-    "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+    "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2026-12-19T20:35:02.000Z"
@@ -635,13 +642,6 @@
     "link": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2026-12-19T20:29:47.000Z"
-   },
-   {
-    "title": "Cliftonville want venue change for Linfield cup game after protest",
-    "summary": "Cliftonville want their BetMcLean Cup semi-final against Linfield to be moved from Windsor Park after expressing \"deep concern\" at the treatment of supporters before Saturday's Irish Premiership game between the two…",
-    "link": "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-19T20:25:01.000Z"
    },
    {
     "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
@@ -2273,6 +2273,13 @@
     "date": "2026-12-19T16:37:00.000Z"
    },
    {
+    "title": "AIIA Marks Its 10th Foundation Day with Two MoUs, Major Academic Publications and Digital Launches - Press Information Bureau",
+    "summary": "AIIA Marks Its 10th Foundation Day with Two MoUs, Major Academic Publications and Digital Launches Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPakQ4dm4yWlJDVFcwNDlBSzlHMmp2ek53OXZBOElDR2JlX2x0QmhFbTFEaFh5R3A1SVVYejdpc01Ga2FBXzhMMXAzRWF1TGItZUJfekM2Zm5MV0RwcTRiTDlKVG9TUkFSNFBhV2wtSk16eFNFVmxOV2hrcE9oeVA0VHQ5UmIycU1MV3lGcHFDdUdfY3dtTUM2Q0s2djNzOUtDaWdEQmwwU3NSOUZMVS1kaXZDdVM2LXppMEhvanV1M1VrMGZOQ2R1LXQ0TGtkZk0xelZDenlqdjRJVmtEVDNVV3BmNDN3LTdyOEpIQ3R5R1JnWXE5LWlTTDhkaG9sS05neTVRZE00OWxJYUV5U052VGZSRkdOdnBDWll3SDlKaTlwVEdKejZnRmpzdzJVanF1cHFpajRjSzVsamdCa1VERGVuTm5oS25feHdkUFRBbmtBMlJMNWtDZnpDbi1FWmNhZE5KNURTazhyNmVlaWx0MFluUC1UTTNMUmxtYw?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-19T16:37:00.000Z"
+   },
+   {
     "title": "YEAR END REVIEW - 2026 - Press Information Bureau",
     "summary": "YEAR END REVIEW - 2026 Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fckd0clBWdWRFS205SXBWTWVNaHFINWlya1dGU3lFRnlvOTZ1aWZwNEE2akQ2UkpMM19WQXZsMjhZUGFJNWptV0RnQndhTEk0WS14blluUXFJYVpvRmZxSkdQZW80TU95NWRCUw?oc=5",
@@ -2388,13 +2395,6 @@
     "title": "INDIAN NAVAL SHIP TARKASH TO PARTICIPATE IN IBSAMAR IX 2026, REAFFIRMING INDIA’S COMMITMENT TO MARITIME COOPERATION - Press Information Bureau",
     "summary": "INDIAN NAVAL SHIP TARKASH TO PARTICIPATE IN IBSAMAR IX 2026, REAFFIRMING INDIA’S COMMITMENT TO MARITIME COOPERATION Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNX0loY3JfZ2NFWk5TcGFEWlNpMm9neWg5aHBfSW5aVmdacE5SdmE0RmNBOVhCdnBwa2t5bmlqMndzdGpHTmN0TDd0OEpDRjhtSFdybUM1VTJVNUtiWkRoWFZBQjV0dHNTcldab1VMYTJURXhPN1c3TmZ0SVFua3lLZ1JlQkRMMlN2azlGWWNQUDBhc0RoclBWVnJmbTF6NGlHQzhEa3VBMTlNeHJFNHJKdnZtcndfeFdzQkQzY0VPRV95Vk02cURsNmFnc3hxdFlGU0padXpIc2Y5Vnp4QUFfeHV4NWJ2Z2RtMkJCNTl2OEhmeUFMeGxwdmdhaTFmTUozU2dQSDNvNDNWOG5ydXg5OWNxOFpZN2VrVUtDbGhsVE5Tc1pvdUQtemtHWldDSXRZOGcyS0FIRGtIQ1pjdGZ4cFRiT0hhLWw4eUxaNTlSQmd0S2FLTVRCUmJiMjN6US05dTJsQm11SS13RnpJNEtnbTBLcGQ5QUJ1a1JxZDBB?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-18T18:11:00.000Z"
-   },
-   {
-    "title": "AIIA Marks Its 10th Foundation Day with Two MoUs, Major Academic Publications and Digital Launches - Press Information Bureau",
-    "summary": "AIIA Marks Its 10th Foundation Day with Two MoUs, Major Academic Publications and Digital Launches Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPakQ4dm4yWlJDVFcwNDlBSzlHMmp2ek53OXZBOElDR2JlX2x0QmhFbTFEaFh5R3A1SVVYejdpc01Ga2FBXzhMMXAzRWF1TGItZUJfekM2Zm5MV0RwcTRiTDlKVG9TUkFSNFBhV2wtSk16eFNFVmxOV2hrcE9oeVA0VHQ5UmIycU1MV3lGcHFDdUdfY3dtTUM2Q0s2djNzOUtDaWdEQmwwU3NSOUZMVS1kaXZDdVM2LXppMEhvanV1M1VrMGZOQ2R1LXQ0TGtkZk0xelZDenlqdjRJVmtEVDNVV3BmNDN3LTdyOEpIQ3R5R1JnWXE5LWlTTDhkaG9sS05neTVRZE00OWxJYUV5U052VGZSRkdOdnBDWll3SDlKaTlwVEdKejZnRmpzdzJVanF1cHFpajRjSzVsamdCa1VERGVuTm5oS25feHdkUFRBbmtBMlJMNWtDZnpDbi1FWmNhZE5KNURTazhyNmVlaWx0MFluUC1UTTNMUmxtYw?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-18T18:11:00.000Z"
    },
@@ -2662,12 +2662,18 @@
   ],
   "city-delhi": [
    {
-    "title": "Theatre review: A lively family farce that loses its way",
-    "summary": "With its lively start and engaging lead performance, the 80-minute play finds charm in the familiar comic rhythms of family life. The mother’s disappearance shifts the household into a search that the drama struggles to…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/theatre-review-a-lively-family-farce-that-loses-its-way/articleshow/136874039.cms",
+    "title": "Delhi Police arrest man for murder of woman in Mahavir Enclave home",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-police-arrest-man-for-murder-of-woman-in-mahavir-enclave-home/articleshow/136883473.cms",
     "source": "Times of India",
-    "date": "2026-12-19T10:21:02.000Z",
-    "event": true
+    "date": "2026-12-19T21:28:00.000Z"
+   },
+   {
+    "title": "LG launches self-defence programme for NDMC schoolgirls, inaugurates rose show",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/lg-launches-self-defence-programme-for-ndmc-schoolgirls-inaugurates-rose-show/articleshow/136883480.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:28:00.000Z"
    },
    {
     "title": "Todapur haveli begins its journey to change forgotten mansion tag",
@@ -2829,13 +2835,6 @@
     "link": "https://www.thehindu.com/news/cities/Delhi/delhi-records-more-than-51-rise-in-ev-registrations-this-year/article71834871.ece",
     "source": "The Hindu",
     "date": "2026-12-19T11:23:56.000Z"
-   },
-   {
-    "title": "‘900km road network identified for repair since BJP formed govt’",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/900km-road-network-identified-for-repair-since-bjp-formed-govt/articleshow/136874823.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T11:00:53.000Z"
    },
    {
     "title": "National Herald case: Delhi court directs Subramanian Swamy to appear for cross-examination on January 13",
@@ -3748,20 +3747,68 @@
   ],
   "city-kolkata": [
    {
-    "title": "Hooghly turns live exhibition space for boat show Ananda",
-    "summary": "Kolkata’s Hooghly became a floating showcase on Saturday as Boat Show Ananda presented 25 vessel varieties. Organized by the Institute, the river-based exhibition introduced young people to the Hooghly’s ecological and…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/hooghly-turns-live-exhibition-space-for-boat-show-ananda/articleshow/136873067.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T09:25:40.000Z",
-    "event": true
-   },
-   {
     "title": "KIFF 2026: Suchitra Sen and Soumitra Chatterjee’s ‘Saat Pake Bandha’ gets a restored version",
     "summary": "A restored version of Ajay Kar’s Saat Pake Bandha returns to the big screen at KIFF 2026, bringing back the magic of Suchitra Sen and Soumitra Chatterjee, a landmark performance and a defining moment in Bengali cinema’s…",
     "link": "https://www.thehindu.com/entertainment/kiff-2026-suchitra-sen-and-soumitra-chatterjees-saat-pake-bandha-gets-a-restored-version/article71817760.ece",
     "source": "The Hindu",
     "date": "2026-12-18T09:19:20.000Z",
     "event": true
+   },
+   {
+    "title": "6 accused in Chinakuri mine blast nabbed, hunt on for 4 more: CM Suvendu Adhikari",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/6-accused-in-chinakuri-mine-blast-nabbed-hunt-on-for-4-more-cm-suvendu-adhikari/articleshow/136883525.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:30:00.000Z"
+   },
+   {
+    "title": "Heart attack death, morgue visits add to kin’s trauma",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/heart-attack-death-morgue-visits-add-to-kins-trauma/articleshow/136883513.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:29:00.000Z"
+   },
+   {
+    "title": "Choking fumes, cracked walls force locals out of village",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/choking-fumes-cracked-walls-force-locals-out-of-village/articleshow/136883514.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:29:00.000Z"
+   },
+   {
+    "title": "Coffins reach Chinakuri, mark death of hope",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/coffins-reach-chinakuri-mark-death-of-hope/articleshow/136883519.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:15:00.000Z"
+   },
+   {
+    "title": "Park Street Christmas celebrations start today, 2nd phase called off",
+    "summary": "Govt Cites Mine Disaster, Seniors To Skip Event",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/park-street-christmas-celebrations-start-today-2nd-phase-called-off/articleshow/136883449.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:12:00.000Z"
+   },
+   {
+    "title": "CPM neta Tapan Ghosh arrested",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/cpm-neta-tapan-ghosh-arrested/articleshow/136883424.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:11:00.000Z"
+   },
+   {
+    "title": "Lights on, dais set, Bow Barracks ready for festivity",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/lights-on-dais-set-bow-barracks-ready-for-festivity/articleshow/136883406.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:10:00.000Z"
+   },
+   {
+    "title": "Rail junior min inspects IT Centre Metro stn",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/rail-junior-min-inspects-it-centre-metro-stn/articleshow/136883394.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:09:00.000Z"
    },
    {
     "title": "Govt plans police force for tourists",
@@ -3862,20 +3909,6 @@
     "date": "2026-12-19T14:52:08.000Z"
    },
    {
-    "title": "Bengal looks to Indore’s door-to-door waste management model to improve sanitation across civic bodies",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/bengal-looks-to-indores-door-to-door-waste-management-model-to-improve-sanitation-across-civic-bodies/articleshow/136879276.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T14:34:09.000Z"
-   },
-   {
-    "title": "SER steps up water quality checks, cleans all station and colony water tanks",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/ser-steps-up-water-quality-checks-cleans-all-station-and-colony-water-tanks/articleshow/136878265.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T13:40:19.000Z"
-   },
-   {
     "title": "Police serve fresh notice to Abhishek Banerjee over alleged irregularities in Sebashray camps",
     "summary": "“A team from Bishnupur police station visited the Diamond Harbour MP's Kalighat residence to seek answers to several queries that investigators said remained unresolved,” an official said",
     "link": "https://www.thehindu.com/news/national/west-bengal/police-serve-fresh-notice-to-abhishek-banerjee-over-alleged-irregularities-in-sebashray-camps/article71835057.ece",
@@ -3890,46 +3923,11 @@
     "date": "2026-12-19T09:28:28.000Z"
    },
    {
-    "title": "Gajak in Delhi, nolen gur in Kolkata, malaiyo in Lucknow and ponk in Surat; the small-batch winter sweets Indian cities wait all year for, with queues forming at dawn and trays often empty well before noon on weekends",
-    "summary": "Winter brings seasonal treats across India. Delhi’s gajak blends sesame and jaggery, with prices varying by ingredients and preparation. Kolkata sweets use nolen gur, or date palm jaggery, so shoppers are urged to check…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/gajak-in-delhi-nolen-gur-in-kolkata-malaiyo-in-lucknow-and-ponk-in-surat-the-small-batch-winter-sweets-indian-cities-wait-all-year-for-with-queues-forming-at-dawn-and-trays-often-empty-well-before-noon-on-weekends/articleshow/136871869.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T08:48:25.000Z"
-   },
-   {
     "title": "At Asansol’s Chinakuri mine, cheap coal, cheaper lives",
     "summary": "On the evening of December 13, about 61 miners were buried in the tunnels of a coal mine, hundreds of metres underground, after an explosion in West Bengal’s Paschim Bardhaman district. After five days of rescue…",
     "link": "https://www.thehindu.com/news/national/west-bengal/at-asansols-chinakuri-mine-cheap-coal-cheaper-lives/article71830863.ece",
     "source": "The Hindu",
     "date": "2026-12-19T08:39:44.000Z"
-   },
-   {
-    "title": "A Kolkata couple books Rs 64.73 lakh apartment, pays Rs 6.80 lakh and takes Rs 51.25 lakh home loan, developer fails to complete construction by extended deadline; consumer commission orders refund, Rs 50,000 compensation and Rs 10,000 legal costs",
-    "summary": "After a couple’s apartment remained unfinished beyond its extended handover date, a Kolkata consumer commission ordered the developer to return Rs 6.80 lakh and Rs 11,500 in documentation charges. It rejected the…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/a-kolkata-couple-books-rs-64-73-lakh-apartment-pays-rs-6-80-lakh-and-takes-rs-51-25-lakh-home-loan-developer-fails-to-complete-construction-by-extended-deadline-consumer-commission-orders-refund-rs-50000-compensation-and-rs-10000-legal-costs/articleshow/136867778.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T03:48:15.000Z"
-   },
-   {
-    "title": "Pregnant woman among four relatives to fall ill",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/pregnant-woman-among-four-relatives-to-fall-ill/articleshow/136862217.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T00:29:00.000Z"
-   },
-   {
-    "title": "Bengal naturalists find new non-luminous firefly on Himalayan foothills",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/bengal-naturalists-find-new-non-luminous-firefly-on-himalayan-foothills/articleshow/136862938.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T00:29:00.000Z"
-   },
-   {
-    "title": "Phone, shoes, bangles: Kin look for clues in lockers",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/phone-shoes-bangles-kin-look-for-clues-in-lockers/articleshow/136862188.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T00:28:00.000Z"
    },
    {
     "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
@@ -4473,11 +4471,27 @@
   ],
   "flash": [
    {
-    "title": "Melania Trump calls Republican lawmaker's Epstein files claims 'baseless lies'",
+    "title": "Virat Kohli of 2014-19 is back: Shubman Gill praises Virat Kohli after Ahmedabad ton",
     "summary": "",
-    "link": "https://www.indiatoday.in/world/story/melania-trump-calls-republican-thomas-massies-epstein-files-claims-baseless-lies-3065110-2026-12-20?utm_source=rss",
+    "link": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-shubman-gill-india-sri-lanka-odi-series-win-3065104-2026-12-20?utm_source=rss",
     "source": "India Today",
-    "date": "2026-12-19T21:08:49.000Z",
+    "date": "2026-12-19T21:30:00.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
+    "summary": "A Texas truck driver left with permanent nerve damage and multiple fractures after a 2024 collision with an oilfield truck has been awarded $34.5 million along with his wife. A jury held Cudd Pressure Control…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:25:00.000Z",
+    "category": "international"
+   },
+   {
+    "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
+    "summary": "A California jury has awarded veterinarian Yolanda Cassidy $6 million after finding in her favour over a sheriff's department memo that falsely claimed she had examined a police dog that died in a hot patrol car…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:20:00.000Z",
     "category": "international"
    },
    {
@@ -4489,28 +4503,12 @@
     "category": "sports"
    },
    {
-    "title": "Ackerman's aggressive ton leads South Africa to 160-2 after England sets up daunting target of 551",
-    "summary": "South Africa had cut the target to 391 and reached 160-2 at stumps with captain Temba Bavuma not out on 16, but still the home team has plenty of work to do on a wicket that at times had showed variable bounce",
-    "link": "https://www.thehindu.com/sport/cricket/ackermans-aggressive-ton-leads-south-africa-to-160-2-after-england-sets-up-daunting-target-of-551/article71836344.ece",
-    "source": "The Hindu",
-    "date": "2026-12-19T20:58:35.000Z",
-    "category": "sports"
-   },
-   {
     "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
     "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
     "source": "The Hindu",
     "date": "2026-12-19T20:57:25.000Z",
     "category": "national"
-   },
-   {
-    "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-    "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-    "link": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-19T20:56:48.000Z",
-    "category": "international"
    },
    {
     "title": "Can’t claim maintenance after brief live-in, says Supreme Court",

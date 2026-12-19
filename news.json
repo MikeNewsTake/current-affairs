@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-19T21:39:52.400Z",
+ "updated": "2026-12-19T22:08:52.848Z",
  "categories": {
   "national": [
+   {
+    "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+    "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+    "source": "The Hindu",
+    "date": "2026-12-19T22:01:45.000Z"
+   },
    {
     "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
     "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
@@ -274,16 +281,23 @@
     "link": "https://www.indiatoday.in/india/video/india-announces-three-major-bilateral-trade-agreements-with-us-eu-and-canada-ytvd-3065098-2026-12-19?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-19T18:13:33.000Z"
-   },
-   {
-    "title": "‘Tarang 2026’ showcases students’ artistic talents at Oakridge International School",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/tarang-2026-showcases-students-artistic-talents-at-oakridge-international-school/article71835849.ece",
-    "source": "The Hindu",
-    "date": "2026-12-19T18:08:40.000Z"
    }
   ],
   "international": [
+   {
+    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+    "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T22:00:39.000Z"
+   },
+   {
+    "title": "Police fire tear gas as anti-government protests sweep France",
+    "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T21:53:46.000Z"
+   },
    {
     "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
     "summary": "A Texas truck driver left with permanent nerve damage and multiple fractures after a 2024 collision with an oilfield truck has been awarded $34.5 million along with his wife. A jury held Cudd Pressure Control…",
@@ -549,23 +563,16 @@
     "link": "https://www.indiatoday.in/world/story/lampedusa-migrant-shipwreck-four-more-bodies-recovered-3065078-2026-12-19?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-19T17:35:48.000Z"
-   },
-   {
-    "title": "US boy, 11, raises money for Australia wildlife trip after earning $7,000 selling cookies for San Diego Zoo visit",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-six-year-old-american-boy-wanted-to-work-at-san-diego-zoo-so-he-sold-cookies-and-earned-over-7000-to-visit-it-at-11-he-is-taking-pet-sitting-jobs-to-fund-a-new-wildlife-adventure-in-australia/articleshow/136882285.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T17:32:32.000Z"
-   },
-   {
-    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-19T17:22:40.000Z"
    }
   ],
   "sports": [
+   {
+    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+    "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-19T21:58:13.000Z"
+   },
    {
     "title": "Virat Kohli of 2014-19 is back: Shubman Gill praises Virat Kohli after Ahmedabad ton",
     "summary": "",
@@ -838,13 +845,6 @@
     "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/one-game-at-a-time-player-of-the-series-rohit-sharma-keen-to-stay-in-the-present/articleshow/136881910.cms",
     "source": "Times of India",
     "date": "2026-12-19T17:10:15.000Z"
-   },
-   {
-    "title": "Virat Kohli, Gautam Gambhir end 2026 with a brief handshake, little eye contact",
-    "summary": "",
-    "link": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-gautam-gambhir-handshake-ahmedabad-odi-century-sri-lanka-3065064-2026-12-19?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-19T17:01:11.000Z"
    }
   ],
   "business": [
@@ -1413,6 +1413,13 @@
   ],
   "health": [
    {
+    "title": "Doctors could have saved my husband's life - but they let him die",
+    "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-19T22:01:06.000Z"
+   },
+   {
     "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
     "summary": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
     "link": "https://www.bbc.co.uk/news/articles/cq1j633rpwn0o?at_medium=RSS&at_campaign=rss",
@@ -1684,13 +1691,6 @@
     "link": "https://www.hindustantimes.com/lifestyle/health/obesity-is-more-than-a-weight-concern-doctors-explain-how-excess-body-fat-may-influence-upper-and-lower-stomach-cancer-risk-101797579701162.html",
     "source": "Hindustan Times",
     "date": "2026-12-18T10:53:22.000Z"
-   },
-   {
-    "title": "Dermatologist explains what happens to your scalp when you regularly sleep with wet hair",
-    "summary": "Washing your hair at night: Know what this simple habit can do to your scalp health!",
-    "link": "https://www.hindustantimes.com/lifestyle/health/dermatologist-explains-what-happens-to-your-scalp-when-you-regularly-sleep-with-wet-hair-101797581812559.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-18T10:43:59.000Z"
    }
   ],
   "editorials": [
@@ -2259,6 +2259,13 @@
   ],
   "govt": [
    {
+    "title": "7th Global Fintech Fest 2026 - Press Information Bureau",
+    "summary": "7th Global Fintech Fest 2026 Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94eThFdHJQVUdLWGRGUEtvajlnb0lCR0U0cnNwRkV4Qzk1RlF6NXQwVDg0YjZvVG1id0xHanE0d01oUVA2SXB5N09ycDU2SlY2N1QzREtURDhaeV9BRXFINkE0Z1B6LUFzUDhadDNHRHg4al8zREVN?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-19T18:03:02.000Z"
+   },
+   {
     "title": "IHM Lucknow organises event to promote the culinary heritage of Varanasi - Press Information Bureau",
     "summary": "IHM Lucknow organises event to promote the culinary heritage of Varanasi Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfQ1JtTVlWeGRGRFZka1dyQml5aXVFckJ3RDBiWTJ0bHZBeTg2Tkh4NEcwNXpReG1yakRRRFRyNjI2ZDVCTHdkQVUwa1dWUkpxVzdoanNack1lSmVucTcyU2hyYng0N3VXVXdV?oc=5",
@@ -2528,13 +2535,6 @@
     "title": "Cabinet approves continuation of Postal Operations Scheme with an outlay of Rs. 1,141 Crore for 16th Finance Commission Cycle (FY 2026-27 to FY 2030-31) - Press Information Bureau",
     "summary": "Cabinet approves continuation of Postal Operations Scheme with an outlay of Rs. 1,141 Crore for 16th Finance Commission Cycle (FY 2026-27 to FY 2030-31) Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPUk5aNjdJVTMwQmNuTHB6X3JzQlpBZ1dFOGhBVnpUTTlDZUxneThmZWt0N2w5Y2JKOEVMSllmVWhMdVJuTmE2cVhiZHgwdFZRX0JiWWVSTVd6b1F6UmZ0Yng0MkpvbWZoTHhJMVhmWG9WdkhGdGl4VjMyX3ozZlZCOER1U09RT00yS3NMZXlnMzJvdHY1ZGpzWV9mWWtTUGV0enEtN0lSbmJfb0s3MnNYYWV4NjFwZ1MyWG4zbVF2dkw2WW5PaGpmRnIxRGxUOGswSGhrM3lLUFF1T1ZhaGZfcFpYRDB5Rk05RE1EeHNIX0hJSU5Wd3VNWUhhSGtQZlVMYUFCMlhVb05uejdyei1vbVU4TGZoeU1qLW9ZWDAyNTJ3b1BxTXZrTFBpNlJYX0xZRzZ3X1JOMEYyMUR2d1VNM3pXNDVQdFJsSHZYTTRkM1YwYkxyMWhXX19XTXdIU1I3em9uSGp5c1N5RnB6bnZYOFFWdEFNYmhwaFZSSg?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-18T10:05:00.000Z"
-   },
-   {
-    "title": "‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit - Press Information Bureau",
-    "summary": "‘India First’ propels farmers onto the global stage: Union Agriculture Minister Shri Shivraj Singh Chouhan on PM Modi's historic visit Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yTVBYNG9ieWpRTWNQSzBrMXZtbU50c25kZWtlemFMdGFYTGxNVG0ybURkLUxaY3dhZnF6emtvSWlnSUdkREEwV1F6bmg1SnV2QUVHYWtuWnNoS01VS2x0RFU4eUZpQVpPRVJn?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-18T10:05:00.000Z"
    }
@@ -3181,6 +3181,13 @@
   ],
   "city-bengaluru": [
    {
+    "title": "Bengaluru traders protest online trade licence rules over mandatory OC, NOCs and GST details",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-traders-protest-online-trade-licence-rules-over-mandatory-oc-nocs-and-gst-details/articleshow/136883548.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:32:00.000Z"
+   },
+   {
     "title": "Custody dispute: Karnataka High Court directs Bengaluru mother to return to United States with son",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/bengaluru/custody-dispute-karnataka-high-court-directs-bengaluru-mother-to-return-to-united-states-with-son/articleshow/136883348.cms",
@@ -3382,13 +3389,6 @@
     "link": "https://timesofindia.indiatimes.com/city/bengaluru/rooftop-parties-in-bengaluru-five-star-hotel-packages-in-mumbai-or-beach-clubs-in-goa-a-city-by-city-guide-to-new-years-eve-2027-with-ticket-prices-police-advisories-late-night-transport-options-and-safety-tips-for-partygoers/articleshow/136874005.cms",
     "source": "Times of India",
     "date": "2026-12-19T10:25:12.000Z"
-   },
-   {
-    "title": "Bengaluru woman slaps cop during heated argument on HSR Layout, video goes viral",
-    "summary": "A video showed a woman arguing and slapping police in Bengaluru’s HSR Layout. She allegedly behaved aggressively and picked fights with people nearby, including police personnel responding to the situation. The…",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengalurus-hsr-layout-sees-road-side-drama-as-woman-gets-into-heated-arguments-with-cops-video-surfaces/articleshow/136871463.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T07:35:43.000Z"
    },
    {
     "title": "At least 2,420 drought-hit gram panchayats in Karnataka record fewer days of work under VB-G RAM G than MGNREGA: Analysis",
@@ -3755,6 +3755,20 @@
     "event": true
    },
    {
+    "title": "Academics write to Prez, seeking to revoke V-B prof’s suspension",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/academics-write-to-prez-seeking-to-revoke-v-b-profs-suspension/articleshow/136883659.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:52:00.000Z"
+   },
+   {
+    "title": "Drilling rig deployed to assess condition, extract toxic gases",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/drilling-rig-deployed-to-assess-condition-extract-toxic-gases/articleshow/136883555.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:47:00.000Z"
+   },
+   {
     "title": "6 accused in Chinakuri mine blast nabbed, hunt on for 4 more: CM Suvendu Adhikari",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/kolkata/6-accused-in-chinakuri-mine-blast-nabbed-hunt-on-for-4-more-cm-suvendu-adhikari/articleshow/136883525.cms",
@@ -3893,20 +3907,6 @@
     "link": "https://timesofindia.indiatimes.com/city/kolkata/nri-bengalis-to-explore-business-sports-and-cultural-ties-at-kolkata-meet/articleshow/136880390.cms",
     "source": "Times of India",
     "date": "2026-12-19T15:39:40.000Z"
-   },
-   {
-    "title": "Hasina sets herself another ‘return’ deadline",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/hasina-sets-herself-another-return-deadline/articleshow/136880327.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T15:35:08.000Z"
-   },
-   {
-    "title": "Kunal left out of TMC’s social media meeting at Kalighat",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/kunal-left-out-of-tmcs-social-media-meeting-at-kalighat/articleshow/136879618.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T14:52:08.000Z"
    },
    {
     "title": "Police serve fresh notice to Abhishek Banerjee over alleged irregularities in Sebashray camps",
@@ -4116,6 +4116,27 @@
   ],
   "city-hyderabad": [
    {
+    "title": "Telangana drug probe goes global, Eagle team set for Thailand",
+    "summary": "Probe Uncovers 80 Carriers, 200 Bangkok Trips, Rs 1 Cr Hawala Trail; Foreign Business Links Under Lens",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-drug-probe-goes-global-eagle-team-set-for-thailand/articleshow/136883535.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:30:00.000Z"
+   },
+   {
+    "title": "Hyderabad Police Mandate Drug Tests for DJs at New Year Parties",
+    "summary": "Organisers to Face NDPS Action if DJs Test Positive",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-police-mandate-drug-tests-for-djs-at-new-year-parties/articleshow/136883537.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:30:00.000Z"
+   },
+   {
+    "title": "Four arrested for stone-pelting at Andhra Jyothy-ABN office",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/four-arrested-for-stone-pelting-at-andhra-jyothy-abn-office/articleshow/136883536.cms",
+    "source": "Times of India",
+    "date": "2026-12-19T21:30:00.000Z"
+   },
+   {
     "title": "EFLU to hold second convocation on Dec 21; 540 students & scholars to receive degrees",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/hyderabad/eflu-to-hold-second-convocation-on-dec-21-540-students-scholars-to-receive-degrees/articleshow/136881837.cms",
@@ -4277,25 +4298,11 @@
     "date": "2026-12-19T12:11:45.000Z"
    },
    {
-    "title": "Aurobindo Pharma acquires 70% stake in US firm Lightning Intermediate for $115.5M in cash",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/aurobindo-pharma-acquires-70-stake-in-us-firm-lightning-intermediate-for-115-5m-in-cash/articleshow/136875289.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T11:26:45.000Z"
-   },
-   {
     "title": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
     "summary": "In the backdrop of Telangana High Court pronounced on Saturday, the Election Commission of India has to take a call on conducting by-election in Khairatabad",
     "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-order-rejects-vijaya-reddys-contention-clears-path-to-conduct-by-poll-in-khairatabad/article71834837.ece",
     "source": "The Hindu",
     "date": "2026-12-19T11:13:36.000Z"
-   },
-   {
-    "title": "Congress’ True Colours Exposed Once Again on Tummidihatti Project: Harish Rao",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/congress-true-colours-exposed-once-again-on-tummidihatti-project-harish-rao/articleshow/136874421.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T10:38:24.000Z"
    },
    {
     "title": "Hyderabad Book Fair open till December 28",
@@ -4310,13 +4317,6 @@
     "link": "https://www.thehindu.com/news/national/telangana/congress-bjp-condemn-attack-on-telugu-media-office-in-hyderabad-demand-stern-action/article71834608.ece",
     "source": "The Hindu",
     "date": "2026-12-19T10:00:05.000Z"
-   },
-   {
-    "title": "Telangana revenue department asks HMDA to cancel villa project permissions after alleged feeder channel encroachment; 11 pillars and basement structures demolished",
-    "summary": "Hyderabad revenue officials asked HMDA to verify approvals and cancel permissions for a villa project accused of encroachment. Irrigation officials confirmed construction had entered Chinna Cheruvu's feeder channel…",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-revenue-department-asks-hmda-to-cancel-villa-project-permissions-after-alleged-feeder-channel-encroachment-11-pillars-and-basement-structures-demolished/articleshow/136873379.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T09:49:44.000Z"
    },
    {
     "title": "Former Minister’s brother had 50 stab wounds on his body: Telangana police",
@@ -4471,6 +4471,46 @@
   ],
   "flash": [
    {
+    "title": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+    "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+    "source": "The Hindu",
+    "date": "2026-12-19T22:01:45.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Doctors could have saved my husband's life - but they let him die",
+    "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-19T22:01:06.000Z",
+    "category": "health"
+   },
+   {
+    "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+    "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T22:00:39.000Z",
+    "category": "international"
+   },
+   {
+    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+    "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-19T21:58:13.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Police fire tear gas as anti-government protests sweep France",
+    "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-19T21:53:46.000Z",
+    "category": "international"
+   },
+   {
     "title": "Virat Kohli of 2014-19 is back: Shubman Gill praises Virat Kohli after Ahmedabad ton",
     "summary": "",
     "link": "https://www.indiatoday.in/sports/cricket/story/virat-kohli-century-shubman-gill-india-sri-lanka-odi-series-win-3065104-2026-12-20?utm_source=rss",
@@ -4479,43 +4519,11 @@
     "category": "sports"
    },
    {
-    "title": "Texas couple wins $34.5 million after oilfield truck crash leaves man permanently injured",
-    "summary": "A Texas truck driver left with permanent nerve damage and multiple fractures after a 2024 collision with an oilfield truck has been awarded $34.5 million along with his wife. A jury held Cudd Pressure Control…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-texas-truck-driver-was-unable-to-return-to-work-following-a-2024-crash-involving-an-oilfield-companys-truck-a-jury-has-awarded-him-and-his-wife-more-than-34-5-million-following-a-two-week-trial/articleshow/136843795.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T21:25:00.000Z",
-    "category": "international"
-   },
-   {
-    "title": "California vet awarded $6 million after being wrongly linked to death of bomb-sniffing police dog",
-    "summary": "A California jury has awarded veterinarian Yolanda Cassidy $6 million after finding in her favour over a sheriff's department memo that falsely claimed she had examined a police dog that died in a hot patrol car…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-california-veterinarian-was-named-in-a-sheriffs-memo-as-having-examined-a-police-dog-that-died-in-a-hot-car-despite-never-seeing-the-animal-a-jury-has-now-awarded-her-6-million-in-a-lawsuit-against-the-county/articleshow/136870922.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T21:20:00.000Z",
-    "category": "international"
-   },
-   {
-    "title": "Haaland fires Man City to victory over Hull, Liverpool sink Spurs",
-    "summary": "The prolific Norway striker has seven goals in his last six games and 19 in all competitions for City this season.",
-    "link": "https://www.thehindu.com/sport/football/haaland-fires-man-city-to-victory-over-hull-liverpool-sink-spurs/article71836345.ece",
-    "source": "The Hindu",
-    "date": "2026-12-19T20:58:37.000Z",
-    "category": "sports"
-   },
-   {
     "title": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
     "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
     "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
     "source": "The Hindu",
     "date": "2026-12-19T20:57:25.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Can’t claim maintenance after brief live-in, says Supreme Court",
-    "summary": "In clarifying maintenance claims, the Supreme Court distinguished enduring partnerships from short-lived cohabitation: a brief live-in arrangement alone does not create marriage rights or support obligations. A woman…",
-    "link": "https://timesofindia.indiatimes.com/india/cant-claim-maintenance-after-brief-live-in-says-supreme-court/articleshow/136884975.cms",
-    "source": "Times of India",
-    "date": "2026-12-19T20:37:17.000Z",
     "category": "national"
    },
    {
@@ -4551,6 +4559,14 @@
     "category": "entertainment"
    },
    {
+    "title": "7th Global Fintech Fest 2026 - Press Information Bureau",
+    "summary": "7th Global Fintech Fest 2026 Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94eThFdHJQVUdLWGRGUEtvajlnb0lCR0U0cnNwRkV4Qzk1RlF6NXQwVDg0YjZvVG1id0xHanE0d01oUVA2SXB5N09ycDU2SlY2N1QzREtURDhaeV9BRXFINkE0Z1B6LUFzUDhadDNHRHg4al8zREVN?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-19T18:03:02.000Z",
+    "category": "govt"
+   },
+   {
     "title": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
     "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
     "link": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
@@ -4581,22 +4597,6 @@
     "source": "PIB via Google News",
     "date": "2026-12-19T16:37:00.000Z",
     "category": "govt"
-   },
-   {
-    "title": "TDB-DST supports Development and Commercialisation of Indigenous 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd. - Press Information Bureau",
-    "summary": "TDB-DST supports Development and Commercialisation of Indigenous 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd. Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOY0JUSEpBMjNUcV9FajN4ZWI0UHQ0d2wzQTZiVFRSa2tiQVowUmhwcndxLV9yWVZNWXZNY0pDVnBWeWxkeDZvajRmNl91SU5nemFBT0VCd1BtRUJRcmpoTWxGR1QyNFpQYkdLWFFQekg5RkRIaWRaWEVadnJDcTM2amxVUFlNNkJtQ01tcUVFb0VTV3puTlluVE5OZEoxNDR2WXZ5d2xXNml4OEpLVVp6eEFtUlNsa3lBQ0pfcV9EUGFyN2l5d3RoME03Z3h5aG80Tklwd0FuMW1yX1FMQ0VkTnJ0V2VkbVNVWkl0b0NJWGh5UVpEd0hPdlZ3ZnJjdGx5SDd0b283Qm9oUDZJYTJDTVVhWl81QWoyQ0dHQ0NrMDJxZlIxa1pfX0dpTmlYZm9TSUxzbHVXYlBhVERMbEZ3Z2QwOWRlVVZ4S1VyWUhRbDNOaVUwODRoblBoR254b1JkMlBFTXdvRW1LNF9NMVY5Z2xvUURsQWFKUHhGUFJR?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-19T16:37:00.000Z",
-    "category": "govt"
-   },
-   {
-    "title": "Preventive dose of statins means lower deaths and hospitalisation from cardiac disease: study",
-    "summary": "Researchers at the University of Glasgow investigated the long-term impact of taking preventive statin treatment, comparing data from both arms of the original study: those originally given statin treatment and those…",
-    "link": "https://www.thehindu.com/sci-tech/health/preventive-dose-of-statins-means-lower-deaths-and-hospitalisation-from-cardiac-disease-study/article71835706.ece",
-    "source": "The Hindu",
-    "date": "2026-12-19T16:27:21.000Z",
-    "category": "health"
    }
   ]
  },

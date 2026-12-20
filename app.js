@@ -102,13 +102,20 @@ function findStory(link) {
   for (const k in cats) { const hit = (cats[k] || []).find((i) => i.link === link); if (hit) return hit; }
   return null;
 }
+function allPicks() {
+  // Picks from the Google Form (collected into news.json) come first, then any in picks.txt.
+  const out = [];
+  for (const p of ((data && data.picks) || []).concat(picks)) if (p && p.link && !out.some((o) => o.link === p.link)) out.push(p);
+  return out.slice(0, 5);
+}
 function picksHtml() {
-  if (!picks.length || current !== active()[0]) return "";
-  return `<section class="picks"><h3>★ Mike's Pick</h3>` + picks.map((p) => {
+  const list = allPicks();
+  if (!list.length || current !== active()[0]) return "";
+  return `<section class="picks"><h3>★ Mike's Pick</h3>` + list.map((p) => {
     const story = findStory(p.link);
     let host = ""; try { host = new URL(p.link).hostname.replace(/^www\./, ""); } catch {}
     const title = p.title || (story && story.title) || "Read this story on " + host;
-    const src = (story && story.source) || host;
+    const src = p.source || (story && story.source) || host;
     const url = esc(safeUrl(p.link));
     const share = "https://wa.me/?text=" + encodeURIComponent(`${title}\n${p.link}${p.note ? "\n\nMike: " + p.note : ""}\n\nvia ${APP_NAME}: ${appUrl()}`);
     return `<div class="pick">

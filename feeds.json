@@ -1,4 +1,5 @@
 {
+  "picksCsv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRTt_b28bCtpZk8QUnLQ-6f9N1EubnaOin6cUih483P9F1sKDG-Ulrmy5IEks02Edoc20d97mCs_OsT/pub?gid=1845216442&single=true&output=csv",
   "_note": "Edit this file to add, remove or change news sources. Each feed must be the publisher's own official RSS feed, and its terms must allow showing headlines with a link back. Feeds that stop working are skipped automatically.",
   "categories": [
     {

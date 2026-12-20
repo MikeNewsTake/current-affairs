@@ -2,6 +2,7 @@
 const APP_NAME = "YOs Current Affairs";
 const CONTACT_EMAIL = "";   // optional: a contact email shown in the app. Leave "" to hide it. Use a separate email made for the app, not your personal one.
 const DATA_URL = "news.json";
+const PICKS_URL = "picks.txt";   // Mike's Pick: edit picks.txt on GitHub to change it
 // ---------------------------------
 
 const CATEGORIES = [
@@ -82,10 +83,52 @@ function renderTabs() {
   $("tabs").innerHTML = tabs.map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.id === "city" && cityName() ? "Local News: " + cityName() : c.name)}</button>`).join("");
 }
 
+// ---- Mike's Pick (from picks.txt) ----
+// Each pick: a headline line (optional), the link, then a note (optional). A blank line between picks.
+// Lines starting with # are instructions and are skipped. A pasted "via YOs Current Affairs…" line is skipped too.
+let picks = [];
+function parsePicks(text) {
+  const out = [];
+  String(text || "").replace(/\r/g, "").split(/\n\s*\n/).forEach((block) => {
+    const lines = block.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#") && !/^via YOs/i.test(l));
+    const li = lines.findIndex((l) => /^https?:\/\/\S+$/i.test(l));
+    if (li < 0) return;
+    out.push({ link: lines[li], title: lines.slice(0, li).join(" "), note: lines.slice(li + 1).join(" ") });
+  });
+  return out.slice(0, 5);
+}
+function findStory(link) {
+  const cats = (data && data.categories) || {};
+  for (const k in cats) { const hit = (cats[k] || []).find((i) => i.link === link); if (hit) return hit; }
+  return null;
+}
+function picksHtml() {
+  if (!picks.length || current !== active()[0]) return "";
+  return `<section class="picks"><h3>★ Mike's Pick</h3>` + picks.map((p) => {
+    const story = findStory(p.link);
+    let host = ""; try { host = new URL(p.link).hostname.replace(/^www\./, ""); } catch {}
+    const title = p.title || (story && story.title) || "Read this story on " + host;
+    const src = (story && story.source) || host;
+    const url = esc(safeUrl(p.link));
+    const share = "https://wa.me/?text=" + encodeURIComponent(`${title}\n${p.link}${p.note ? "\n\nMike: " + p.note : ""}\n\nvia ${APP_NAME}: ${appUrl()}`);
+    return `<div class="pick">
+      <a class="pt" href="${url}" rel="noopener noreferrer">${esc(title)}</a>
+      ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
+      <div class="pa"><span class="ps">${esc(src)}</span><a href="${url}" rel="noopener noreferrer">Read →</a><a href="${esc(share)}" rel="noopener noreferrer">Share</a></div>
+    </div>`;
+  }).join("") + `</section>`;
+}
+async function fetchPicks() {
+  try {
+    const r = await fetch(PICKS_URL + "?t=" + Date.now(), { cache: "no-store" });
+    if (r.ok) picks = parsePicks(await r.text());
+  } catch {}
+}
+
 let shown = [];
 function renderList() {
   if (!data && current !== "saved") { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
-  const banner = data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "";
+  const banner = (data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "") + picksHtml();
   if (current === "city" && !cityName()) { $("list").innerHTML = `<div class="empty">Choose your city to see its local news.<br><br><button class="save" style="max-width:260px" data-action="sheet">Choose city</button></div>`; return; }
   const head = current === "city" ? `<div class="cityhead"><span>Local news in ${esc(cityName())}</span><button data-action="sheet">Change city</button></div>` : "";
   const key = current === "city" ? "city-" + city : current;
@@ -128,6 +171,7 @@ function render() {
 
 async function fetchNews() {
   $("updated").textContent = "Updating…";
+  const picksDone = fetchPicks();
   try {
     if (window.NEWS_DATA) { data = window.NEWS_DATA; }
     else {
@@ -138,6 +182,7 @@ async function fetchNews() {
   } catch (e) {
     if (!data) data = { categories: {} };
   }
+  await picksDone;
   render();
 }
 
@@ -177,7 +222,10 @@ const sectionName = () => (current === "saved" ? "Saved" : current === "city" ? 
 count(standalone ? "/opened-home-screen" : "/opened-link", standalone ? "App opened (home screen)" : "App opened (link)", false);
 $("list").addEventListener("click", (e) => {
   const link = e.target.closest("a[href^=http]");
-  if (link) count((link.href.startsWith("https://wa.me") ? "share/" : "story/") + current, (link.href.startsWith("https://wa.me") ? "Shared to WhatsApp: " : "Story opened: ") + sectionName(), true);
+  if (link) {
+    const wa = link.href.startsWith("https://wa.me"), pick = !!link.closest(".picks");
+    count((wa ? "share/" : "story/") + (pick ? "mikes-pick" : current), (wa ? "Shared to WhatsApp: " : "Story opened: ") + (pick ? "Mike's Pick" : sectionName()), true);
+  }
   if (e.target.closest("[data-action=sheet]")) { openSheet(); return; }
   const b = e.target.closest("button[data-n]"); if (!b) return;
   const item = shown[+b.dataset.n]; if (!item) return;

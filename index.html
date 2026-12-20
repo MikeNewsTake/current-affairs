@@ -7,6 +7,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>YOs Current Affairs</title>
 <meta name="description" content="Today's headlines from India and the world, by category. Tap any story to read it on the publisher's website.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="YOs Current Affairs">
+<meta property="og:title" content="YOs Current Affairs">
+<meta property="og:description" content="Today's news from India and the world, sorted by topic and updated every 30 minutes. Free, no sign-up, with Mike's Pick of the day.">
+<meta property="og:url" content="https://mikenewstake.github.io/current-affairs/">
+<meta property="og:image" content="https://mikenewstake.github.io/current-affairs/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YOs Current Affairs: today's news from India and the world, sorted by topic">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f3d5e">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
@@ -77,6 +87,16 @@
   .act { border: 1px solid var(--line); background: none; color: var(--text); border-radius: 999px; padding: 6px 12px;
     font: inherit; font-size: 13px; cursor: pointer; text-decoration: none; }
   .act.on { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+  .picks { background: var(--card); border: 2px solid var(--accent); border-radius: 14px; padding: 12px 14px 4px; margin-bottom: 14px; }
+  .picks h3 { margin: 0 0 6px; font-size: 13px; letter-spacing: .6px; text-transform: uppercase; color: var(--accent); }
+  .pick { padding: 8px 0 10px; border-top: 1px solid var(--line); }
+  .pick:first-of-type { border-top: 0; }
+  .pick a.pt { color: var(--text); text-decoration: none; font-weight: 600; font-size: 16.5px; line-height: 1.35; display: block; }
+  .pick .note { margin: 5px 0 6px; font-size: 14.5px; color: var(--text); }
+  .pick .note::before { content: "Mike: "; font-weight: 600; color: var(--accent); }
+  .pick .pa { display: flex; gap: 14px; font-size: 13.5px; }
+  .pick .pa a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .pick .ps { color: var(--muted); font-size: 13px; }
 </style>
 </head>
 <body>

@@ -1,0 +1,16 @@
+# MIKE'S PICK
+# Your picks show in a box at the top of the app.
+#
+# How to add a pick:
+#   Line 1: the headline (you can leave it out; the app finds it if the story is in the app)
+#   Line 2: the link to the story
+#   Line 3: your note to your mentees (optional)
+# Leave one empty line between picks. Up to 5 picks are shown.
+# To change the picks, delete the old ones and add new ones.
+# Lines that start with # (like these) are only instructions. Mentees never see them.
+#
+# Example (remove the # at the start of each line to use it):
+# India's GDP grows 7.2% in the July–September quarter
+# https://www.thehindu.com/business/Economy/example-story/article12345.ece
+# Read this before your interview: know the growth number and what drove it.
+

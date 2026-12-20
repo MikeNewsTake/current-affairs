@@ -102,6 +102,56 @@ function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
     .slice(0, MAX_PER_CATEGORY);
 }
 
+// ---- Mike's Pick from the Google Form ----
+// The form's answers go to a Google Sheet; its "Sheet1" tab lists only Mike's own picks
+// (time, link, note) and is published as CSV. Picks older than PICK_MAX_AGE_HOURS drop off.
+const PICK_MAX_AGE_HOURS = 48;
+const MAX_PICKS = 5;
+
+function parseCsv(text) {
+  const rows = []; let row = [], cell = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"') { if (text[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else if (c !== "\r") cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
+}
+
+const normLink = (u) => { try { const x = new URL(u); x.hash = ""; [...x.searchParams.keys()].filter((k) => /^utm_|^ref$|^fbclid$/i.test(k)).forEach((k) => x.searchParams.delete(k)); return x.toString().replace(/\/$/, ""); } catch { return u; } };
+
+async function pageTitle(url) {
+  try {
+    const html = await fetchText(url);
+    const m = html.match(/<meta[^>]+property=["']og:title["'][^>]+content=["']([^"']+)["']/i) || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:title["']/i) || html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+    return m ? clean(m[1]).slice(0, 200) : "";
+  } catch { return ""; }
+}
+
+async function collectPicks(csvUrl, categories, report) {
+  const rows = parseCsv(await fetchText(csvUrl));
+  const all = Object.values(categories).flat();
+  const now = Date.now(), out = [];
+  for (const r of rows) {
+    const [when, link, note] = r.map((x) => (x || "").trim());
+    if (!/^https?:\/\/\S+$/i.test(link)) continue;          // skips the "#N/A" shown when there are no picks
+    const date = new Date(when + "+05:30");                       // the sheet's time zone is India time
+    if (isNaN(date) || now - date > PICK_MAX_AGE_HOURS * 3600e3) continue;
+    if (out.some((p) => normLink(p.link) === normLink(link))) continue;
+    const story = all.find((i) => normLink(i.link) === normLink(link));
+    let source = story ? story.source : ""; try { if (!source) source = new URL(link).hostname.replace(/^www\./, ""); } catch {}
+    const title = (story && story.title) || (await pageTitle(link)) || "";
+    out.push({ link, title, note: note.slice(0, 600), source, date: date.toISOString() });
+    if (out.length >= MAX_PICKS) break;
+  }
+  report.push(`ok   picks          ${String(out.length).padStart(3)}  Google Form`);
+  return out;
+}
+
 async function main() {
   const config = JSON.parse(fs.readFileSync(FEEDS_FILE, "utf8"));
   let previous = {};
@@ -152,11 +202,16 @@ async function main() {
   }
   out.categories.flash = flash.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
+  if (config.picksCsv) {
+    try { out.picks = await collectPicks(config.picksCsv, out.categories, report); }
+    catch (e) { report.push(`FAIL picks              Google Form  (${e.message})`); try { out.picks = JSON.parse(fs.readFileSync(OUT_FILE, "utf8")).picks || []; } catch { out.picks = []; } }
+  }
+
   fs.writeFileSync(OUT_FILE, JSON.stringify(out, null, 1));
   console.log(report.join("\n"));
   const total = Object.values(out.categories).reduce((n, l) => n + l.length, 0);
   console.log(`\nWrote ${OUT_FILE} with ${total} headlines.`);
 }
 
-module.exports = { parseFeed, tidy, isEvent };
+module.exports = { parseFeed, tidy, isEvent, parseCsv, collectPicks };
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

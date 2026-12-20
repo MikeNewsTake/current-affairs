@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:37:56.555Z",
+ "updated": "2026-12-20T05:38:55.298Z",
  "categories": {
   "national": [
    {
@@ -1131,6 +1131,13 @@
   ],
   "entertainment": [
    {
+    "title": "Romance won't look nice, action is better: Jaideep Ahlawat on working with SRK",
+    "summary": "",
+    "link": "https://www.indiatoday.in/movies/celebrities/story/jaideep-ahlawat-on-working-with-shah-rukh-khan-in-king-romance-wont-look-nice-action-is-better-3065182-2026-12-20?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-20T05:36:54.000Z"
+   },
+   {
     "title": "'Golmaal 5' trailer launch: Johnny Lever keeps smiling despite producer ignoring his handshake",
     "summary": "A moment at the launch of Golmaal 5 caught viewers’ attention: Johnny Lever approached producer Divy Sanjay Dangi with a greeting, while Dangi greeted director Rohit Shetty and seemed to miss Lever’s offered handshake…",
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/golmaal-5-trailer-launch-johnny-lever-keeps-smiling-despite-the-producer-ignoring-his-handshake-not-once-but-twice-watch/articleshow/136889998.cms",
@@ -1402,13 +1409,6 @@
     "link": "https://www.indiatoday.in/movies/regional-cinema/story/adivi-sesh-karna-dream-prabhas-kalki-dhurandhar-goodachari-2-3064932-2026-12-19?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-19T13:23:15.000Z"
-   },
-   {
-    "title": "Rakul Preet Singh says she and Jackky Bhagnani view marriage as a social obligation to live together legally",
-    "summary": "Rakul Preet Singh says marriage has not changed her relationship with Jackky Bhagnani, whom she has been with for six years.",
-    "link": "https://www.hindustantimes.com/entertainment/bollywood/rakul-preet-singh-says-she-and-jackky-bhagnani-view-marriage-as-a-social-obligation-to-live-together-legally-101797679371160.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-19T12:33:44.000Z"
    }
   ],
   "health": [
@@ -4485,6 +4485,14 @@
   ],
   "flash": [
    {
+    "title": "Romance won't look nice, action is better: Jaideep Ahlawat on working with SRK",
+    "summary": "",
+    "link": "https://www.indiatoday.in/movies/celebrities/story/jaideep-ahlawat-on-working-with-shah-rukh-khan-in-king-romance-wont-look-nice-action-is-better-3065182-2026-12-20?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-20T05:36:54.000Z",
+    "category": "entertainment"
+   },
+   {
     "title": "India’s ignominious top three: Chennai ranked third in road accident deaths; Delhi holds the top slot; Bengaluru just shy of the pinnacle",
     "summary": "According to a report released by the Ministry of Road Transport and Highways, in 2025, Chennai recorded 503 deaths due to accidents on its roads, a small reduction from last year",
     "link": "https://www.thehindu.com/news/cities/chennai/chennai-records-third-highest-number-of-road-accidents-in-india/article71835499.ece",
@@ -4522,14 +4530,6 @@
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/golmaal-5-trailer-launch-johnny-lever-keeps-smiling-despite-the-producer-ignoring-his-handshake-not-once-but-twice-watch/articleshow/136889998.cms",
     "source": "Times of India",
     "date": "2026-12-20T05:24:47.000Z",
-    "category": "entertainment"
-   },
-   {
-    "title": "Samantha shares emotional note as son Dev turns one month old",
-    "summary": "On Saturday, Samantha Ruth Prabhu marked Dev’s first month with a photograph and reflections on motherhood. She said becoming a mother taught her to accept help after years of managing responsibilities largely alone…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/a-heart-so-full-of-gratitude-samantha-ruth-prabhu-celebrates-son-devs-one-month-birthday-shares-heartfelt-note-on-motherhood-support-and-postpartum-recovery/articleshow/136890038.cms",
-    "source": "Times of India",
-    "date": "2026-12-20T05:24:00.000Z",
     "category": "entertainment"
    },
    {
@@ -4660,5 +4660,6 @@
    "id": "shillong",
    "name": "Shillong"
   }
- ]
+ ],
+ "picks": []
 }

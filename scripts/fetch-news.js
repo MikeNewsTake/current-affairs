@@ -77,7 +77,7 @@ async function fetchText(url) {
   try {
     const res = await fetch(url, {
       signal: ctrl.signal,
-      headers: { "User-Agent": "CurrentAffairsReader/1.0 (headline reader; links to publisher)", Accept: "application/rss+xml, application/xml, text/xml, */*" },
+      headers: { "User-Agent": "CurrentAffairsReader/1.0 (headline reader; links to publisher; https://github.com/MikeNewsTake/current-affairs)", Accept: "application/rss+xml, application/xml, text/xml, */*" },
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.text();
@@ -152,6 +152,32 @@ async function collectPicks(csvUrl, categories, report) {
   return out;
 }
 
+// ---- On this day in history (Wikipedia, CC BY-SA 4.0) ----
+// Picks 3 events for today's date in India: up to 2 India-related ones first, then Wikipedia's own selection.
+const INDIA_WORDS = /\b(India|Indian|Delhi|Mumbai|Bombay|Calcutta|Kolkata|Madras|Chennai|Bengal|Punjab|Kashmir|Goa|Hyderabad|Bangalore|Bengaluru|Gandhi|Nehru|Mughal|Maratha|Raj|ISRO|Lok Sabha|Bharat)\b/i;
+async function collectOnThisDay(report) {
+  const ist = new Date(Date.now() + 5.5 * 3600e3);
+  const mm = String(ist.getUTCMonth() + 1).padStart(2, "0"), dd = String(ist.getUTCDate()).padStart(2, "0");
+  const j = JSON.parse(await fetchText(`https://en.wikipedia.org/api/rest_v1/feed/onthisday/all/${mm}/${dd}`));
+  const tidyItem = (e) => {
+    const page = (e.pages || [])[0] || {};
+    const link = (page.content_urls && (page.content_urls.mobile || page.content_urls.desktop) || {}).page || "";
+    const text = clean(e.text || "").replace(/\s*\((pictured|shown)[^)]*\)/gi, "");
+    return e.year && text && /^https:\/\/[a-z]+\.(m\.)?wikipedia\.org\//.test(link) ? { year: e.year, text: shorten(text, 220), link } : null;
+  };
+  const GRIM = /\b(murder\w*|stab\w*|rape\w*|abduct\w*|kidnap\w*|disappear\w*|serial killer|honou?r killing|Zodiac Killer|car attack)\b/i;   // keep crime stories out
+  const selected = (j.selected || []).map(tidyItem).filter((i) => i && !GRIM.test(i.text));
+  const events = (j.events || []).map(tidyItem).filter((i) => i && !GRIM.test(i.text));
+  const out = [];
+  const add = (i) => { if (i && out.length < 3 && !out.some((o) => o.year === i.year || o.text === i.text)) out.push(i); };
+  [...selected, ...events].filter((i) => INDIA_WORDS.test(i.text)).slice(0, 2).forEach(add);
+  selected.forEach(add); events.forEach(add);
+  out.sort((a, b) => b.year - a.year);
+  const label = ist.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
+  report.push(`ok   onthisday      ${String(out.length).padStart(3)}  Wikipedia (${label})`);
+  return { date: label, items: out };
+}
+
 async function main() {
   const config = JSON.parse(fs.readFileSync(FEEDS_FILE, "utf8"));
   let previous = {};
@@ -207,11 +233,14 @@ async function main() {
     catch (e) { report.push(`FAIL picks              Google Form  (${e.message})`); try { out.picks = JSON.parse(fs.readFileSync(OUT_FILE, "utf8")).picks || []; } catch { out.picks = []; } }
   }
 
+  try { out.onthisday = await collectOnThisDay(report); }
+  catch (e) { report.push(`FAIL onthisday          Wikipedia  (${e.message})`); try { out.onthisday = JSON.parse(fs.readFileSync(OUT_FILE, "utf8")).onthisday; } catch {} }
+
   fs.writeFileSync(OUT_FILE, JSON.stringify(out, null, 1));
   console.log(report.join("\n"));
   const total = Object.values(out.categories).reduce((n, l) => n + l.length, 0);
   console.log(`\nWrote ${OUT_FILE} with ${total} headlines.`);
 }
 
-module.exports = { parseFeed, tidy, isEvent, parseCsv, collectPicks };
+module.exports = { parseFeed, tidy, isEvent, parseCsv, collectPicks, collectOnThisDay };
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

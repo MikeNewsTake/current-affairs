@@ -3,7 +3,6 @@ const APP_NAME = "YOs Current Affairs";
 const CONTACT_EMAIL = "";   // optional: a contact email shown in the app. Leave "" to hide it. Use a separate email made for the app, not your personal one.
 const DATA_URL = "news.json";
 const PICKS_URL = "picks.txt";
-const SUGGEST_URL = "https://docs.google.com/forms/d/e/1FAIpQLScUZvlgVG0O4Y5FBl0ddKkiEkocwVCVxjBpcFv3SKQ1pi7x0g/viewform";   // the Suggestions Google Form   // Mike's Pick: edit picks.txt on GitHub to change it
 // ---------------------------------
 
 const CATEGORIES = [
@@ -195,7 +194,6 @@ function renderList() {
       </div>
     </article>`;
   }).join("");
-  if (current === active()[0]) $("list").insertAdjacentHTML("beforeend", `<a class="suggest" href="${esc(SUGGEST_URL)}" rel="noopener noreferrer">💬 Have an idea for this app? <b>Suggest it to Mike →</b></a>`);
   if (standalone) $("list").querySelectorAll("a[href^=http]").forEach((a) => { a.target = "_blank"; });
 }
 
@@ -261,7 +259,6 @@ count(standalone ? "/opened-home-screen" : "/opened-link", standalone ? "App ope
 $("list").addEventListener("click", (e) => {
   const link = e.target.closest("a[href^=http]");
   if (link) {
-    if (link.classList.contains("suggest")) { count("suggest", "Suggestion form opened", true); return; }
     if (link.closest(".otd")) { count("story/on-this-day", "Story opened: On this day", true); return; }
     const wa = link.href.startsWith("https://wa.me"), pick = !!link.closest(".picks");
     count((wa ? "share/" : "story/") + (pick ? "mikes-pick" : current), (wa ? "Shared to WhatsApp: " : "Story opened: ") + (pick ? "Mike's Pick" : sectionName()), true);
@@ -282,7 +279,6 @@ $("tabs").addEventListener("click", (e) => {
 });
 document.addEventListener("visibilitychange", () => { if (!document.hidden && data && data.updated && Date.now() - new Date(data.updated) > 30 * 60000) fetchNews(); });
 
-document.querySelectorAll("a.sugg").forEach((a) => { a.href = SUGGEST_URL; if (standalone) a.target = "_blank"; a.addEventListener("click", () => count("suggest", "Suggestion form opened", true)); });
 document.title = APP_NAME; $("appName").textContent = APP_NAME;
 if (CONTACT_EMAIL) $("contact").href = "mailto:" + CONTACT_EMAIL; else $("contactWrap").remove();
 chosen = load();

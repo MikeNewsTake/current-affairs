@@ -60,6 +60,10 @@
   .empty { text-align: center; color: var(--muted); padding: 48px 16px; }
   footer { max-width: 760px; margin: 0 auto; padding: 8px 16px 40px; color: var(--muted); font-size: 12.5px; text-align: center; }
   footer a { color: inherit; }
+  #streak:not(:empty)::before { content: " · "; }
+  .suggest { display: block; text-align: center; background: var(--card); border: 1px dashed var(--line); border-radius: 14px;
+    padding: 14px; margin: 4px 0 12px; color: var(--text); text-decoration: none; font-size: 14.5px; }
+  .suggest b { color: var(--accent); }
   .banner { background: #fff4e5; color: #6b4300; border: 1px solid #f3d19c; border-radius: 10px;
     padding: 10px 12px; margin-bottom: 12px; font-size: 13.5px; }
   /* settings sheet */
@@ -102,7 +106,7 @@
 <body>
 <header>
   <div class="top">
-    <h1><span id="appName">YOs Current Affairs</span><small id="updated">Loading…</small></h1>
+    <h1><span id="appName">YOs Current Affairs</span><small><span id="updated">Loading…</span><span id="streak"></span></small></h1>
     <button class="iconbtn" id="refreshBtn" aria-label="Refresh">⟳</button>
     <button class="iconbtn" id="settingsBtn" aria-label="Choose categories">⚙</button>
   </div>
@@ -113,7 +117,7 @@
 
 <footer>
   Headlines and short summaries come from the publishers named on each story. Tap a story to read it in full on their website.<br>
-  <a href="privacy.html">Privacy</a><span id="contactWrap"> · <a id="contact" href="#">Contact</a></span>
+  <a class="sugg" href="https://docs.google.com/forms/d/e/1FAIpQLScUZvlgVG0O4Y5FBl0ddKkiEkocwVCVxjBpcFv3SKQ1pi7x0g/viewform" rel="noopener noreferrer">💬 Suggest an idea</a> · <a href="privacy.html">Privacy</a><span id="contactWrap"> · <a id="contact" href="#">Contact</a></span>
 </footer>
 
 <div id="sheetWrap">
@@ -127,6 +131,6 @@
   </div>
 </div>
 
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

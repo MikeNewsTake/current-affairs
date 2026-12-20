@@ -2,7 +2,8 @@
 const APP_NAME = "YOs Current Affairs";
 const CONTACT_EMAIL = "";   // optional: a contact email shown in the app. Leave "" to hide it. Use a separate email made for the app, not your personal one.
 const DATA_URL = "news.json";
-const PICKS_URL = "picks.txt";   // Mike's Pick: edit picks.txt on GitHub to change it
+const PICKS_URL = "picks.txt";
+const SUGGEST_URL = "https://docs.google.com/forms/d/e/1FAIpQLScUZvlgVG0O4Y5FBl0ddKkiEkocwVCVxjBpcFv3SKQ1pi7x0g/viewform";   // the Suggestions Google Form   // Mike's Pick: edit picks.txt on GitHub to change it
 // ---------------------------------
 
 const CATEGORIES = [
@@ -81,6 +82,27 @@ const active = () => (chosen || CATEGORIES.map((c) => c.id)).concat("saved");
 function renderTabs() {
   const tabs = CATEGORIES.filter((c) => active().includes(c.id)).concat({ id: "saved", name: `Saved (${saved.length})` });
   $("tabs").innerHTML = tabs.map((c) => `<button data-id="${c.id}" class="${c.id === current ? "on" : ""}">${esc(c.id === "city" && cityName() ? "Local News: " + cityName() : c.name)}</button>`).join("");
+}
+
+// ---- Reading streak: days in a row this phone opened the app. Kept only on this device. ----
+const STREAK_KEY = "ca-streak";
+function dayKey(d) { return d.toLocaleDateString("en-CA"); }   // YYYY-MM-DD in the phone's own time zone
+function updateStreak() {
+  try {
+    const today = dayKey(new Date()), yesterday = dayKey(new Date(Date.now() - 864e5));
+    let s = JSON.parse(localStorage.getItem(STREAK_KEY) || "null") || {};
+    if (s.last !== today) {
+      s = { last: today, n: s.last === yesterday ? (s.n || 0) + 1 : 1, best: Math.max(s.best || 0, 1) };
+      s.best = Math.max(s.best, s.n);
+      localStorage.setItem(STREAK_KEY, JSON.stringify(s));
+    }
+    return s;
+  } catch { return null; }
+}
+const streak = updateStreak();
+function streakText() {
+  if (!streak || !streak.n) return "";
+  return streak.n === 1 ? "🔥 Day 1 — come back tomorrow" : `🔥 ${streak.n}-day streak`;
 }
 
 // ---- Mike's Pick (from picks.txt) ----
@@ -166,6 +188,7 @@ function renderList() {
       </div>
     </article>`;
   }).join("");
+  if (current === active()[0]) $("list").insertAdjacentHTML("beforeend", `<a class="suggest" href="${esc(SUGGEST_URL)}" rel="noopener noreferrer">💬 Have an idea for this app? <b>Suggest it to Mike →</b></a>`);
   if (standalone) $("list").querySelectorAll("a[href^=http]").forEach((a) => { a.target = "_blank"; });
 }
 
@@ -174,6 +197,7 @@ function render() {
   saved = loadSaved();
   renderTabs(); renderList();
   $("updated").textContent = data && data.updated ? "Updated " + ago(data.updated) : (data ? "" : "Loading…");
+  $("streak").textContent = streakText();
 }
 
 async function fetchNews() {
@@ -230,6 +254,7 @@ count(standalone ? "/opened-home-screen" : "/opened-link", standalone ? "App ope
 $("list").addEventListener("click", (e) => {
   const link = e.target.closest("a[href^=http]");
   if (link) {
+    if (link.classList.contains("suggest")) { count("suggest", "Suggestion form opened", true); return; }
     const wa = link.href.startsWith("https://wa.me"), pick = !!link.closest(".picks");
     count((wa ? "share/" : "story/") + (pick ? "mikes-pick" : current), (wa ? "Shared to WhatsApp: " : "Story opened: ") + (pick ? "Mike's Pick" : sectionName()), true);
   }
@@ -249,6 +274,7 @@ $("tabs").addEventListener("click", (e) => {
 });
 document.addEventListener("visibilitychange", () => { if (!document.hidden && data && data.updated && Date.now() - new Date(data.updated) > 30 * 60000) fetchNews(); });
 
+document.querySelectorAll("a.sugg").forEach((a) => { a.href = SUGGEST_URL; if (standalone) a.target = "_blank"; a.addEventListener("click", () => count("suggest", "Suggestion form opened", true)); });
 document.title = APP_NAME; $("appName").textContent = APP_NAME;
 if (CONTACT_EMAIL) $("contact").href = "mailto:" + CONTACT_EMAIL; else $("contactWrap").remove();
 chosen = load();

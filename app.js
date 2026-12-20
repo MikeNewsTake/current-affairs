@@ -102,7 +102,7 @@ function updateStreak() {
 const streak = updateStreak();
 function streakText() {
   if (!streak || !streak.n) return "";
-  return streak.n === 1 ? "🔥 Day 1 — come back tomorrow" : `🔥 ${streak.n}-day streak`;
+  return streak.n === 1 ? "🔥 Day 1 streak" : `🔥 ${streak.n}-day streak`;
 }
 
 // ---- Mike's Pick (from picks.txt) ----
@@ -147,6 +147,13 @@ function picksHtml() {
     </div>`;
   }).join("") + `</section>`;
 }
+function historyHtml() {
+  const h = data && data.onthisday;
+  if (!h || !h.items || !h.items.length || current !== active()[0]) return "";
+  return `<section class="otd"><h3>📅 On this day · ${esc(h.date)}</h3>` + h.items.map((i) =>
+    `<a class="otdi" href="${esc(safeUrl(i.link))}" rel="noopener noreferrer"><b>${esc(String(i.year))}</b> ${esc(i.text)}</a>`).join("") +
+    `<small>From Wikipedia · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">CC BY-SA 4.0</a></small></section>`;
+}
 async function fetchPicks() {
   try {
     const r = await fetch(PICKS_URL + "?t=" + Date.now(), { cache: "no-store" });
@@ -157,7 +164,7 @@ async function fetchPicks() {
 let shown = [];
 function renderList() {
   if (!data && current !== "saved") { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
-  const banner = (data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "") + picksHtml();
+  const banner = (data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "") + picksHtml() + historyHtml();
   if (current === "city" && !cityName()) { $("list").innerHTML = `<div class="empty">Choose your city to see its local news.<br><br><button class="save" style="max-width:260px" data-action="sheet">Choose city</button></div>`; return; }
   const head = current === "city" ? `<div class="cityhead"><span>Local news in ${esc(cityName())}</span><button data-action="sheet">Change city</button></div>` : "";
   const key = current === "city" ? "city-" + city : current;
@@ -255,6 +262,7 @@ $("list").addEventListener("click", (e) => {
   const link = e.target.closest("a[href^=http]");
   if (link) {
     if (link.classList.contains("suggest")) { count("suggest", "Suggestion form opened", true); return; }
+    if (link.closest(".otd")) { count("story/on-this-day", "Story opened: On this day", true); return; }
     const wa = link.href.startsWith("https://wa.me"), pick = !!link.closest(".picks");
     count((wa ? "share/" : "story/") + (pick ? "mikes-pick" : current), (wa ? "Shared to WhatsApp: " : "Story opened: ") + (pick ? "Mike's Pick" : sectionName()), true);
   }

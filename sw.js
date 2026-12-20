@@ -1,6 +1,6 @@
 // Lets the app open quickly and work offline with the last headlines it saw.
-const CACHE = "ca-v3";
-const SHELL = ["./", "index.html", "app.js", "privacy.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "ca-v4";
+const SHELL = ["./", "index.html", "app.js", "app.js?v=6", "privacy.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -15,7 +15,8 @@ self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   // Always try the network first so news is fresh; fall back to the saved copy when offline.
   e.respondWith(
-    fetch(e.request)
+    // "no-cache" makes the phone check with the server every time, so app updates arrive straight away.
+    fetch(e.request, { cache: "no-cache" })
       .then((res) => {
         const copy = res.clone();
         const key = fileKey(url) || e.request;

@@ -106,7 +106,7 @@ function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
 // The form's answers go to a Google Sheet; its "Sheet1" tab lists only Mike's own picks
 // (time, link, note) and is published as CSV. Picks older than PICK_MAX_AGE_HOURS drop off.
 const PICK_MAX_AGE_HOURS = 48;
-const MAX_PICKS = 5;
+const MAX_PICKS = 2;
 
 function parseCsv(text) {
   const rows = []; let row = [], cell = "", q = false;

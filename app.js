@@ -127,7 +127,7 @@ function allPicks() {
   // Picks from the Google Form (collected into news.json) come first, then any in picks.txt.
   const out = [];
   for (const p of ((data && data.picks) || []).concat(picks)) if (p && p.link && !out.some((o) => o.link === p.link)) out.push(p);
-  return out.slice(0, 5);
+  return out.slice(0, 2);   // only the 2 newest picks are shown
 }
 function picksHtml() {
   const list = allPicks();

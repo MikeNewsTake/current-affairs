@@ -1,13 +1,41 @@
 {
- "updated": "2026-12-22T21:45:46.596Z",
+ "updated": "2026-12-22T22:23:17.073Z",
  "categories": {
   "national": [
+   {
+    "title": "325 Indians joined Russian army; 140 released, 63 killed, says MEA",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T22:05:27.000Z"
+   },
+   {
+    "title": "6 years on, government eases e-visa regime for Chinese business travellers",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/6-years-on-government-eases-e-visa-regime-for-chinese-business-travellers/articleshow/136963173.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:53:36.000Z"
+   },
+   {
+    "title": "Rs 92-crore Bank of Maharashtra fraud: 12 questioned, Rs 19 crore traced to accounts",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/maharashtra/story/bank-of-maharashtra-cyberattack-six-detained-rs-15-crore-frozen-3067089-2026-12-23?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-22T21:51:28.000Z"
+   },
    {
     "title": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
     "source": "The Hindu",
     "date": "2026-12-22T21:30:26.000Z"
+   },
+   {
+    "title": "Nadda demands apology from SP MP for anti-Modi slogans",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/nadda-demands-apology-from-sp-mp-for-anti-modi-slogans/articleshow/136962891.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:29:56.000Z"
    },
    {
     "title": "Kharge mounts unprecedented attack on Rajya Sabha chair, draws fire",
@@ -253,37 +281,37 @@
     "link": "https://www.indiatoday.in/india/video/fire-safety-concerns-and-civic-issues-exposed-by-gurugram-ild-grand-fire-tragedy-ytvd-3067069-2026-12-23?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-22T18:43:54.000Z"
-   },
-   {
-    "title": "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka",
-    "summary": "Appointment follows pattern of sending senior level officers to neighbouring capitals, including Dhaka and Nepal",
-    "link": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
-    "source": "The Hindu",
-    "date": "2026-12-22T18:30:43.000Z"
-   },
-   {
-    "title": "Tribal body offers to repair Chhattisgarh Assembly, threatens 'jail bharo' agitation",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/story/chhattisgarh-tribal-protest-sas-offers-assembly-repair-costs-warns-blockade-ptag-3066918-2026-12-22?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-22T18:22:16.000Z"
-   },
-   {
-    "title": "Dushyanth Sridhar explains Thirukkural's connection to Sanatana Dharma amid protests",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/video/dushyanth-sridhar-on-thirukkurals-roots-in-sanatana-dharma-and-recent-protests-ytvd-3067062-2026-12-22?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-22T18:21:57.000Z"
-   },
-   {
-    "title": "Vizag’s medical clowns to perform at Mumbai’s Kala Ghoda festival",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vizags-medical-clowns-to-perform-at-mumbais-kala-ghoda-festival/article71845936.ece",
-    "source": "The Hindu",
-    "date": "2026-12-22T18:19:11.000Z"
    }
   ],
   "international": [
+   {
+    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-22T22:17:03.000Z"
+   },
+   {
+    "title": "Trump plans to turn Red Cross headquarters into White House extension, sparks row",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/trump-red-cross-headquarters-deal-white-house-expansion-democrats-3067090-2026-12-23?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-22T22:10:11.000Z"
+   },
+   {
+    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+    "summary": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
+    "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T22:06:12.000Z"
+   },
+   {
+    "title": "Maradona’s medical team sentenced over football legend’s death",
+    "summary": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+    "source": "Al Jazeera",
+    "date": "2026-12-22T21:34:26.000Z"
+   },
    {
     "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
     "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
@@ -363,7 +391,7 @@
    },
    {
     "title": "Trump picks energy official Jarrod Agen as new White House comms director",
-    "summary": "White communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
+    "summary": "White House communications director focuses on long-term strategy, with Agen set to replace Steven Cheung.",
     "link": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss",
     "source": "Al Jazeera",
     "date": "2026-12-22T20:57:10.000Z"
@@ -418,7 +446,7 @@
     "date": "2026-12-22T20:04:03.000Z"
    },
    {
-    "title": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+    "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
     "summary": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
     "source": "Al Jazeera",
@@ -535,37 +563,16 @@
     "link": "https://www.thehindu.com/news/national/former-mea-spokesperson-permanent-representative-of-india-in-un-arindam-bagchi-named-next-high-commissioner-to-sri-lanka/article71846584.ece",
     "source": "The Hindu",
     "date": "2026-12-22T18:30:43.000Z"
-   },
-   {
-    "title": "France’s Macron proposes new multinational force in Lebanon",
-    "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
-    "link": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-22T18:29:48.000Z"
-   },
-   {
-    "title": "Texas family turns historic 25-acre property into public nature preserve after mother's dying wish",
-    "summary": "Phillips donated 25 acres to Seguin to fulfill his mother Harriet’s wish to preserve the land. A county poor farm once operated there, before the Schmidt family bought the property in 1937. Harriet grew up on it…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-texas-county-opened-a-poor-farm-on-this-land-in-1893-and-auctioned-it-in-1937-to-a-family-who-moved-in-a-mothers-dying-wish-has-now-turned-its-25-acres-into-a-public-nature-preserve/articleshow/136924269.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T18:25:00.000Z"
-   },
-   {
-    "title": "Devon woman wins £300,000 legal costs appeal after family farm inheritance dispute",
-    "summary": "The Court of Appeal allowed Sheila Kempthorne’s appeal after her nephews’ challenge to their grandmother’s will failed. The High Court had dismissed claims about capacity, undue influence and promises concerning West…",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-devon-woman-won-the-fight-over-her-late-mothers-farm-but-stood-to-lose-300000-in-legal-costs-the-court-of-appeal-has-now-sided-with-her-against-her-sister-and-brother-in-law-who-funded-the-failed-claim/articleshow/136895204.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T18:23:00.000Z"
-   },
-   {
-    "title": "British man runs 554 miles in 14 days in memory of his mother, raises £28,817",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-british-man-ran-554-miles-from-englands-northernmost-border-to-lands-end-in-14-days-after-losing-his-mother-he-raised-28817-for-the-hospice-that-cared-for-her/articleshow/136948203.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T18:15:00.000Z"
    }
   ],
   "sports": [
+   {
+    "title": "Anderson celebrates birthday with win over Smith",
+    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-22T21:55:19.000Z"
+   },
    {
     "title": "Homework after cricket? Sooryavanshi's photo with pen and paper goes viral",
     "summary": "",
@@ -574,18 +581,18 @@
     "date": "2026-12-22T21:30:19.000Z"
    },
    {
+    "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
+    "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-22T21:29:19.000Z"
+   },
+   {
     "title": "Sunderland want Amad return - Wednesday's gossip",
     "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2026-12-22T21:18:22.000Z"
-   },
-   {
-    "title": "Anderson celebrates birthday with win over Smith",
-    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-22T21:15:27.000Z"
    },
    {
     "title": "Ireland's Sharpe appeals for return of stolen medals",
@@ -838,13 +845,6 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/dps-vijayawada-student-wins-silver-at-national-badminton-championship/article71845459.ece",
     "source": "The Hindu",
     "date": "2026-12-22T14:38:57.000Z"
-   },
-   {
-    "title": "Mandhana scripts history, joins Lanning at the top of all-time ODI hundreds list",
-    "summary": "Smriti Mandhana matched Meg Lanning’s record by scoring her 15th ODI century, reaching the milestone against South Africa in Bloemfontein from 92 balls, with 11 fours and a six. After Pratika Rawal departed for eight…",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/news/smriti-mandhana-scripts-history-with-15th-odi-hundred-joins-meg-lanning-at-the-top-of-all-time-list/articleshow/136954962.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T14:34:28.000Z"
    }
   ],
   "business": [
@@ -1131,6 +1131,20 @@
   ],
   "entertainment": [
    {
+    "title": "50 Cent pardoned for old drug convictions",
+    "summary": "New York Governor Kathy Hochul pardoned rapper and actor Curtis Jackson for drug convictions dating back more than three decades. Jackson said his convictions at 19 had created barriers to international travel, business…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/50-cent-pardoned-by-new-york-governor-hochul-for-old-drug-convictions-says-mistakes-made-more-than-three-decades-ago-do-not-define-the-person-i-am-today/articleshow/136962670.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:37:11.000Z"
+   },
+   {
+    "title": "'The Legend of Zelda' trailer: Link and Princess Zelda unite to battle Ganondorf",
+    "summary": "Sony has unveiled the trailer for Nintendo’s live-action Zelda film, set to arrive in theatres on April 30. Benjamin Evan Ainsworth and Bo Bragason star as Link and Zelda, joining forces against Ganondorf in Hyrule. The…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/the-legend-of-zelda-live-action-railer-benjamin-evan-ainsworth-as-link-and-bo-bragason-as-princess-zelda-unite-to-battle-ganondorf/articleshow/136962681.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:30:54.000Z"
+   },
+   {
     "title": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
     "summary": "",
     "link": "https://www.hindustantimes.com/entertainment/music/50-cent-is-pardoned-by-new-york-gov-hochul-for-old-drug-convictions-101797973145604.html",
@@ -1395,20 +1409,6 @@
     "link": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/someone-starts-using-your-name-and-voice-mohanlal-explains-why-he-moved-delhi-high-court-over-personality-rights/articleshow/136950544.cms",
     "source": "Times of India",
     "date": "2026-12-22T12:00:32.000Z"
-   },
-   {
-    "title": "Who was Bollu Venkata Krishna Rao? Telugu actor passes away at 86",
-    "summary": "Veteran Telugu actor Bollu Venkata Krishna Rao, known as Kallu Krishna Rao, died December 21, aged 86. After retiring as an Assistant Treasury Officer in Andhra Pradesh, he entered films and played supporting roles in…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/who-was-bollu-venkata-krishna-rao-all-about-the-telugu-actor-who-died-at-86-after-receiving-nandi-award/articleshow/136950534.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T11:55:29.000Z"
-   },
-   {
-    "title": "Simi Garewal reveals Ratan Tata was the first man she dated: 'I knew he cared for me'",
-    "summary": "In her autobiography, Simi Garewal revisits a relationship with Ratan Tata that never led to marriage. They met in 1962, after returning to India, and found connection in seaside walks and candid conversations. Their…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/simi-garewal-reveals-ratan-tata-was-the-first-man-she-dated-in-her-memoir-i-knew-he-cared-for-me-and-perhaps-even-loved-me/articleshow/136949805.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T11:44:58.000Z"
    }
   ],
   "health": [
@@ -2259,6 +2259,27 @@
   ],
   "govt": [
    {
+    "title": "Terms and Conditions - Press Information Bureau",
+    "summary": "Terms and Conditions Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXE4NFg5VDBXWnFHWlpkZnp4M21IR3pQRWNDYzRrQ3B3aVZwOVdNTTcteWtvVThOdHZQNFJXUHdLdlNIbW1ZRlVYUmF2cC1lLVBrVFl1T2c1cjBndW05Z00wWXZibzJzdXFzVEx4eERSY29aX1AzZjhhc2JuWDhNZg?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-22T21:11:47.000Z"
+   },
+   {
+    "title": "Events | PIB - Press Information Bureau",
+    "summary": "Events | PIB Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GU2NCcXZwYTEya2Q3M0lSQnBTUUozMm5lRjd3Y0V4aTZkQWZVUGh4dTd3YTBWc2QtT3VnMGdtdEtGUHlCZEx6ZTVpOWVHZGNXMTNUd0hGaDhhRkV4bXc?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-22T20:06:06.000Z"
+   },
+   {
+    "title": "Aatmanirbhar Bharat: MoD inks Rs 53,866.50 crore contracts with GRSE & GSL for 8 Next Generation Corvettes for Indian Navy - Press Information Bureau",
+    "summary": "Aatmanirbhar Bharat: MoD inks Rs 53,866.50 crore contracts with GRSE & GSL for 8 Next Generation Corvettes for Indian Navy Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOUllVdTc1TUZtX3ZNZ01kWWpadG5kVXY4bmszdENYQVNVWDRMWnpIN1VzMUFxdXlpWTBHb3BXMS1TaVdXTkNaUWtKOThzOTJXQTI0b3F6MS14VFptSGJrbXZDYjZQa1FUYVU3VnFlemN5LXgxRUhFRE9uQnE5SHFFRWo4VDJHV0xDZGFXOXZHOE1TQ0dqNkNDVGdUM0xiTDFOM1B2NDBmZDRkSkpabDBNLVQxY0twU1NGZlYwaUx2TGFWX05CSF9pcGRvSW1nRUFTYVlnSThUNnVabUYwWVF5OEo5SHlnZVlXYVFVUl9KN2JvdzJoVkh3T21wTk8weGM1SEE5S3QtMEJrYUc5R21UVFk0RkFGOWNjNmZZdVUxbGxENUh5cmNCd1ZPU25aaXJhNnBfZEFGTTc5WjVyS1JHYXR0YzEtamYwc3JweW9hY3hsZll3al9IZl81ZkdGMElZVmwtWnJvd2taWE5iQmhGNjB1QjR2aTd6cU1nVw?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-22T17:28:00.000Z"
+   },
+   {
     "title": "A Daughter's Victory can Transforms Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony - Press Information Bureau",
     "summary": "A Daughter's Victory can Transforms Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VVTc2OGtrd0pNQmlKLTQyWVdhUVpza3ptXzlveEZiZE42eEljVW8yNUhnVVB0T1dVZ1RKVzNabEFCcTlwTVR6STZET0lSdVZxWVhob08wT290aVQ2LVBTV1pEV2pmMkIyeVFr?oc=5",
@@ -2364,13 +2385,6 @@
     "date": "2026-12-22T13:01:00.000Z"
    },
    {
-    "title": "Press Tour to Andaman - Press Information Bureau",
-    "summary": "Press Tour to Andaman Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwY2YtXzMtLW9vaFpSVGdzaHdLZ19vZjFtMXVtSGR5dTRMNmVwQU9vUUlDcm8xQVFtWl9MLVAzcmF5XzZHRzVPN2pTdF9SVkdMUEIweWNKcVNhLWptWm9JN0xvMTJvWmtwa1V5Vm1wSWZNWVhJ?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-22T12:07:55.000Z"
-   },
-   {
     "title": "Domestic Urea and P&K Fertilizer Production Reaches Historic Highs: Shri Jagat Prakash Nadda - Press Information Bureau",
     "summary": "Domestic Urea and P&K Fertilizer Production Reaches Historic Highs: Shri Jagat Prakash Nadda Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wb2xDTHB1Um9KUS1GV21qRi1QNHM4ZzFSekd2R1E4eVZtRVh0U1JxUThJTHR1ck9taFJuX0ZiVURaNzlGUWF3cExMNWg4My1OMmhVUUk2dFNwekZ2T1ZBSUJWVnVmTllHU2Uw?oc=5",
@@ -2418,13 +2432,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WczZlU1RXTlF3ZTVEeGUtTXVHOEtDYUs0YlRqUEtCbWFnRjNub25xTjFoLVRkWkhlZVpNRVpTRU9BZzhJOWJCRjlsNDBydXNPUmZSZ1R0cFpMelp3bC01Q2l6RnRjZ1lTV0VZ?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-22T10:51:00.000Z"
-   },
-   {
-    "title": "From Small Business to Financial Self-Reliance - Press Information Bureau",
-    "summary": "From Small Business to Financial Self-Reliance Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmb0RFdVd0NUJnVlJGMGNVNElPRUh0bDlmOTAyekF1UHFsTXBFTU5ZMkZVazhYN3RSaDM4cHd0ZnRTcGw3WVdpV3V0aklhNjlraVZHSmlOTFFBZkNBMlJRWVptazhwaExyVkFv?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-22T10:40:00.000Z"
    },
    {
     "title": "English rendering of PM's speech at Nari Samman Karyakram in Varanasi - Press Information Bureau",
@@ -2530,13 +2537,6 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbHN0eEVoWUlLSURHVXpfQzlEODZVM01abDlHTUJONFdwUGZ2SlhLZEN0WFB0NTlXdFlIb01PemFuTzVfUEpTZXJtaktJLWhOZ0M1dG9QV1QwS2RfVG0yM1RLZHhDM1ZISlZSMkd4b2FzVl93TXBmNmtUOUZQSG5JV1FGZjEybnM?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-22T06:09:00.000Z"
-   },
-   {
-    "title": "Department of Rural Development organises National Workshop on Leveraging AI in Rural Development 2.0 - Press Information Bureau",
-    "summary": "Department of Rural Development organises National Workshop on Leveraging AI in Rural Development 2.0 Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16REtWZmRvdWs2SnFqVnlJZzh3Mm1KSVdwSTJjQkQxNWhGeUJmb2VfRU04cHg4M2kySlJwSmJmWXNaQUJ3d2Ezcl9OVldDMmJlMDBtS2tyanNma2NGeGxTUGI5UWFBVlNwbVBj?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-22T05:35:00.000Z"
    }
   ],
   "tourism": [
@@ -3184,6 +3184,20 @@
     "event": true
    },
    {
+    "title": "K’taka opposes delimitation, backs quota for women amid uproar",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/ktaka-opposes-delimitation-backs-quota-for-women-amid-uproar/articleshow/136960743.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T22:03:00.000Z"
+   },
+   {
+    "title": "K’taka plans 4 elephant sanctuaries, new policy to tackle conflicts",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/ktaka-plans-4-elephant-sanctuaries-new-policy-to-tackle-conflicts/articleshow/136960744.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T22:03:00.000Z"
+   },
+   {
     "title": "Revised e-khatas show inflated plot dimensions, leave Bengaluru property owners concerned",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/bengaluru/revised-e-khatas-show-inflated-plot-dimensions-leave-bengaluru-property-owners-concerned/articleshow/136960268.cms",
@@ -3308,20 +3322,6 @@
     "link": "https://timesofindia.indiatimes.com/city/bengaluru/teenager-dies-as-sportsbikes-collide-during-wheeling-on-bengaluru-chennai-expressway/articleshow/136957201.cms",
     "source": "Times of India",
     "date": "2026-12-22T16:06:01.000Z"
-   },
-   {
-    "title": "Bengaluru to host India’s first women’s midlife health conference in January",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-to-host-indias-first-womens-midlife-health-conference-in-january/articleshow/136956810.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T15:49:35.000Z"
-   },
-   {
-    "title": "MU reports 12.8% drop in PG admissions for 2026-27",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/mu-reports-12-8-drop-in-pg-admissions-for-2026-27/articleshow/136956751.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T15:48:18.000Z"
    },
    {
     "title": "Bengaluru apartment complex manager held for stealing from flats in the same complex",
@@ -3744,6 +3744,27 @@
   ],
   "city-kolkata": [
    {
+    "title": "Decked-up churches get ready to usher in Christmas with cribs, carols & masses",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/decked-up-churches-get-ready-to-usher-in-christmas-with-cribs-carols-masses/articleshow/136960712.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T22:03:00.000Z"
+   },
+   {
+    "title": "HC advocate hurt in EM Bypass road rage",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/hc-advocate-hurt-in-em-bypass-road-rage/articleshow/136960681.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:59:00.000Z"
+   },
+   {
+    "title": "Met spies warmer days with slight rise in mercury",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/met-spies-warmer-days-with-slight-rise-in-mercury/articleshow/136960654.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:45:00.000Z"
+   },
+   {
     "title": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
@@ -3870,32 +3891,11 @@
     "date": "2026-12-22T12:58:27.000Z"
    },
    {
-    "title": "In Calcutta high court, Centre junks cops’ claim deported woman was born in India",
-    "summary": "High Court sought Centre evidence after officials disputed police findings that Sahida Khatun was born in West Bengal. Police cited a local panchayat, three schools and ration-card records supporting her birth and…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/in-calcutta-high-court-centre-junks-cops-claim-deported-woman-was-born-in-india/articleshow/136939381.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T05:03:15.000Z"
-   },
-   {
-    "title": "Ex-Navy divers join Bengal mine rescue on 10th day as 20 remain feared trapped; Rahul Gandhi likely to visit, ECL agrees to permanent jobs for kin of 6 miners",
-    "summary": "Former Indian Navy divers joined the tenth-day rescue operation at blast-hit Chinakuri mine in West Bengal. Around 20 miners remain feared trapped, while rescuers have recovered 36 bodies and continue underground…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/ex-navy-divers-join-bengal-mine-rescue-on-10th-day-as-20-remain-feared-trapped-rahul-gandhi-likely-to-visit-ecl-agrees-to-permanent-jobs-for-kin-of-6-miners/articleshow/136937339.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T03:44:16.000Z"
-   },
-   {
     "title": "Gangasagar Mela: W.B. govt. to consult saints on sale of meat",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/west-bengal/gangasagar-mela-wb-govt-to-consult-saints-on-sale-of-meat/article71841723.ece",
     "source": "The Hindu",
     "date": "2026-12-22T02:26:54.000Z"
-   },
-   {
-    "title": "West Bengal mine blast: Company director arrested in Surat, total arrests reach 7",
-    "summary": "Police arrested director Naveen Tulsian in Surat, bringing Chinakuri mine blast case arrests to seven. Families continued protesting, seeking promised jobs, compensation and education benefits before accepting the…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/west-bengal-mine-blast-company-director-arrested-in-surat-total-arrests-reach-7/articleshow/136936488.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T01:56:11.000Z"
    },
    {
     "title": "Family members of missing mine workers clash with police in Chinakuri, break barricades",
@@ -4432,28 +4432,60 @@
   ],
   "flash": [
    {
-    "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "date": "2026-12-22T21:32:03.000Z",
+    "date": "2026-12-22T22:17:03.000Z",
     "category": "international"
    },
    {
-    "title": "Father tries to build a life in Spain after Israel killed his wife and son",
-    "summary": "Mohamed al-Kurdi is a father who lost his wife and son to Israel’s genocidal war. He is now in Spain with his daughter.",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/father-tries-to-build-a-life-in-spain-after-israel-killed-his-wife-and-son?traffic_source=rss",
-    "source": "Al Jazeera",
-    "date": "2026-12-22T21:31:52.000Z",
-    "category": "international"
-   },
-   {
-    "title": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
+    "title": "Trump plans to turn Red Cross headquarters into White House extension, sparks row",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
-    "source": "The Hindu",
-    "date": "2026-12-22T21:30:26.000Z",
+    "link": "https://www.indiatoday.in/world/story/trump-red-cross-headquarters-deal-white-house-expansion-democrats-3067090-2026-12-23?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-22T22:10:11.000Z",
+    "category": "international"
+   },
+   {
+    "title": "325 Indians joined Russian army; 140 released, 63 killed, says MEA",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/325-indians-joined-russian-army-140-released-63-killed-says-mea/articleshow/136964005.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T22:05:27.000Z",
     "category": "national"
+   },
+   {
+    "title": "Anderson celebrates birthday with win over Smith",
+    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-22T21:55:19.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "6 years on, government eases e-visa regime for Chinese business travellers",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/6-years-on-government-eases-e-visa-regime-for-chinese-business-travellers/articleshow/136963173.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:53:36.000Z",
+    "category": "national"
+   },
+   {
+    "title": "50 Cent pardoned for old drug convictions",
+    "summary": "New York Governor Kathy Hochul pardoned rapper and actor Curtis Jackson for drug convictions dating back more than three decades. Jackson said his convictions at 19 had created barriers to international travel, business…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/50-cent-pardoned-by-new-york-governor-hochul-for-old-drug-convictions-says-mistakes-made-more-than-three-decades-ago-do-not-define-the-person-i-am-today/articleshow/136962670.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:37:11.000Z",
+    "category": "entertainment"
+   },
+   {
+    "title": "'The Legend of Zelda' trailer: Link and Princess Zelda unite to battle Ganondorf",
+    "summary": "Sony has unveiled the trailer for Nintendo’s live-action Zelda film, set to arrive in theatres on April 30. Benjamin Evan Ainsworth and Bo Bragason star as Link and Zelda, joining forces against Ganondorf in Hyrule. The…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/the-legend-of-zelda-live-action-railer-benjamin-evan-ainsworth-as-link-and-bo-bragason-as-princess-zelda-unite-to-battle-ganondorf/articleshow/136962681.cms",
+    "source": "Times of India",
+    "date": "2026-12-22T21:30:54.000Z",
+    "category": "entertainment"
    },
    {
     "title": "Homework after cricket? Sooryavanshi's photo with pen and paper goes viral",
@@ -4472,36 +4504,12 @@
     "category": "scitech"
    },
    {
-    "title": "Kharge mounts unprecedented attack on Rajya Sabha chair, draws fire",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/kharge-mounts-unprecedented-attack-on-rajya-sabha-chair-draws-fire/articleshow/136962859.cms",
-    "source": "Times of India",
-    "date": "2026-12-22T21:19:52.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Sunderland want Amad return - Wednesday's gossip",
-    "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-22T21:18:22.000Z",
-    "category": "sports"
-   },
-   {
-    "title": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
-    "summary": "",
-    "link": "https://www.hindustantimes.com/entertainment/music/50-cent-is-pardoned-by-new-york-gov-hochul-for-old-drug-convictions-101797973145604.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-22T20:59:05.000Z",
-    "category": "entertainment"
-   },
-   {
-    "title": "Anup Jalota as Sangeet Samrat Tansen: At 73, theatre brings back my childlike spark",
-    "summary": "Singer Anup Jalota is making his theatrical debut with musical ballet Tansen - Sangeet Samrat to be staged at NCPA, Mumbai, on December 25.",
-    "link": "https://www.hindustantimes.com/htcity/cinema/singer-and-actor-anup-jalota-as-sangeet-samrat-tansen-at-73-theatre-brings-back-my-childlike-spark-play-to-open-at-ncpa-in-mumbai-on-christmas-101797969260784.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-22T20:21:10.000Z",
-    "category": "entertainment"
+    "title": "Terms and Conditions - Press Information Bureau",
+    "summary": "Terms and Conditions Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXE4NFg5VDBXWnFHWlpkZnp4M21IR3pQRWNDYzRrQ3B3aVZwOVdNTTcteWtvVThOdHZQNFJXUHdLdlNIbW1ZRlVYUmF2cC1lLVBrVFl1T2c1cjBndW05Z00wWXZibzJzdXFzVEx4eERSY29aX1AzZjhhc2JuWDhNZg?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-22T21:11:47.000Z",
+    "category": "govt"
    },
    {
     "title": "SpaceX makes historic double catch of Starship rocket",
@@ -4510,6 +4518,14 @@
     "source": "BBC News",
     "date": "2026-12-22T20:13:34.000Z",
     "category": "scitech"
+   },
+   {
+    "title": "Events | PIB - Press Information Bureau",
+    "summary": "Events | PIB Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GU2NCcXZwYTEya2Q3M0lSQnBTUUozMm5lRjd3Y0V4aTZkQWZVUGh4dTd3YTBWc2QtT3VnMGdtdEtGUHlCZEx6ZTVpOWVHZGNXMTNUd0hGaDhhRkV4bXc?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-22T20:06:06.000Z",
+    "category": "govt"
    },
    {
     "title": "'Significant number of gaps' in Christmas pharmacy rotas",
@@ -4542,22 +4558,6 @@
     "source": "The Hindu",
     "date": "2026-12-22T17:26:22.000Z",
     "category": "business"
-   },
-   {
-    "title": "A Daughter's Victory can Transforms Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony - Press Information Bureau",
-    "summary": "A Daughter's Victory can Transforms Society’s Outlook, President Droupadi Murmu says at Khelo India Youth Games 2026 Closing Ceremony Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VVTc2OGtrd0pNQmlKLTQyWVdhUVpza3ptXzlveEZiZE42eEljVW8yNUhnVVB0T1dVZ1RKVzNabEFCcTlwTVR6STZET0lSdVZxWVhob08wT290aVQ2LVBTV1pEV2pmMkIyeVFr?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-22T16:46:00.000Z",
-    "category": "govt"
-   },
-   {
-    "title": "National Policy for Heritage Public-Private Partnerships - Press Information Bureau",
-    "summary": "National Policy for Heritage Public-Private Partnerships Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YeHVMdmh1UnZtU05ITWpZbU5BdUZGX1dfYTVCVF9JejRmM3lENDk3MlFZc1k2NDhheWdyMi1IVmVfTnl2UWh3azEwTTdvRjVoR3JaeWNRQ1VMY0llUHVnalFQd0hCTnROdS1mOW1fanY5bkQyMVhKSUZ3?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-22T16:14:00.000Z",
-    "category": "govt"
    }
   ]
  },

@@ -183,10 +183,11 @@ function renderList() {
     const on = links.has(i.link);
     return `<article class="card">
       <a class="cardlink" href="${url}" rel="noopener noreferrer">
-        <div class="meta"><span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${tag}${i.event ? `<span class="ev">Event</span>` : ""}</div>
+        <div class="meta">${i.top ? `<span class="topb">🔥 Top story · ${esc(String(i.papers))} papers</span>` : ""}<span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${tag}${i.event ? `<span class="ev">Event</span>` : ""}</div>
         <h2>${esc(i.title)}</h2>
         ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
       </a>
+      ${i.also && i.also.length ? `<div class="also">Also in: ${i.also.slice(0, 4).map((a) => `<a href="${esc(safeUrl(a.link))}" rel="noopener noreferrer">${esc(a.source)}</a>`).join(" · ")}</div>` : ""}
       <div class="actions">
         <a class="read" href="${url}" rel="noopener noreferrer">Read on ${esc(i.source)} →</a>
         <button class="act${on ? " on" : ""}" data-n="${n}">${on ? "★ Saved" : "☆ Save"}</button>

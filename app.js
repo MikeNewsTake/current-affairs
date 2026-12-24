@@ -147,11 +147,16 @@ function picksHtml() {
   }).join("") + `</section>`;
 }
 function historyHtml() {
+  // A single line at the end of the first tab; tapping it opens the other entries.
   const h = data && data.onthisday;
   if (!h || !h.items || !h.items.length || current !== active()[0]) return "";
-  return `<section class="otd"><h3>📅 On this day · ${esc(h.date)}</h3>` + h.items.map((i) =>
-    `<a class="otdi" href="${esc(safeUrl(i.link))}" rel="noopener noreferrer"><b>${esc(String(i.year))}</b> ${esc(i.text)}</a>`).join("") +
-    `<small>From Wikipedia · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">CC BY-SA 4.0</a></small></section>`;
+  const [first, ...rest] = h.items;
+  const item = (i) => `<a class="otdi" href="${esc(safeUrl(i.link))}" rel="noopener noreferrer"><b>${esc(String(i.year))}</b> ${esc(i.text)}</a>`;
+  return `<details class="otd"><summary><span class="otdh">📅 On this day · ${esc(h.date)}</span>` +
+    `<span class="otd1"><b>${esc(String(first.year))}</b> ${esc(first.text)}</span>` +
+    (rest.length ? `<span class="otdm">▸ ${rest.length} more</span>` : "") + `</summary>` +
+    [first, ...rest].map(item).join("") +
+    `<small>From Wikipedia · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer">CC BY-SA 4.0</a></small></details>`;
 }
 async function fetchPicks() {
   try {
@@ -163,7 +168,7 @@ async function fetchPicks() {
 let shown = [];
 function renderList() {
   if (!data && current !== "saved") { $("list").innerHTML = `<div class="empty">Loading headlines…</div>`; return; }
-  const banner = (data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "") + picksHtml() + historyHtml();
+  const banner = (data && data.sample ? `<div class="banner">${esc(data.sample)}</div>` : "") + picksHtml();
   if (current === "city" && !cityName()) { $("list").innerHTML = `<div class="empty">Choose your city to see its local news.<br><br><button class="save" style="max-width:260px" data-action="sheet">Choose city</button></div>`; return; }
   const head = current === "city" ? `<div class="cityhead"><span>Local news in ${esc(cityName())}</span><button data-action="sheet">Change city</button></div>` : "";
   const key = current === "city" ? "city-" + city : current;
@@ -195,6 +200,7 @@ function renderList() {
       </div>
     </article>`;
   }).join("");
+  $("list").insertAdjacentHTML("beforeend", historyHtml());   // "On this day" sits after the news
   if (standalone) $("list").querySelectorAll("a[href^=http]").forEach((a) => { a.target = "_blank"; });
 }
 

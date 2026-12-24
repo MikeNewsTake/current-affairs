@@ -95,11 +95,19 @@ const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, "
 function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
   const cutoff = Date.now() - maxAgeHours * 3600 * 1000;
   const seen = new Set();
-  return items
+  const byDate = (a, b) => (b.date || "").localeCompare(a.date || "");
+  const fresh = items
     .filter((i) => !i.date || new Date(i.date).getTime() >= cutoff)
-    .sort((a, b) => (b.date || "").localeCompare(a.date || ""))
-    .filter((i) => { const k = norm(i.title); if (seen.has(k)) return false; seen.add(k); return true; })
-    .slice(0, MAX_PER_CATEGORY);
+    .sort(byDate)
+    .filter((i) => { const k = norm(i.title); if (seen.has(k)) return false; seen.add(k); return true; });
+  // Share the places fairly: take each source's newest story in turn, so one busy source
+  // can't crowd the others out. Then show the chosen stories newest first.
+  const groups = new Map();
+  for (const i of fresh) { if (!groups.has(i.source)) groups.set(i.source, []); groups.get(i.source).push(i); }
+  const queues = [...groups.values()], picked = [];
+  while (picked.length < MAX_PER_CATEGORY && queues.some((q) => q.length))
+    for (const q of queues) if (q.length && picked.length < MAX_PER_CATEGORY) picked.push(q.shift());
+  return picked.sort(byDate);
 }
 
 // ---- Mike's Pick from the Google Form ----

@@ -92,6 +92,37 @@ const isEvent = (i) => EVENT_WORDS.test(i.title + " " + (i.summary || ""));
 
 const norm = (t) => t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim().slice(0, 70);
 
+// ---- Same story from several papers ----
+// Headlines that share enough distinctive words are treated as the same story. Free: no AI, just word matching.
+const STOPWORDS = new Set(("the a an and or of to in on at for with by from as is are was were be been has have had it its this that these those into over after " +
+  "amid about says said say new will can could may might not no more than why how what who when where which here there check know all live updates update " +
+  "news latest top india indian govt government day today year years first one two three four five per cent lakh crore his her their they them you your our " +
+  "out up down off big gets get set sets make makes made take takes against under via vs ahead watch video photos january february march april may june july " +
+  "august september october november december monday tuesday wednesday thursday friday saturday sunday").split(" "));
+function titleWords(t) {
+  return new Set(String(t).toLowerCase().replace(/[’']s\b/g, "").replace(/[^a-z0-9\s]/g, " ").split(/\s+/)
+    .filter((w) => w && !STOPWORDS.has(w) && !/^(19|20)\d\d$/.test(w) && (/^\d+$/.test(w) ? w.length >= 2 : w.length >= 3))
+    .map((w) => (w.length > 4 && w.endsWith("s") ? w.slice(0, -1) : w)));
+}
+function sameStory(a, b) {
+  let shared = 0; for (const w of a) if (b.has(w)) shared++;
+  const ratio = shared / Math.max(1, Math.min(a.size, b.size));
+  return (shared >= 3 && ratio >= 0.5) || (shared >= 4 && ratio >= 0.4);
+}
+// Gives every story a cluster number; stories from different papers about the same event share one.
+function clusterStories(items) {
+  const words = items.map((i) => titleWords(i.title));
+  const parent = items.map((_, k) => k);
+  const root = (k) => (parent[k] === k ? k : (parent[k] = root(parent[k])));
+  for (let x = 0; x < items.length; x++)
+    for (let y = x + 1; y < items.length; y++)
+      if (items[x].source !== items[y].source && sameStory(words[x], words[y])) parent[root(x)] = root(y);
+  items.forEach((i, k) => { i.cid = root(k); });
+}
+const TOP_STORIES = 6;            // stories covered by 3+ papers lead Daily Flash
+const TOP_MIN_PAPERS = 3;
+const TOP_MAX_AGE_HOURS = 24;
+
 function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
   const cutoff = Date.now() - maxAgeHours * 3600 * 1000;
   const seen = new Set();
@@ -100,14 +131,22 @@ function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
     .filter((i) => !i.date || new Date(i.date).getTime() >= cutoff)
     .sort(byDate)
     .filter((i) => { const k = norm(i.title); if (seen.has(k)) return false; seen.add(k); return true; });
+  // The same story from several papers is shown once (the newest), with links to the other papers.
+  const lead = new Map(), merged = [];
+  for (const i of fresh) {
+    if (i.cid === undefined) { merged.push(i); continue; }
+    const first = lead.get(i.cid);
+    if (!first) { const copy = { ...i, also: [] }; lead.set(i.cid, copy); merged.push(copy); }
+    else if (i.source !== first.source && !first.also.some((a) => a.source === i.source)) first.also.push({ source: i.source, link: i.link });
+  }
   // Share the places fairly: take each source's newest story in turn, so one busy source
   // can't crowd the others out. Then show the chosen stories newest first.
   const groups = new Map();
-  for (const i of fresh) { if (!groups.has(i.source)) groups.set(i.source, []); groups.get(i.source).push(i); }
+  for (const i of merged) { if (!groups.has(i.source)) groups.set(i.source, []); groups.get(i.source).push(i); }
   const queues = [...groups.values()], picked = [];
   while (picked.length < MAX_PER_CATEGORY && queues.some((q) => q.length))
     for (const q of queues) if (q.length && picked.length < MAX_PER_CATEGORY) picked.push(q.shift());
-  return picked.sort(byDate);
+  return picked.sort(byDate).map(({ cid, also, ...i }) => (also && also.length ? { ...i, also } : i));
 }
 
 // ---- Mike's Pick from the Google Form ----
@@ -194,6 +233,7 @@ async function main() {
   const out = { updated: new Date().toISOString(), categories: {}, names: { flash: "Daily Flash" } };
   const report = [];
 
+  const raw = {};
   for (const cat of config.categories) {
     out.names[cat.id] = cat.name;
     const results = await Promise.all(cat.feeds.map(async (f) => {
@@ -206,7 +246,14 @@ async function main() {
         return [];
       }
     }));
-    const items = tidy(results.flat(), cat.maxAgeHours);   // slower sections (editorials, tourism) keep stories longer
+    raw[cat.id] = results.flat().map((i) => ({ ...i, category: cat.id }));
+  }
+
+  // Find stories reported by several papers (across all sections), then build each section.
+  const everything = Object.values(raw).flat();
+  clusterStories(everything);
+  for (const cat of config.categories) {
+    const items = tidy(raw[cat.id], cat.maxAgeHours).map(({ category, ...i }) => i);   // slower sections keep stories longer
     // If every feed in a category failed this time, keep the last good headlines instead of showing nothing.
     out.categories[cat.id] = items.length ? items : (previous[cat.id] || []);
   }
@@ -229,12 +276,37 @@ async function main() {
     out.categories["city-" + city.id] = sorted.length ? sorted : (previous["city-" + city.id] || []);
   }
 
+  // Daily Flash: first the biggest stories of the day (covered by 3+ papers), then the newest from each section.
+  const noFlash = new Set(config.categories.filter((c) => c.flash === false).map((c) => c.id));
+  const dayAgo = Date.now() - TOP_MAX_AGE_HOURS * 3600e3;
+  const clusters = new Map();
+  for (const i of everything) {
+    if (i.category === "govt" || noFlash.has(i.category) || !i.date || new Date(i.date) < dayAgo) continue;
+    if (!clusters.has(i.cid)) clusters.set(i.cid, []);
+    clusters.get(i.cid).push(i);
+  }
+  const top = [...clusters.values()]
+    .map((list) => ({ list: list.sort((a, b) => b.date.localeCompare(a.date)), papers: new Set(list.map((i) => i.source)).size }))
+    .filter((c) => c.papers >= TOP_MIN_PAPERS)
+    .sort((a, b) => b.papers - a.papers || b.list[0].date.localeCompare(a.list[0].date))
+    .slice(0, TOP_STORIES)
+    .map(({ list, papers }) => {
+      const { cid, ...lead } = list[0], also = [];
+      for (const i of list) if (i.source !== lead.source && !also.some((a) => a.source === i.source)) also.push({ source: i.source, link: i.link });
+      return { ...lead, papers, also, top: true, cid };
+    });
+  const used = new Set(top.map((t) => t.cid)), usedTitles = new Set(top.map((t) => norm(t.title)));
   const flash = [];
   for (const cat of config.categories) {
-    if (cat.flash === false) continue;   // editorials and tourism stay out of Daily Flash
-    for (const i of out.categories[cat.id].slice(0, FLASH_PER_CATEGORY)) flash.push({ ...i, category: cat.id });
+    if (noFlash.has(cat.id)) continue;   // editorials and tourism stay out of Daily Flash
+    for (const i of out.categories[cat.id].slice(0, FLASH_PER_CATEGORY)) {
+      const match = everything.find((e) => e.link === i.link);
+      if ((match && used.has(match.cid)) || usedTitles.has(norm(i.title))) continue;
+      flash.push({ ...i, category: cat.id });
+    }
   }
-  out.categories.flash = flash.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  out.categories.flash = [...top.map(({ cid, ...t }) => t), ...flash.sort((a, b) => (b.date || "").localeCompare(a.date || ""))];
+  report.push(`ok   top stories    ${String(top.length).padStart(3)}  covered by ${TOP_MIN_PAPERS}+ papers`);
 
   if (config.picksCsv) {
     try { out.picks = await collectPicks(config.picksCsv, out.categories, report); }
@@ -250,5 +322,5 @@ async function main() {
   console.log(`\nWrote ${OUT_FILE} with ${total} headlines.`);
 }
 
-module.exports = { parseFeed, tidy, isEvent, parseCsv, collectPicks, collectOnThisDay };
+module.exports = { parseFeed, tidy, clusterStories, titleWords, sameStory, isEvent, parseCsv, collectPicks, collectOnThisDay };
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

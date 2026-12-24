@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:17:14.413Z",
+ "updated": "2026-12-24T08:19:48.205Z",
  "categories": {
   "national": [
    {
@@ -24,19 +24,19 @@
     "date": "2026-12-24T08:08:00.000Z"
    },
    {
-    "title": "FM introduces banking reforms bill to hike FDI in PSU banks in Lok Sabha; referred to Standing Committee",
-    "summary": "Strongly opposing the Bill at the introduction stage, Opposition members said the bill would adversely impact the public sector banks",
-    "link": "https://www.thehindu.com/news/national/fm-introduces-banking-reforms-bill-to-hike-fdi-in-psu-banks-in-lok-sabha-referred-to-standing-committee/article71852061.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T07:59:02.000Z",
+    "title": "NC moves J&K high court against Lt Gov's nomination of 5 MLAs, calls it 'colourable exercise of power'",
+    "summary": "The National Conference has approached the Jammu and Kashmir and Ladakh HC, seeking to quash the Lieutenant Governor’s nominations of five Assembly members.",
+    "link": "https://www.hindustantimes.com/india-news/nc-moves-j-k-high-court-against-lt-govs-nomination-of-5-mlas-calls-it-colourable-exercise-of-power-101798098533643.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T07:59:28.000Z",
     "also": [
      {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/india/story/parliament-winter-session-live-updates-rajya-sabha-lok-sabha-gst-bills-discussions-bjp-congress-3067893-2026-12-24?utm_source=rss"
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/nc-moves-hc-against-lieutenant-governors-nomination-of-five-mlas-calls-it-colourable-exercise-of-power/article71851650.ece"
      },
      {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/india-news/parliament-winter-session-live-updates-lok-sabha-rajya-sabha-banking-reform-bills-gst-bjp-congress-sitharaman-rahul-modi-101798080524794.html"
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/colourable-exercise-of-power-nc-moves-jk-hc-against-lgs-nomination-of-5-assembly-members/articleshow/137003907.cms"
      }
     ]
    },
@@ -46,6 +46,27 @@
     "link": "https://timesofindia.indiatimes.com/india/nearly-18000-health-facilities-fail-to-report-heat-illness-data-in-2026/articleshow/137007826.cms",
     "source": "Times of India",
     "date": "2026-12-24T07:58:20.000Z"
+   },
+   {
+    "title": "1 fatality feared in ‘incident’ onboard tanker carrying 9 Indians in Omani waters: DGMA",
+    "summary": "The nature of the incident, which was reported at 10:15 am (Oman local time), was not immediately known.",
+    "link": "https://www.hindustantimes.com/india-news/india-seeks-update-on-9-nationals-aboard-nicaragua-flagged-tanker-al-tarf-incident-omani-waters-101798098785795.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T07:58:18.000Z"
+   },
+   {
+    "title": "'Congress is united': Priyank Kharge dismisses speculation over leadership change in Karnataka",
+    "summary": "This came after Congress MLA KN Rajanna remarked that the time had come for Karnataka deputy chief minister G Parameshwara to become CM after DK Shivakumar.",
+    "link": "https://www.hindustantimes.com/india-news/congress-is-united-priyank-kharge-dismisses-speculation-over-leadership-change-in-karnataka-101798098472474.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T07:57:55.000Z"
+   },
+   {
+    "title": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court",
+    "summary": "The Supreme Court ruled that the State cannot keep employees on daily wages for decades without offering permanent employment, citing constitutional principles of dignity and social justice.",
+    "link": "https://www.hindustantimes.com/india-news/state-can-t-exploit-workers-for-decades-under-temporary-employment-label-supreme-court-101798099028979.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T07:57:08.000Z"
    },
    {
     "title": "Suspected ganja seized from flat visited by actor Sreenath Bhasi before car crash",
@@ -67,6 +88,23 @@
     "link": "https://www.hindustantimes.com/india-news/spicejets-fleet-could-shrink-to-just-2-aircraft-amid-mounting-financial-woes-101798098557691.html",
     "source": "Hindustan Times",
     "date": "2026-12-24T07:53:28.000Z"
+   },
+   {
+    "title": "Winter Session of Parliament Day 4 LIVE updates: Banking Reforms Bill referred to Standing Committee of Finance",
+    "summary": "Lok Sabha continues discussion on GST Bills; Opposition protests over Rahul Gandhi being stopped in Bengal",
+    "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T07:52:35.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/india/story/parliament-winter-session-live-updates-rajya-sabha-lok-sabha-gst-bills-discussions-bjp-congress-3067893-2026-12-24?utm_source=rss"
+     },
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/parliament-winter-session-live-updates-lok-sabha-rajya-sabha-banking-reform-bills-gst-bjp-congress-sitharaman-rahul-modi-101798080524794.html"
+     }
+    ]
    },
    {
     "title": "Opposition protests in Lok Sabha over Rahul Gandhi being stopped from visiting Bengal coal mine, road purification with Ganga jal",
@@ -131,13 +169,6 @@
     "date": "2026-12-24T07:06:36.000Z"
    },
    {
-    "title": "Dewatering at Chinakuri mine to begin today, to take up to 50 hours as 6 more bodies await recovery",
-    "summary": "Dewatering is the process of pumping out accumulated water from the mine to allow rescuers to access flooded sections and recover bodies.",
-    "link": "https://www.hindustantimes.com/india-news/dewatering-at-chinakuri-mine-to-begin-today-to-take-up-to-50-hours-as-6-more-bodies-await-recovery-101798095424597.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T07:01:43.000Z"
-   },
-   {
     "title": "'Anomalies in trial court order': ED moves Delhi HC against Karti Chidambaram's discharge in Chinese visa case",
     "summary": "ED has challenged a trial court order discharging Congress MP Karti Chidambaram in a money-laundering case. The Delhi high court listed the petition for January 4, 2027, as the judge was unavailable. The plea says the…",
     "link": "https://timesofindia.indiatimes.com/india/anomalies-in-trial-court-order-ed-moves-delhi-hc-against-karti-chidambarams-discharge-in-chinese-visa-case/articleshow/137005646.cms",
@@ -145,25 +176,12 @@
     "date": "2026-12-24T07:00:35.000Z",
     "also": [
      {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/india/story/karti-chidambaram-chinese-visa-case-ed-challenges-discharge-delhi-high-court-ptag-3067988-2026-12-24?utm_source=rss"
-     }
-    ]
-   },
-   {
-    "title": "'I don't care': Rahul Gandhi repeats 'Gaddar' jibe despite Akhilesh Yadav's objection",
-    "summary": "Rahul Gandhi defended his use of “traitor” for opposition allies amid growing discontent within the INDIA bloc. He said he would repeat the term for leaders he believed had yielded to pressure or inducements. Rahul…",
-    "link": "https://timesofindia.indiatimes.com/india/i-dont-care-rahul-gandhi-repeats-gaddar-jibe-despite-akhilesh-yadavs-objection/articleshow/137005682.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T06:54:37.000Z",
-    "also": [
-     {
       "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/india-news/rahul-gandhi-defends-traitor-remark-after-akhilesh-yadav-s-objection-will-say-it-again-101798094164581.html"
+      "link": "https://www.hindustantimes.com/india-news/ed-moves-high-court-against-karti-chidambaram-s-discharge-in-visa-case-101798099028723.html"
      },
      {
       "source": "India Today",
-      "link": "https://www.indiatoday.in/india/story/no-middile-ground-will-use-traitor-again-rahul-gandhis-pointed-message-after-akhilesh-yadavs-objection-3067993-2026-12-24?utm_source=rss"
+      "link": "https://www.indiatoday.in/india/story/karti-chidambaram-chinese-visa-case-ed-challenges-discharge-delhi-high-court-ptag-3067988-2026-12-24?utm_source=rss"
      }
     ]
    },
@@ -182,18 +200,21 @@
     "date": "2026-12-24T06:45:50.000Z"
    },
    {
-    "title": "CM DK Shivakumar to consult Karnataka OBC legislators on Caste Survey Report",
-    "summary": "The consultations come as former chief minister Siddaramaiah presses the government to place the report before the Cabinet and implement its recommendations.",
-    "link": "https://www.hindustantimes.com/india-news/cm-dk-shivakumar-to-consult-karnataka-obc-legislators-on-caste-survey-report-101798094071716.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T06:44:10.000Z"
-   },
-   {
-    "title": "‘INDIA bloc leaders feel they can’t raise issues because of Yuvraj’: PM Modi takes dig at Rahul Gandhi",
-    "summary": "During the meeting, PM Modi also said that “my way or the highway” approach has no place in politics, in an apparent dig at Rahul Gandhi, the people added.",
-    "link": "https://www.hindustantimes.com/india-news/india-bloc-leaders-feel-they-can-t-raise-issues-because-of-yuvraj-pm-modi-takes-dig-at-rahul-gandhi-101798093714163.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T06:33:28.000Z"
+    "title": "Don't care, will use gaddar word again: Rahul Gandhi on Akhilesh Yadav's objection",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/story/no-middile-ground-will-use-traitor-again-rahul-gandhis-pointed-message-after-akhilesh-yadavs-objection-3067993-2026-12-24?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-24T06:37:32.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/i-dont-care-rahul-gandhi-repeats-gaddar-jibe-despite-akhilesh-yadavs-objection/articleshow/137005682.cms"
+     },
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/rahul-gandhi-defends-traitor-remark-after-akhilesh-yadav-s-objection-will-say-it-again-101798094164581.html"
+     }
+    ]
    },
    {
     "title": "Allies come and go, shouldn't call them traitors: PM's swipe at Rahul Gandhi",
@@ -208,13 +229,6 @@
     "link": "https://timesofindia.indiatimes.com/india/ai-biotech-research-could-pose-new-disease-risks-who-maps-four-possible-futures/articleshow/137004602.cms",
     "source": "Times of India",
     "date": "2026-12-24T06:28:14.000Z"
-   },
-   {
-    "title": "Bihar CM orders removal of hooters and sirens from all government, private vehicles",
-    "summary": "Earlier in December 2015, soon after coming to power, chief minister Nitish Kumar had banned the use of hooters in the light of rising noise pollution in Patna.",
-    "link": "https://www.hindustantimes.com/india-news/bihar-cm-orders-removal-of-hooters-and-sirens-from-all-government-private-vehicles-101798092496754.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T06:22:46.000Z"
    },
    {
     "title": "murky details emerge about the asansol mine operator after imppl director arrest",
@@ -245,18 +259,18 @@
     "date": "2026-12-24T05:39:10.000Z"
    },
    {
+    "title": "'Uttam Pradesh': UP BJP chief hails state's transformation since 2017, lists signs of change",
+    "summary": "Making the case for the state’s post-2017 transformation, minister Pankaj Chaudhary recalled a period marked by riots, mafia influence, outward migration, curfews and insecurity. He said stronger policing and…",
+    "link": "https://timesofindia.indiatimes.com/india/uttam-pradesh-up-bjp-chief-hails-states-transformation-since-2017-lists-signs-of-change/articleshow/137003594.cms",
+    "source": "Times of India",
+    "date": "2026-12-24T05:31:35.000Z"
+   },
+   {
     "title": "Prime Minister praises Captain Smith Machan for bravery in mid-air hijacking attempt",
     "summary": "",
     "link": "https://www.indiatoday.in/india/video/prime-minister-narendra-modi-praises-captain-smith-machans-bravery-during-flight-crisis-ytvd-3067953-2026-12-24?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-24T05:30:07.000Z"
-   },
-   {
-    "title": "Political controversy in Tamil Nadu grows after Udhayanidhi Stalin's remarks spark criticism",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/video/tamil-nadu-political-controversy-over-udhayanidhi-stalins-remarks-ytvd-3067950-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T05:24:05.000Z"
    },
    {
     "title": "The Muslim is the BJP’s most constant enemy: Gopinath Ravindran",
@@ -373,27 +387,6 @@
     "date": "2026-12-24T07:14:32.000Z"
    },
    {
-    "title": "UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'",
-    "summary": "Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War. She later deferred her return to an unspecified date between December…",
-    "link": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T07:09:58.000Z",
-    "also": [
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/sheikh-hasina-has-finalised-date-route-of-her-bangladesh-homecoming-aide-12506611#publisher=newsstand"
-     },
-     {
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/video/sheikh-hasina-plans-return-to-bangladesh-seen-as-christmas-gift-ytvd-3067778-2026-12-23?utm_source=rss"
-     }
-    ]
-   },
-   {
     "title": "11 Killed As Minibus Crashes In Mexico While Trying To Avoid Potholes",
     "summary": "Photos of the crash aftermath showed the mangled bus was crushed in the front and blocking traffic on the road.",
     "link": "https://www.ndtv.com/world-news/11-killed-as-minibus-crashes-in-mexico-chiapas-while-trying-to-avoid-potholes-12506600#publisher=newsstand",
@@ -415,27 +408,6 @@
     "date": "2026-12-24T06:54:27.000Z"
    },
    {
-    "title": "Indian national shot dead by police after two-hour bus chase, 21 injured",
-    "summary": "Based on preliminary investigations, the man had a \"history of mental illness and exhibited signs of an altered state of mind\", police said in a statement",
-    "link": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T06:50:51.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/indians-abroad/story/singapore-bus-rampage-indian-driver-shot-dead-21-civilians-injured-3067923-2026-12-24?utm_source=rss"
-     },
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/singapore-cops-shoot-indian-bus-driver-dead-for-injuring-21-on-expressways-12506553#publisher=newsstand"
-     },
-     {
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
     "title": "Pittsburgh couple gives $47.5 million to zoo and botanical garden; historic donation will bring orangutans back to the city",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/world/us/a-pittsburgh-couple-made-their-fortune-in-real-estate-and-are-now-giving-47-5-million-to-a-zoo-and-botanical-garden-the-gifts-are-the-largest-in-the-history-of-both-and-will-help-bring-orangutans-back-to-the-city/articleshow/137001626.cms",
@@ -455,19 +427,6 @@
     "link": "https://www.ndtv.com/world-news/can-metas-smart-glasses-secretly-record-you-dutch-court-to-decide-on-ban-12507261#publisher=newsstand",
     "source": "NDTV",
     "date": "2026-12-24T06:25:09.000Z"
-   },
-   {
-    "title": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site",
-    "summary": "The latest escalation in hostilities between the neighbours, whose cross-border fighting has killed hundreds of people over the past year, persists despite repeated efforts by regional countries to broker a lasting…",
-    "link": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T06:20:48.000Z",
-    "also": [
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/afghanistan-says-it-carried-out-retaliatory-airstrikes-in-pakistan-12506239#publisher=newsstand"
-     }
-    ]
    },
    {
     "title": "Elon Musk's SpaceX sued by mother of 24-year-old employee who died by suicide",
@@ -506,6 +465,13 @@
     "link": "https://www.thehindu.com/news/international/restricting-childrens-access-to-social-media-leads-to-drop-in-online-harm-australian-study/article71849584.ece",
     "source": "The Hindu",
     "date": "2026-12-24T05:45:55.000Z"
+   },
+   {
+    "title": "Power shifts: A look back at the elections of 2026",
+    "summary": "Looking back at some of the major elections from around the world",
+    "link": "https://www.thehindu.com/news/international/power-shifts-a-look-back-at-the-elections-of-2026/article71845539.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T05:39:21.000Z"
    },
    {
     "title": "Hasina plans return: Rattled B'desh halts Indian cargo trains, puts army on alert",
@@ -550,24 +516,52 @@
     "date": "2026-12-24T05:04:49.000Z"
    },
    {
+    "title": "Kenya officially Ebola-free: health ministry",
+    "summary": "The East African country recorded its first-ever case of Ebola on October 6 -- a Kenyan man who had travelled from the Democratic Republic of Congo",
+    "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T05:03:48.000Z",
+    "also": [
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "title": "Nepal flood death toll crosses 4,500 as hundreds missing declared dead",
+    "summary": "At least 541 people, ‌including 38 foreigners, are among those who have been declared dead after ‌completing due legal processes",
+    "link": "https://www.thehindu.com/news/international/nepal-flood-death-toll-crosses-4500-as-hundreds-missing-declared-dead/article71851516.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T04:54:59.000Z"
+   },
+   {
+    "title": "Indian driver shot dead after 2-hour bus rampage in Singapore that injured 21",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/indians-abroad/story/singapore-bus-rampage-indian-driver-shot-dead-21-civilians-injured-3067923-2026-12-24?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-24T04:54:31.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece"
+     },
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/singapore-cops-shoot-indian-bus-driver-dead-for-injuring-21-on-expressways-12506553#publisher=newsstand"
+     },
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "title": "Women In UK Need To Have More Babies, Says Minister Bridget Phillipson",
     "summary": "The UK's population is projected to reach 71 million from the current 69.9 million in 2034 and peaking in 2050s before declining.",
     "link": "https://www.ndtv.com/world-news/women-in-uk-need-to-have-more-babies-says-minister-bridget-phillipson-12506927#publisher=newsstand",
     "source": "NDTV",
     "date": "2026-12-24T04:53:56.000Z"
-   },
-   {
-    "title": "11,000 Indians On Canada's Deportation List Amid Immigration Crackdown",
-    "summary": "Indians also make up 22 per cent of the deportation list. Their number is nearly double Mexico's, which ranks second with 5,829. Nigeria follows with 2,578, China with 1,903 and Pakistan with 1,626.",
-    "link": "https://www.ndtv.com/world-news/11-000-indians-on-canadas-deportation-list-amid-immigration-crackdown-12506844#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-24T04:28:42.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/indians-abroad/story/canadas-immigration-crackdown-nearly-11000-indians-caught-in-deportation-pipeline-3067795-2026-12-23?utm_source=rss"
-     }
-    ]
    },
    {
     "title": "Peru landslide death toll jumps as rescue efforts continue",
@@ -590,19 +584,28 @@
     "date": "2026-12-24T03:20:17.000Z"
    },
    {
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T01:46:12.000Z",
+    "title": "Afghanistan Says 60 Killed In Retaliatory Strikes On Pakistan",
+    "summary": "The ministry said in a statement the strikes targeted a facility in the Datoi area of Datta Khel district in Pakistan's Khyber Pakhtunkhwa province, in response to what it described as Pakistani airstrikes on…",
+    "link": "https://www.ndtv.com/world-news/afghanistan-says-it-carried-out-retaliatory-airstrikes-in-pakistan-12506239#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-24T01:34:23.000Z",
     "also": [
      {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/us/severe-weather-disrupts-busiest-travel-day-of-us-holiday-season-delaying-thousands-of-flights/articleshow/136999875.cms"
-     },
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/afghanistan-says-it-carried-out-airstrikes-in-northern-pakistan/article71850366.ece"
+     }
+    ]
+   },
+   {
+    "title": "UN appoints Catherine Pollard as caretaker chief, first woman to lead organisation",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/catherine-pollard-un-caretaker-chief-security-council-deadlock-3067847-2026-12-24?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-24T00:15:42.000Z",
+    "also": [
      {
       "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/severe-storms-threaten-to-snarl-holiday-travel-in-us-as-seattle-faces-lingering-power-outages/article71847531.ece"
+      "link": "https://www.thehindu.com/news/national/india-voices-support-for-catherine-pollard-criticises-unscs-inability-to-name-guterres-successor-in-time/article71851388.ece"
      }
     ]
    },
@@ -628,6 +631,27 @@
     "date": "2026-12-23T19:55:03.000Z"
    },
    {
+    "title": "Sheikh Hasina to return to Bangladesh by land on Saturday, Dhaka reacts",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/ousted-bangladesh-pm-sheikh-hasina-to-return-home-by-land-on-saturday-political-aide-claims-afp-3067748-2026-12-23?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-23T16:57:56.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece"
+     },
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/sheikh-hasina-has-finalised-date-route-of-her-bangladesh-homecoming-aide-12506611#publisher=newsstand"
+     },
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
     "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
     "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
@@ -635,32 +659,18 @@
     "date": "2026-12-23T16:56:28.000Z"
    },
    {
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-23T16:54:36.000Z"
+   },
+   {
     "title": "Indian woman missing for 3 days after scuba diving in Thailand",
     "summary": "",
     "link": "https://www.indiatoday.in/world/story/indian-tourist-missing-koh-sak-thailand-scuba-diving-no-trace-after-three-days-3067727-2026-12-23?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-23T16:44:33.000Z"
-   },
-   {
-    "title": "China to choke global rare earth supplies in retaliation for US chip crackdown",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/china-to-choke-global-rare-earth-supplies-in-retaliation-for-us-chip-crackdown-3067620-2026-12-23?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-23T15:13:40.000Z"
-   },
-   {
-    "title": "Argentina's Milei pulls childish faces, pretends to cry while mocking opposition",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/argentinas-javier-milei-pulls-childish-faces-pretends-to-cry-while-mocking-opposition-2027-budget-super-rigi-3067584-2026-12-23?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-23T13:06:13.000Z"
-   },
-   {
-    "title": "Iceland shoots polar bear, her cub. Heart bleeds, but rescue wasn't an option",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/europe-news-polar-bear-shot-in-iceland-why-tranquilize-rescue-relocation-greenland-not-option-itspc-3067452-2026-12-23?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-23T12:26:20.000Z"
    }
   ],
   "sports": [
@@ -1237,19 +1247,6 @@
     "date": "2026-12-23T09:00:25.000Z"
    },
    {
-    "title": "Former Nokia India Head Tarun Chhabra appointed as new BSNL chairman",
-    "summary": "Chhabra is the first top-level executive from the industry to be appointed by the government to head the public sector telecom company.",
-    "link": "https://www.hindustantimes.com/business/former-nokia-india-head-tarun-chhabra-appointed-as-new-bsnl-chairman-101798011036950.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-23T07:46:29.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/former-nokia-india-head-tarun-chhabra-appointed-bsnl-chairman-and-managing-director/articleshow/136973355.cms"
-     }
-    ]
-   },
-   {
     "title": "India's trade deals could put $6.6 billion more on the export map: ICRA",
     "summary": "ICRA estimates new trade agreements could lift five Indian export sectors by USD 6.6 billion above normal growth by FY2031. Exports could reach USD 65.7 billion by FY2031, compared with USD 59.1 billion under the trend…",
     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/articleshow/136969634.cms",
@@ -1262,6 +1259,23 @@
     "link": "https://economictimes.indiatimes.com/news/economy/agriculture/a-tariff-reset-for-bharats-farms-turning-relief-into-export-opportunity/articleshow/136955105.cms",
     "source": "Economic Times",
     "date": "2026-12-22T14:46:28.000Z"
+   },
+   {
+    "title": "Sensex falls 446 points, nifty slips below 25,500 as crude oil prices stay above $90",
+    "summary": "FII outflows hit ₹9,429.67 crore on Monday, while banking and financial stocks faced selling pressure during Tuesday's session.",
+    "link": "https://www.hindustantimes.com/business/sensex-nifty-stock-market-crash-today-reason-bse-nse-december-101797937730642.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-22T11:29:11.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Industry/markets-snap-second-day-slide-amid-sharp-fall-in-crude-oil-prices-sensex-up-134-points/article71848603.ece"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/business/market/story/closing-belll-sensex-erases-losses-to-end-higher-nifty-below-25500-techm-falls-3-3067427-2026-12-23?utm_source=rss"
+     }
+    ]
    },
    {
     "title": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
@@ -1307,53 +1321,11 @@
     "date": "2026-12-24T07:50:06.000Z"
    },
    {
-    "title": "'You don't like it, throw him out': Rahul Dholakia takes sarcastic swipe at Naseeruddin Shah",
-    "summary": "Filmmaker Rahul Dholakia weighed in on the dispute over Naseeruddin Shah’s comments about Dhurandhar. On X, he called Shah a director’s actor and demands for an apology ridiculous, suggesting Shah had spoken in…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/you-dont-like-it-throw-him-out-raees-director-rahul-dholakia-takes-a-sarcastic-swipe-at-naseeruddin-shah-amid-raging-dhurandhar-controversy/articleshow/137007439.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T07:49:19.000Z",
-    "also": [
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/entertainment/bollywood/rakesh-bedi-is-frustrated-with-naseeruddin-shah-dhurandhar-kick-out-of-the-house-remark-says-nobody-criticised-him-for-the-dirty-picture-101798095573313.html"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/movies/celebrities/story/chill-dude-hansal-mehta-backs-naseeruddin-shahs-right-to-opinion-amid-dhurandhar-row-3067922-2026-12-24?utm_source=rss"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/entertainment/movies/two-film-bodies-demand-apology-from-naseeruddin-shah-over-remarks-against-aditya-dhar/article71847759.ece"
-     }
-    ]
-   },
-   {
     "title": "Shashi Kapoor’s son Karan revisits a lost Goa through 200 photographs",
     "summary": "At the Serendipity Arts Festival, photographer Karan Kapoor brings together two decades of photographs capturing Goa through the lens of childhood memories, everyday encounters and a deeply personal connection with a…",
     "link": "https://www.thehindu.com/entertainment/art/shashi-kapoors-son-karan-revisits-a-lost-goa-through-200-photographs/article71823578.ece",
     "source": "The Hindu",
     "date": "2026-12-24T07:48:13.000Z"
-   },
-   {
-    "title": "King Twitter reviews: Brutal reactions take over social media; internet advises Shah Rukh Khan to try something else, calls it Siddharth Anand's worst",
-    "summary": "Shah Rukh Khan’s King has received mixed responses, with viewers praising its nostalgic touches while criticizing its convoluted screenplay.",
-    "link": "https://www.hindustantimes.com/entertainment/bollywood/king-early-reactions-fans-praise-suhana-khan-say-shah-rukh-khan-s-film-is-nowhere-near-pathaan-or-jawan-abhishek-bachchan-deepika-padukone-101798094905440.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T07:38:44.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/movies/bollywood/story/aryan-khan-king-cameo-shah-rukh-khan-face-off-king-2-3068007-2026-12-24?utm_source=rss"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/entertainment/movies/shooting-shah-rukh-khan-in-action-king-cinematographer-satchith-paulose-on-the-superstars-technical-finesse/article71840526.ece"
-     },
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-twitter-review-mohanlal-and-tharun-moorthy-score-strong-early-buzz-against-shah-rukh-khans-king/articleshow/137004253.cms"
-     }
-    ]
    },
    {
     "title": "Dada Twitter reviews: Audience says they're ‘ashamed’ to have watched Balakrishna's outdated film's premiere, Manchu Manoj walks away unscathed",
@@ -1362,6 +1334,10 @@
     "source": "Hindustan Times",
     "date": "2026-12-24T07:33:04.000Z",
     "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/entertainment/movies/dada-movie-review-balakrishnas-telugu-action-film-is-weighed-down-by-endless-action/article71848513.ece"
+     },
      {
       "source": "Times of India",
       "link": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/dada-twitter-review-nandamuri-balakrishnas-action-drama-draws-mixed-to-negative-reactions-viewers-criticize-outdated-template-and-weak-second-half/articleshow/137002133.cms"
@@ -1429,27 +1405,6 @@
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/aryan-khan-makes-big-screen-debut-with-dad-shah-rukh-khan-king-post-credit-scene-hints-at-father-son-clash-in-sequel/articleshow/137005331.cms",
     "source": "Times of India",
     "date": "2026-12-24T06:20:31.000Z"
-   },
-   {
-    "title": "Anand Mahindra shares tribute for Clint Eastwood and reveals what the actor taught him",
-    "summary": "In Mahindra’s recollection, a 1964 screening of The Good, the Bad and the Ugly revealed Eastwood’s impact on a generation. Many admired him as a model of masculinity and imitated his style. Mahindra said he leaned…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/anand-mahindra-remembers-clint-eastwood-and-his-influence-on-his-childhood-and-says-he-taught-him-to-respect-the-power-of-silence/articleshow/137005287.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T06:16:30.000Z",
-    "also": [
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/entertainment/hollywood/no-name-all-legend-the-lasting-legacy-of-clint-eastwood-101798077734368.html"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/movies/video/clint-eastwood-passes-away-at-96-legendary-actor-and-director-ytvd-3067801-2026-12-23?utm_source=rss"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece"
-     }
-    ]
    },
    {
     "title": "Juhi Chawla calls Prime Minister Modi ‘Narendra Bhai’, says his leadership makes her proud of India",
@@ -1549,19 +1504,58 @@
     "date": "2026-12-24T04:56:32.000Z"
    },
    {
-    "title": "Manjummel Boys actor Sreenath Bhasi tests positive for cocaine after car accident in Kochi",
-    "summary": "Sreenath Bhasi was released on station bail after questioning over a Tuesday road accident in Kochi. Police said an initial oral-fluid test indicated cocaine.",
-    "link": "https://www.hindustantimes.com/entertainment/others/manjummel-boys-actor-sreenath-bhasi-tests-positive-for-cocaine-after-car-accident-in-kochi-101798085192349.html",
+    "title": "Lily Collins looks back on working with Julia Roberts on ‘Mirror Mirror'",
+    "summary": "Collins remembered working with Julia Roberts in Tarsem Singh's 2012 film Mirror Mirror. She expected to act opposite a tennis ball after Roberts planned a summer trip with her children. Roberts changed her flight…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/lily-collins-says-julia-roberts-cancelled-her-flight-to-shoot-scenes-for-mirror-mirror-you-show-up-for-your-co-stars/articleshow/137002991.cms",
+    "source": "Times of India",
+    "date": "2026-12-24T04:40:52.000Z"
+   },
+   {
+    "title": "Jon Hamm says he had to undergo surgery because of prop cigarettes from ‘Mad Men'",
+    "summary": "On Mad Men, Jon Hamm portrayed chain-smoking Don Draper from 2007 to 2015, but the role came with a physical cost. He told Brian Williams that repeated use of herbal prop cigarettes left his voice damaged by 2013 and…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/jon-hamm-reveals-he-underwent-surgery-because-of-prop-cigarettes-from-mad-men-i-had-shredded-my-voice-from-all-the-smoking/articleshow/137002872.cms",
+    "source": "Times of India",
+    "date": "2026-12-24T04:36:59.000Z"
+   },
+   {
+    "title": "King review and release live updates: Shah Rukh Khan and Suhana's ‘patience-testing’ film gets bad reviews",
+    "summary": "King review and release live updates: Shah Rukh Khan’s highly anticipated film released in theatres on December 24. The film marks Suhana Khan’s big-screen debut and also stars Deepika Padukone, Abhishek Bachchan, Anil…",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/king-movie-release-review-live-updates-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana-khan-box-office-101798083257481.html",
     "source": "Hindustan Times",
-    "date": "2026-12-24T04:20:30.000Z",
+    "date": "2026-12-24T03:54:22.000Z",
     "also": [
      {
       "source": "India Today",
-      "link": "https://www.indiatoday.in/movies/regional-cinema/story/sreenath-bhasi-cocaine-test-kochi-crash-police-questioning-3067400-2026-12-23?utm_source=rss"
+      "link": "https://www.indiatoday.in/movies/bollywood/story/aryan-khan-king-cameo-shah-rukh-khan-face-off-king-2-3068007-2026-12-24?utm_source=rss"
      },
      {
       "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/national/kerala/actor-sreenath-bhasi-faces-ndps-charges-after-positive-drug-test-following-kochi-car-accident/article71847694.ece"
+      "link": "https://www.thehindu.com/entertainment/movies/shooting-shah-rukh-khan-in-action-king-cinematographer-satchith-paulose-on-the-superstars-technical-finesse/article71840526.ece"
+     },
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/athimanoharam-twitter-review-mohanlal-and-tharun-moorthy-score-strong-early-buzz-against-shah-rukh-khans-king/articleshow/137004253.cms"
+     }
+    ]
+   },
+   {
+    "title": "Sayani Gupta backs Naseeruddin Shah over his remarks on Aditya Dhar's Dhurandhar, calls him ‘the last of the spine’",
+    "summary": "Sayani Gupta defended her mentor Naseeruddin Shah after his criticism of Aditya Dhar’s Dhurandhar, praising his willingness to speak out.",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/sayani-gupta-backs-naseeruddin-shah-over-his-remarks-on-aditya-dhar-dhurandhar-calls-him-the-last-of-the-spine-101798079378898.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T02:58:24.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/you-dont-like-it-throw-him-out-raees-director-rahul-dholakia-takes-a-sarcastic-swipe-at-naseeruddin-shah-amid-raging-dhurandhar-controversy/articleshow/137007439.cms"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/movies/celebrities/story/chill-dude-hansal-mehta-backs-naseeruddin-shahs-right-to-opinion-amid-dhurandhar-row-3067922-2026-12-24?utm_source=rss"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/entertainment/movies/two-film-bodies-demand-apology-from-naseeruddin-shah-over-remarks-against-aditya-dhar/article71847759.ece"
      }
     ]
    },
@@ -1634,15 +1628,23 @@
     ]
    },
    {
-    "title": "Kashmiri or not, Qazi Touqeer should have won Bigg Boss 20. Period.",
-    "summary": "",
-    "link": "https://www.indiatoday.in/movies/standpoint/story/kashmiri-or-not-qazi-touqeer-should-have-won-bigg-boss-period-3066658-2026-12-23?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-23T10:50:15.000Z",
+    "title": "Clint Eastwood, legendary actor and Oscar-winning director, dies aged 96",
+    "summary": "Family spokeswoman Susie Arons confirmed Clint Eastwood's death.",
+    "link": "https://www.hindustantimes.com/entertainment/hollywood/clint-eastwood-dies-legendary-actor-oscar-winning-director-hollywood-filmmaker-death-news-101797990398365.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-23T01:53:12.000Z",
     "also": [
      {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/entertainment/tv/mc-stan-throws-bigg-boss-16-trophy-in-toilet-after-yung-dsa-bigg-boss-20-win-deletes-pics-with-salman-khan-after-his-remarks-against-him-101797988617678.html"
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/anand-mahindra-remembers-clint-eastwood-and-his-influence-on-his-childhood-and-says-he-taught-him-to-respect-the-power-of-silence/articleshow/137005287.cms"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/movies/video/clint-eastwood-passes-away-at-96-legendary-actor-and-director-ytvd-3067801-2026-12-23?utm_source=rss"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece"
      }
     ]
    }
@@ -2331,7 +2333,7 @@
     "date": "2026-12-24T03:48:22.000Z"
    },
    {
-    "title": "Nothing Phone 4c launching in few days, this is what it may look like",
+    "title": "Nothing Phone 4c launching in few days, here is what it looks like",
     "summary": "",
     "link": "https://www.indiatoday.in/technology/news/story/nothing-phone-4c-launching-in-few-days-this-is-what-it-may-look-like-3067890-2026-12-24?utm_source=rss",
     "source": "India Today",
@@ -2386,13 +2388,6 @@
     "date": "2026-12-24T02:24:17.000Z"
    },
    {
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T01:46:12.000Z"
-   },
-   {
     "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
     "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
     "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
@@ -2412,6 +2407,13 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-urges-sitams-graduates-to-adapt-to-rapidly-changing-technologies/article71848785.ece",
     "source": "The Hindu",
     "date": "2026-12-23T14:37:08.000Z"
+   },
+   {
+    "title": "Severe weather threatens busy US holiday travel",
+    "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-23T12:54:11.000Z"
    },
    {
     "title": "Samsung to launch Galaxy S27 series within weeks, here is what you can expect from it in India",
@@ -2703,6 +2705,13 @@
     "date": "2026-12-23T11:34:00.000Z"
    },
    {
+    "title": "India Targets 100 GW Nuclear Power Capacity by 2047; Dr. Jitendra Singh Informs Lok Sabha of Expansion Roadmap and Upcoming Projects - Press Information Bureau",
+    "summary": "India Targets 100 GW Nuclear Power Capacity by 2047; Dr. Jitendra Singh Informs Lok Sabha of Expansion Roadmap and Upcoming Projects Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SMUdpNUZrcm1zX0t5NTBSRWFqRTMyaHJpYWFBYWFmbWwzckM0anAtZUlFWnQzUDZvWU1BdWh1RUNKRDgzQkQxUU4xTGxLMVM3cmRHaFJjNWF5U3VJdFhqLXZna01meWFKUjJV?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-23T11:02:00.000Z"
+   },
+   {
     "title": "Parliament Question: Trained Counsellors in Schools and Higher Educational Institutes - Press Information Bureau",
     "summary": "Parliament Question: Trained Counsellors in Schools and Higher Educational Institutes Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mMjMwQ0JDSjB5c1ZxcXN3U1FNUW42MjQ1cDluTi1zTXpEdVZ5cUQ5VElqa19UdlBuNTMtV2ZMemYza3VsTVBXbi1pYW0wc2dxSUZ6MHF1UVgycnJQU0pRY0x3WGNUT0xLamFN?oc=5",
@@ -2757,13 +2766,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKenJzc2dQWlc1X21TUHpkV29kNTdUZElXQi0tZ3JlXzVvTkJPNHotWGQtSHF2ejZNVmFCUjh5bVdob3hkMERFNDFVV1FFTEgxbUMybEtWM2cyaVlHcEpqXzNfenFFVHh4dTZ3?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-23T10:28:00.000Z"
-   },
-   {
-    "title": "Progress in Poverty Reduction and the Welfare of Scheduled Tribes - Press Information Bureau",
-    "summary": "Progress in Poverty Reduction and the Welfare of Scheduled Tribes Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15bUxXR3lueDhyY1pGYzFJTzJtZUVWWDNEQWJ5Q3FqNjMxcldhWFJrbUloTjJKYnJzc3o0eU5BSjB1X1UyUGRCVVk0bW9CT0FkY2FZcnFUNGVKcTNUN3FPcGJUNDdCSUNZTEtn?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-23T10:15:00.000Z"
    }
   ],
   "tourism": [
@@ -4350,6 +4352,14 @@
   ],
   "city-hyderabad": [
    {
+    "title": "‘Dada’ movie review: Balakrishna’s Telugu action film is weighed down by endless action",
+    "summary": "Gopichand Malineni’s 160-minute action drama relies on Balakrishna’s larger-than-life persona but offers little beyond bloodshed, loud music and tired tropes",
+    "link": "https://www.thehindu.com/entertainment/movies/dada-movie-review-balakrishnas-telugu-action-film-is-weighed-down-by-endless-action/article71848513.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T08:13:21.000Z",
+    "event": true
+   },
+   {
     "title": "Railway Police record 417 suicides, 582 accidental deaths in Secunderabad in 2026",
     "summary": "Ordinary thefts and NDPS cases decline, while court disposals and convictions rise",
     "link": "https://www.thehindu.com/news/national/telangana/railway-police-record-417-suicides-582-accidental-deaths-in-secunderabad-in-2026/article71851646.ece",
@@ -4621,13 +4631,6 @@
     "link": "https://www.thehindu.com/news/national/telangana/revanth-governments-year-of-reform-and-reckoning/article71826451.ece",
     "source": "The Hindu",
     "date": "2026-12-23T08:35:49.000Z"
-   },
-   {
-    "title": "Investment in sports is an effort towards nation-building: President Murmu",
-    "summary": "President Murmu said the hard work, discipline and determination demonstrated by sportspersons on the field would help them succeed in every sphere of life",
-    "link": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
-    "source": "The Hindu",
-    "date": "2026-12-23T02:43:25.000Z"
    }
   ],
   "city-shillong": [
@@ -4704,14 +4707,18 @@
   ],
   "flash": [
    {
-    "title": "Anand Mahindra shares tribute for Clint Eastwood and reveals what the actor taught him",
-    "summary": "In Mahindra’s recollection, a 1964 screening of The Good, the Bad and the Ugly revealed Eastwood’s impact on a generation. Many admired him as a model of masculinity and imitated his style. Mahindra said he leaned…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/anand-mahindra-remembers-clint-eastwood-and-his-influence-on-his-childhood-and-says-he-taught-him-to-respect-the-power-of-silence/articleshow/137005287.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T06:16:30.000Z",
-    "category": "entertainment",
+    "title": "Clint Eastwood dies at 96: Remembering the Hollywood legend’s life and legacy",
+    "summary": "Legendary Hollywood actor and filmmaker Clint Eastwood died on December 22, 2026, at the age of 96. According to a family spokesperson, he died peacefully of natural causes at his ranch in Carmel, California. Over a…",
+    "link": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece",
+    "source": "The Hindu",
+    "date": "2026-12-23T09:32:32.000Z",
+    "category": "international",
     "papers": 6,
     "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/anand-mahindra-remembers-clint-eastwood-and-his-influence-on-his-childhood-and-says-he-taught-him-to-respect-the-power-of-silence/articleshow/137005287.cms"
+     },
      {
       "source": "Hindustan Times",
       "link": "https://www.hindustantimes.com/entertainment/hollywood/no-name-all-legend-the-lasting-legacy-of-clint-eastwood-101798077734368.html"
@@ -4727,23 +4734,23 @@
      {
       "source": "Frontline",
       "link": "https://frontline.thehindu.com/news/clint-eastwood-death-hollywood-film-legacy/article71849249.ece"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/videos/clint-eastwood-dies-at-96-remembering-the-hollywood-legends-life-and-legacy/article71848369.ece"
      }
     ],
     "top": true
    },
    {
-    "title": "UN urges India, Bangladesh to resolve Hasina return issue in 'spirit of good neighbourly relations'",
-    "summary": "Initially, it was said she planned to return home on December 16, the day Bangladesh celebrates its victory over Pakistan in the 1971 Liberation War. She later deferred her return to an unspecified date between December…",
-    "link": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T07:09:58.000Z",
-    "category": "national",
+    "title": "Sheikh Hasina to return to Bangladesh by land on Saturday, Dhaka reacts",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/ousted-bangladesh-pm-sheikh-hasina-to-return-home-by-land-on-saturday-political-aide-claims-afp-3067748-2026-12-23?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-23T16:57:56.000Z",
+    "category": "international",
     "papers": 5,
     "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/un-urges-india-bangladesh-to-resolve-hasina-return-issue-in-spirit-of-good-neighbourly-relations/article71851915.ece"
+     },
      {
       "source": "Hindustan Times",
       "link": "https://www.hindustantimes.com/india-news/un-official-calls-for-india-bangladesh-cooperation-over-sheikh-hasina-planned-return-101798087048472.html"
@@ -4755,23 +4762,23 @@
      {
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/video/sheikh-hasina-plans-return-to-bangladesh-seen-as-christmas-gift-ytvd-3067778-2026-12-23?utm_source=rss"
      }
     ],
     "top": true
    },
    {
-    "title": "Indian national shot dead by police after two-hour bus chase, 21 injured",
-    "summary": "Based on preliminary investigations, the man had a \"history of mental illness and exhibited signs of an altered state of mind\", police said in a statement",
-    "link": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T06:50:51.000Z",
-    "category": "international",
+    "title": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage",
+    "summary": "The driver was taken to a hospital with gunshot injuries to his upper torso but later died.",
+    "link": "https://www.hindustantimes.com/world-news/indian-bus-driver-shot-dead-by-singapore-police-after-21-injured-in-highway-rampage-101798081658534.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T03:31:58.000Z",
+    "category": "national",
     "papers": 5,
     "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece"
+     },
      {
       "source": "India Today",
       "link": "https://www.indiatoday.in/world/indians-abroad/story/singapore-bus-rampage-indian-driver-shot-dead-21-civilians-injured-3067923-2026-12-24?utm_source=rss"
@@ -4783,20 +4790,16 @@
      {
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/world-news/indian-bus-driver-shot-dead-by-singapore-police-after-21-injured-in-highway-rampage-101798081658534.html"
      }
     ],
     "top": true
    },
    {
-    "title": "King Twitter reviews: Brutal reactions take over social media; internet advises Shah Rukh Khan to try something else, calls it Siddharth Anand's worst",
-    "summary": "Shah Rukh Khan’s King has received mixed responses, with viewers praising its nostalgic touches while criticizing its convoluted screenplay.",
-    "link": "https://www.hindustantimes.com/entertainment/bollywood/king-early-reactions-fans-praise-suhana-khan-say-shah-rukh-khan-s-film-is-nowhere-near-pathaan-or-jawan-abhishek-bachchan-deepika-padukone-101798094905440.html",
+    "title": "King review and release live updates: Shah Rukh Khan and Suhana's ‘patience-testing’ film gets bad reviews",
+    "summary": "King review and release live updates: Shah Rukh Khan’s highly anticipated film released in theatres on December 24. The film marks Suhana Khan’s big-screen debut and also stars Deepika Padukone, Abhishek Bachchan, Anil…",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/king-movie-release-review-live-updates-shah-rukh-khan-deepika-padukone-abhishek-bachchan-suhana-khan-box-office-101798083257481.html",
     "source": "Hindustan Times",
-    "date": "2026-12-24T07:38:44.000Z",
+    "date": "2026-12-24T03:54:22.000Z",
     "category": "entertainment",
     "papers": 4,
     "also": [

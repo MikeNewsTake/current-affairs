@@ -41,8 +41,8 @@
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
         },
         {
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/xml/rss/all.xml"
+          "source": "NDTV",
+          "url": "https://feeds.feedburner.com/ndtvnews-world-news"
         },
         {
           "source": "Times of India",

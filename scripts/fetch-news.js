@@ -119,6 +119,17 @@ function clusterStories(items) {
       if (items[x].source !== items[y].source && sameStory(words[x], words[y])) parent[root(x)] = root(y);
   items.forEach((i, k) => { i.cid = root(k); });
 }
+// The headline that shares the most words with the other papers' headlines describes the story best.
+function bestHeadline(list) {
+  const words = list.map((i) => titleWords(i.title));
+  let best = 0, bestScore = -1;
+  list.forEach((_, k) => {
+    let score = 0;
+    words.forEach((w, j) => { if (j !== k) for (const x of words[k]) if (w.has(x)) score++; });
+    if (score > bestScore || (score === bestScore && (list[k].date || "") > (list[best].date || ""))) { best = k; bestScore = score; }
+  });
+  return list[best];
+}
 const TOP_STORIES = 6;            // stories covered by 3+ papers lead Daily Flash
 const TOP_MIN_PAPERS = 3;
 const TOP_MAX_AGE_HOURS = 24;
@@ -132,12 +143,17 @@ function tidy(items, maxAgeHours = MAX_AGE_HOURS) {
     .sort(byDate)
     .filter((i) => { const k = norm(i.title); if (seen.has(k)) return false; seen.add(k); return true; });
   // The same story from several papers is shown once (the newest), with links to the other papers.
-  const lead = new Map(), merged = [];
+  const byCluster = new Map(), merged = [];
   for (const i of fresh) {
     if (i.cid === undefined) { merged.push(i); continue; }
-    const first = lead.get(i.cid);
-    if (!first) { const copy = { ...i, also: [] }; lead.set(i.cid, copy); merged.push(copy); }
-    else if (i.source !== first.source && !first.also.some((a) => a.source === i.source)) first.also.push({ source: i.source, link: i.link });
+    if (!byCluster.has(i.cid)) { byCluster.set(i.cid, []); merged.push(i.cid); }   // keep the newest story's place in the order
+    byCluster.get(i.cid).push(i);
+  }
+  for (let k = 0; k < merged.length; k++) {
+    if (typeof merged[k] !== "number") continue;
+    const list = byCluster.get(merged[k]), lead = bestHeadline(list), also = [];
+    for (const i of list) if (i.source !== lead.source && !also.some((a) => a.source === i.source)) also.push({ source: i.source, link: i.link });
+    merged[k] = { ...lead, also };
   }
   // Share the places fairly: take each source's newest story in turn, so one busy source
   // can't crowd the others out. Then show the chosen stories newest first.
@@ -291,7 +307,7 @@ async function main() {
     .sort((a, b) => b.papers - a.papers || b.list[0].date.localeCompare(a.list[0].date))
     .slice(0, TOP_STORIES)
     .map(({ list, papers }) => {
-      const { cid, ...lead } = list[0], also = [];
+      const { cid, ...lead } = bestHeadline(list), also = [];
       for (const i of list) if (i.source !== lead.source && !also.some((a) => a.source === i.source)) also.push({ source: i.source, link: i.link });
       return { ...lead, papers, also, top: true, cid };
     });
@@ -322,5 +338,5 @@ async function main() {
   console.log(`\nWrote ${OUT_FILE} with ${total} headlines.`);
 }
 
-module.exports = { parseFeed, tidy, clusterStories, titleWords, sameStory, isEvent, parseCsv, collectPicks, collectOnThisDay };
+module.exports = { parseFeed, tidy, clusterStories, titleWords, sameStory, bestHeadline, isEvent, parseCsv, collectPicks, collectOnThisDay };
 if (require.main === module) main().catch((e) => { console.error(e); process.exit(1); });

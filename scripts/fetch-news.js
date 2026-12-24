@@ -249,6 +249,64 @@ async function collectOnThisDay(report) {
   return { date: label, items: out };
 }
 
+// ---- AI "In brief" summaries for the top stories (Google Gemini, free tier) ----
+// Runs only if a GEMINI_API_KEY secret is set. The AI sees only the public headlines and the
+// publishers' own short summaries, and is told not to add anything they don't say.
+// Summaries are reused for stories already summarised, so each story is summarised once.
+const GEMINI_API = "https://generativelanguage.googleapis.com/v1beta";
+let geminiModel = null;
+async function pickGeminiModel(key) {
+  if (geminiModel !== null) return geminiModel;
+  geminiModel = "";
+  try {
+    const res = await fetch(`${GEMINI_API}/models?pageSize=200`, { headers: { "x-goog-api-key": key } });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const names = ((await res.json()).models || [])
+      .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
+      .map((m) => m.name.replace(/^models\//, ""))
+      .filter((n) => /^gemini-[\d.]+-flash/.test(n) && !/(image|tts|audio|live|thinking|exp|preview)/.test(n));
+    const version = (n) => parseFloat((n.match(/^gemini-([\d.]+)/) || [])[1] || 0);
+    names.sort((a, b) => (/flash-lite/.test(b) - /flash-lite/.test(a)) || version(b) - version(a) || a.length - b.length);
+    geminiModel = names[0] || "";
+  } catch (e) { geminiModel = ""; }
+  return geminiModel;
+}
+async function aiBrief(key, items) {
+  const model = await pickGeminiModel(key);
+  if (!model) throw new Error("no Gemini model available");
+  const sources = items.slice(0, 6).map((i) => `- ${i.source}: ${i.title}${i.summary ? " — " + i.summary : ""}`).join("\n");
+  const prompt = "Several Indian news outlets reported the same news event. Their headlines and short summaries are below.\n\n" + sources +
+    "\n\nWrite a neutral summary of the event in 2 short sentences (at most 45 words) in simple English for college students. " +
+    "Use ONLY facts stated above; add nothing else. No opinions, no headings, no bullet points, no quotation marks around the answer.";
+  const res = await fetch(`${GEMINI_API}/models/${model}:generateContent`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.2, maxOutputTokens: 1024 } }),
+  });
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const j = await res.json();
+  const text = ((j.candidates || [])[0]?.content?.parts || []).map((p) => p.text || "").join(" ");
+  const brief = text.replace(/[*_#`]/g, "").replace(/\s+/g, " ").trim().replace(/^["“]|["”]$/g, "");
+  if (brief.length < 20 || brief.length > 450) throw new Error("unexpected answer");
+  return brief;
+}
+async function addBriefs(top, clusterItems, previousFlash, report) {
+  const key = process.env.GEMINI_API_KEY;
+  if (!key) return;
+  // Reuse earlier summaries: any link of this story that already had a summary.
+  const known = new Map();
+  for (const p of previousFlash || []) if (p.brief) [p.link, ...(p.also || []).map((a) => a.link)].forEach((l) => known.set(l, p.brief));
+  let made = 0, reused = 0, failed = 0;
+  for (const t of top) {
+    const items = clusterItems.get(t.cid) || [t];
+    const old = items.map((i) => known.get(i.link)).find(Boolean);
+    if (old) { t.brief = old; reused++; continue; }
+    try { t.brief = await aiBrief(key, items); made++; }
+    catch (e) { failed++; report.push(`FAIL ai brief           ${t.title.slice(0, 40)}  (${e.message})`); }
+  }
+  report.push(`ok   ai briefs      ${String(made + reused).padStart(3)}  ${made} new, ${reused} reused${failed ? ", " + failed + " failed" : ""} (${geminiModel || "no model"})`);
+}
+
 async function main() {
   const config = JSON.parse(fs.readFileSync(FEEDS_FILE, "utf8"));
   let previous = {};
@@ -317,8 +375,11 @@ async function main() {
     .map(({ list, papers }) => {
       const { cid, ...lead } = bestHeadline(list), also = [];
       for (const i of list) if (i.source !== lead.source && !also.some((a) => a.source === i.source)) also.push({ source: i.source, link: i.link });
-      return { ...lead, papers, also, top: true, cid };
+      return { ...lead, papers, also, top: true, cid, _items: list };
     });
+  const clusterItems = new Map(top.map((t) => [t.cid, t._items]));
+  top.forEach((t) => delete t._items);
+  await addBriefs(top, clusterItems, previous.flash, report);
   const used = new Set(top.map((t) => t.cid)), usedTitles = new Set(top.map((t) => norm(t.title)));
   const flash = [];
   for (const cat of config.categories) {

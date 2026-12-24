@@ -190,7 +190,7 @@ function renderList() {
       <a class="cardlink" href="${url}" rel="noopener noreferrer">
         <div class="meta">${i.top ? `<span class="topb">🔥 Top story · ${esc(String(i.papers))} papers</span>` : ""}<span class="src">${esc(i.source)}</span>${i.date ? `<span>· ${ago(i.date)}</span>` : ""}${tag}${i.event ? `<span class="ev">Event</span>` : ""}</div>
         <h2>${esc(i.title)}</h2>
-        ${i.summary ? `<p>${esc(i.summary)}</p>` : ""}
+        ${i.brief ? `<p class="brief"><span>In brief · AI summary of ${esc(String(i.papers || ""))} papers</span>${esc(i.brief)}</p>` : i.summary ? `<p>${esc(i.summary)}</p>` : ""}
       </a>
       ${i.also && i.also.length ? `<div class="also">Also in: ${i.also.slice(0, 4).map((a) => `<a href="${esc(safeUrl(a.link))}" rel="noopener noreferrer">${esc(a.source)}</a>`).join(" · ")}</div>` : ""}
       <div class="actions">

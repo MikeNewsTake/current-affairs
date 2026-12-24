@@ -225,16 +225,24 @@ async function collectOnThisDay(report) {
   const tidyItem = (e) => {
     const page = (e.pages || [])[0] || {};
     const link = (page.content_urls && (page.content_urls.mobile || page.content_urls.desktop) || {}).page || "";
-    const text = clean(e.text || "").replace(/\s*\((pictured|shown)[^)]*\)/gi, "");
+    const text = clean(e.text || "").replace(/\s*\([^()]*\b(pictured|shown|featured)\)/gi, "");
     return e.year && text && /^https:\/\/[a-z]+\.(m\.)?wikipedia\.org\//.test(link) ? { year: e.year, text: shorten(text, 220), link } : null;
   };
   const GRIM = /\b(murder\w*|stab\w*|rape\w*|abduct\w*|kidnap\w*|disappear\w*|serial killer|honou?r killing|Zodiac Killer|car attack)\b/i;   // keep crime stories out
   const selected = (j.selected || []).map(tidyItem).filter((i) => i && !GRIM.test(i.text));
   const events = (j.events || []).map(tidyItem).filter((i) => i && !GRIM.test(i.text));
+  // Prefer gentle, uplifting history for students: discoveries, firsts, culture and independence days.
+  // Wars, attacks and disasters are used only when a date has nothing else.
+  const VIOLENT = /\b(kill\w*|massacr\w*|attack\w*|bomb\w*|hijack\w*|war|wars|battle\w*|terror\w*|shot|shoot\w*|assassinat\w*|riot\w*|crash\w*|explo\w*|death\w*|dead|dies|died|executed|genocide|invasion|invade\w*|militant\w*|rebel\w*|insurgen\w*|coup|torpedo\w*|captur\w*|conquer\w*|defeat\w*|troops|disaster\w*|devastat\w*|flood\w*|cyclone|earthquake|tsunami|famine|atrocit\w*|supremacist|Klan|stampede|fire)\b/i;
+  const UPLIFTING = /\b(first|discover\w*|launch\w*|invent\w*|independen\w*|founded|establish\w*|premiere\w*|perform\w*|record|peace|treaty|landmark|orbit\w*|published|opened|inaugurat\w*|award\w*|won|wins)\b/i;
+  const gentle = (i) => !VIOLENT.test(i.text), india = (i) => INDIA_WORDS.test(i.text), up = (i) => UPLIFTING.test(i.text);
+  const all = [...selected, ...events];
   const out = [];
   const add = (i) => { if (i && out.length < 3 && !out.some((o) => o.year === i.year || o.text === i.text)) out.push(i); };
-  [...selected, ...events].filter((i) => INDIA_WORDS.test(i.text)).slice(0, 2).forEach(add);
-  selected.forEach(add); events.forEach(add);
+  all.filter((i) => india(i) && gentle(i)).slice(0, 2).forEach(add);   // India first
+  all.filter((i) => gentle(i) && up(i)).forEach(add);                    // then uplifting "firsts"
+  all.filter(gentle).forEach(add);                                       // then any gentle event
+  all.forEach(add);                                                      // only if nothing else is left
   out.sort((a, b) => b.year - a.year);
   const label = ist.toLocaleDateString("en-GB", { day: "numeric", month: "long", timeZone: "UTC" });
   report.push(`ok   onthisday      ${String(out.length).padStart(3)}  Wikipedia (${label})`);

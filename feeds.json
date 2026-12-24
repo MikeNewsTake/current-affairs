@@ -95,6 +95,10 @@
         {
           "source": "India Today",
           "url": "https://www.indiatoday.in/rss/1206574"
+        },
+        {
+          "source": "Economic Times",
+          "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"
         }
       ]
     },
@@ -185,6 +189,10 @@
         {
           "source": "BBC News",
           "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+        },
+        {
+          "source": "Down To Earth",
+          "url": "https://www.downtoearth.org.in/stories.rss"
         }
       ]
     },

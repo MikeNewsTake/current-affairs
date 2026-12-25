@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:15:29.198Z",
+ "updated": "2026-12-25T23:44:51.888Z",
  "categories": {
   "national": [
    {
@@ -311,6 +311,46 @@
   ],
   "international": [
    {
+    "title": "Indian-origin entrepreneur builds money transfer app with 150,000 customers in Canada",
+    "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a…",
+    "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:25:00.000Z"
+   },
+   {
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-25T23:21:36.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece"
+     }
+    ]
+   },
+   {
+    "title": "Indian-origin man charged with wife's murder in US, daughter, 13, unharmed",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/indian-origin-man-charged-with-killing-wife-at-home-13-year-old-daughter-found-unharmed-3068943-2026-12-26?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T23:20:08.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/indian-origin-man-kills-wife-sleeps-beside-her-in-bed-at-us-home-12511489#publisher=newsstand"
+     }
+    ]
+   },
+   {
+    "title": "Photographer captures rare flying fox carrying her pup after over 1,000 photos",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/science/wildlife/wildlife-photographer-took-more-than-1000-pictures-of-christmas-islands-critically-endangered-flying-foxes-a-rare-image-finally-revealed-a-mother-carrying-her-newborn-pup-mid-flight/articleshow/137035079.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:15:00.000Z"
+   },
+   {
     "title": "Texas man gets custody of children, home after wife moves to India; appeals court overturns decree",
     "summary": "A Texas appeals court has overturned a divorce decree that gave a man custody of his four children and the family home after his wife was not properly served with court papers in India. The woman had taken the children…",
     "link": "https://timesofindia.indiatimes.com/world/us/a-texas-woman-took-her-four-children-to-india-in-2021-to-be-with-her-sick-mother-and-her-husband-filed-for-divorce-he-was-awarded-the-house-and-custody-but-judges-have-now-ruled-the-decree-void/articleshow/137005483.cms",
@@ -380,25 +420,11 @@
     "date": "2026-12-25T21:15:05.000Z"
    },
    {
-    "title": "Florida woman threatened to expose Miami lawyer with AI fake porn for $300,000",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/florida-woman-arrested-after-demanding-300000-from-miami-lawyer-threatening-to-release-ai-generated-fake-pornographic-images-that-could-destroy-his-professional-reputation/articleshow/137034103.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T21:15:00.000Z"
-   },
-   {
     "title": "India, Nepal committed to taking ties to new heights: Modi",
     "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
     "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
     "source": "The Hindu",
     "date": "2026-12-25T20:46:47.000Z"
-   },
-   {
-    "title": "Christmas crashout: Texas Republican leader Bo French says he prays for people like Harmeet K Dhillon to be removed from the US",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/christmas-crashout-texas-republican-leader-bo-french-says-he-prays-for-people-like-harmeet-k-dhillon-to-be-removed-from-the-us/articleshow/137048980.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:41:14.000Z"
    },
    {
     "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
@@ -456,13 +482,6 @@
     "date": "2026-12-25T18:44:56.000Z"
    },
    {
-    "title": "Indian-Origin Man Kills Wife, Sleeps Beside Body At US Home",
-    "summary": "Police believe the man killed his wife for telling no to her request to move to India with her daughter, even if it meant leaving Patel behind.",
-    "link": "https://www.ndtv.com/world-news/indian-origin-man-kills-wife-sleeps-beside-her-in-bed-at-us-home-12511489#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-25T17:54:00.000Z"
-   },
-   {
     "title": "Sheikh Dr Mohammed Al-Issa discusses interfaith unity and AI regulation",
     "summary": "",
     "link": "https://www.indiatoday.in/world/video/sheikh-dr-mohammed-al-issa-on-interfaith-dialogue-unity-and-ai-regulation-ytvd-3068926-2026-12-25?utm_source=rss",
@@ -510,6 +529,13 @@
     "link": "https://www.indiatoday.in/world/us-news/story/donald-trump-santa-call-child-has-not-heard-of-melania-3068886-2026-12-25?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-25T16:58:59.000Z"
+   },
+   {
+    "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
+    "summary": "Local authorities ‌in ⁠areas held by Rwanda-backed rebels have ⁠recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases ​and 7 deaths ‌in those areas",
+    "link": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T16:49:33.000Z"
    },
    {
     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
@@ -580,11 +606,11 @@
     "date": "2026-12-25T10:23:44.000Z"
    },
    {
-    "title": "Faith leaders and politicians in Delhi stress human rights and ethical AI frameworks to counter extremism",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/video/interfaith-dialogue-in-delhi-focuses-on-human-rights-and-ethical-ai-use-ytvd-3068736-2026-12-25?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-25T09:27:59.000Z"
+    "title": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud",
+    "summary": "Between 2011 and April 2017, Namrata Patnaik oversaw and directed around 85 fake H-1B visa applications for foreign workers sponsored by PerfectVIPs and laundered the proceeds of the visa fraud.",
+    "link": "https://www.ndtv.com/world-news/indian-origin-ceo-charged-in-5-9-million-h-1b-visa-loan-fraud-namrata-patnaik-perfectvips-visa-fraud-12511790#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-25T09:41:34.000Z"
    },
    {
     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -599,26 +625,6 @@
     "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-25T00:09:13.000Z"
-   },
-   {
-    "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
-    "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
-    "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-25T00:02:53.000Z"
-   },
-   {
-    "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
-    "summary": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8",
-    "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T16:18:19.000Z",
-    "also": [
-     {
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
    }
   ],
   "sports": [
@@ -873,11 +879,21 @@
     "date": "2026-12-25T07:31:43.000Z"
    },
    {
-    "title": "Pochettino sets out Manchester United's priorities for January transfer window",
+    "title": "Cummins and Hazlewood return to bolster under-pressure Australia in Boxing Day Test",
     "summary": "",
-    "link": "https://www.indiatoday.in/sports/football/story/manchester-united-january-transfers-pochettino-striker-centre-back-targets-3068627-2026-12-25?utm_source=rss",
+    "link": "https://www.indiatoday.in/sports/cricket/story/australia-vs-new-zealand-boxing-day-test-cummins-hazlewood-return-3068575-2026-12-25?utm_source=rss",
     "source": "India Today",
-    "date": "2026-12-25T06:27:13.000Z"
+    "date": "2026-12-25T03:20:00.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-in-melbourne-preview/article71855487.ece"
+     },
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/sports/cricket/news/aus-vs-nz-3rd-test-australia-make-four-big-changes-for-boxing-day-test-as-pat-cummins-returns-as-captain/articleshow/137030642.cms"
+     }
+    ]
    },
    {
     "title": "Paul knocked out before farcical KSI confrontation",
@@ -3038,6 +3054,13 @@
   ],
   "city-mumbai": [
    {
+    "title": "List details of traffic and parking fixes at Breach Candy and Nepean Sea Road after Mumbai Coastal Road opening, Maharashtra State Information Commission orders BMC",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/list-details-of-traffic-and-parking-fixes-at-breach-candy-and-nepean-sea-road-after-mumbai-coastal-road-opening-maharashtra-state-information-commission-orders-bmc/articleshow/137048465.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:24:00.000Z"
+   },
+   {
     "title": "Car crashes into boutique in south Mumbai, FIR registered against driver",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/mumbai/car-crashes-into-boutique-in-south-mumbai-fir-registered-against-driver/articleshow/137048391.cms",
@@ -3169,13 +3192,6 @@
     "link": "https://timesofindia.indiatimes.com/city/mumbai/sunny-leone-receives-rs-10-crore-extortion-threat-caller-claims-links-to-bishnoi-gang/articleshow/137026223.cms",
     "source": "Times of India",
     "date": "2026-12-25T00:26:00.000Z"
-   },
-   {
-    "title": "Mumbai rolls out the red carpet for its hero: Capt Smit returns home after surviving mid-air cockpit attack",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-rolls-out-the-red-carpet-for-its-hero-capt-smit-returns-home-after-surviving-mid-air-cockpit-attack/articleshow/137026091.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:20:00.000Z"
    },
    {
     "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
@@ -3449,6 +3465,20 @@
   ],
   "city-chennai": [
    {
+    "title": "TN’s Gulf of Mannar tops coastal, marine protected area assessment",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/tns-gulf-of-mannar-tops-coastal-marine-protected-area-assessment/articleshow/137048448.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:23:00.000Z"
+   },
+   {
+    "title": "TN orders headmasters to geo-tag school locations",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/tn-orders-headmasters-to-geo-tag-school-locations/articleshow/137048426.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:06:00.000Z"
+   },
+   {
     "title": "GCC to relay 753 roads, commissioner warns against raising road levels",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/chennai/gcc-to-relay-753-roads-commissioner-warns-against-raising-road-levels/articleshow/137048136.cms",
@@ -3659,20 +3689,6 @@
     "date": "2026-12-24T21:06:00.000Z"
    },
    {
-    "title": "TVK, allies to move privilege motion against Udhayanidhi",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/tvk-allies-to-move-privilege-motion-against-udhayanidhi/articleshow/137024848.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T20:48:00.000Z"
-   },
-   {
-    "title": "Mekedatu row: TN to move NGT against national wildlife panel",
-    "summary": "Committee Had Approved Survey, Probe",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/mekedatu-row-tn-to-move-ngt-against-national-wildlife-panel/articleshow/137024829.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T20:47:00.000Z"
-   },
-   {
     "title": "Chennai Corporation’s road relaying rules fail to address roads already higher than homes",
     "summary": "“These [road relaying] conditions already exist, but nobody implements them. Merely issuing a circular is not enough. The Quality Control Wing must conduct compulsory surprise inspections, record them on video and…",
     "link": "https://www.thehindu.com/news/cities/chennai/chennai-corporations-road-relaying-rules-fail-to-address-roads-already-higher-than-homes/article71853720.ece",
@@ -3730,6 +3746,20 @@
    }
   ],
   "city-kolkata": [
+   {
+    "title": "Final CRS check of Orange Line on Dec 29-30",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/final-crs-check-of-orange-line-on-dec-29-30/articleshow/137048477.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:25:00.000Z"
+   },
+   {
+    "title": "Woman found dead in Lake Town, cousin held",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/woman-found-dead-in-lake-town-cousin-held/articleshow/137048439.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:22:00.000Z"
+   },
    {
     "title": "First in recent times, no drink-drive case on Christmas Eve in Kolkata",
     "summary": "",
@@ -3864,20 +3894,6 @@
     "date": "2026-12-25T15:00:01.000Z"
    },
    {
-    "title": "Two tourists killed, two injured in car-truck crash on NH-12 in Malda",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/two-tourists-killed-two-injured-in-car-truck-crash-on-nh-12-in-malda/articleshow/137043767.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T14:58:38.000Z"
-   },
-   {
-    "title": "Encounter death sends chill down spine of Bengal’s truck drivers, operators",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/encounter-death-sends-chill-down-spine-of-bengals-truck-drivers-operators/articleshow/137043737.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T14:56:10.000Z"
-   },
-   {
     "title": "Bengal mine blast: All 36 bodies recovered from Chinakuri mine identified, handed over to families",
     "summary": "While at least 20 workers are still feared trapped, confusion persists over the actual number of workers present inside the mine during the explosion, with discrepancies emerging between the lists provided by the mine…",
     "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
@@ -3935,6 +3951,20 @@
    }
   ],
   "city-pune": [
+   {
+    "title": "Three months after appointment, many newly recruited shikshan sevaks still await salaries",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/three-months-after-appointment-many-newly-recruited-shikshan-sevaks-still-await-salaries/articleshow/137048480.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:25:00.000Z"
+   },
+   {
+    "title": "Live CCTV feeds, curbs on examiner swaps on state board’s radar for Class X, XII exams",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/live-cctv-feeds-curbs-on-examiner-swaps-on-state-boards-radar-for-class-x-xii-exams/articleshow/137048416.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:06:00.000Z"
+   },
    {
     "title": "1,240 Vanrai bunds built in Pune district to boost groundwater recharge amid drought",
     "summary": "",
@@ -4060,20 +4090,6 @@
     "link": "https://timesofindia.indiatimes.com/city/pune/two-women-workers-killed-five-injured-as-compound-wall-collapses-near-alandi/articleshow/137026694.cms",
     "source": "Times of India",
     "date": "2026-12-25T00:28:00.000Z"
-   },
-   {
-    "title": "Bank of Maharashtra contributes Rs 11 crore to CM’s drought relief fund in Maharashtra",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/bank-of-maharashtra-contributes-rs-11-crore-to-cms-drought-relief-fund-in-maharashtra/articleshow/137026679.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:27:00.000Z"
-   },
-   {
-    "title": "NGT panel flags major waste lapses in Moshi collapse, recommends Rs 15cr fine on PCMC",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/ngt-panel-flags-major-waste-lapses-in-moshi-collapse-recommends-rs-15cr-fine-on-pcmc/articleshow/137025897.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:26:00.000Z"
    }
   ],
   "city-hyderabad": [
@@ -4084,6 +4100,13 @@
     "source": "The Hindu",
     "date": "2026-12-25T10:09:43.000Z",
     "event": true
+   },
+   {
+    "title": "19 Hyd pilgrims injured as bus plunges into Kerala gorge; 4 critical",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/19-hyd-pilgrims-injured-as-bus-plunges-into-kerala-gorge-4-critical/articleshow/137048400.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:04:00.000Z"
    },
    {
     "title": "T’gana’s big landowners retain Rythu Bharosa aid, few opt out",
@@ -4273,13 +4296,6 @@
     "link": "https://www.thehindu.com/news/national/telangana/interstate-marijuana-transporter-held-with-96-kg-consignment-in-mangalhat/article71856403.ece",
     "source": "The Hindu",
     "date": "2026-12-25T13:07:13.000Z"
-   },
-   {
-    "title": "Skyroot Aerospace breaks ground for new 300-acre integrated Xpanse campus in Tirupati",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/skyroot-aerospace-breaks-ground-for-new-300-acre-integrated-xpanse-campus-in-tirupati/articleshow/137040028.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T13:04:43.000Z"
    },
    {
     "title": "Read works of Indian thinkers with same seriousness as western philosophers: Rajnath Singh",
@@ -4487,6 +4503,27 @@
     "brief": "Shah Rukh Khan starred in the new action film King, which had a strong box office opening and generated excitement among fans. Meanwhile, actor Anil Kapoor celebrated his 70th birthday at a star-studded bash."
    },
    {
+    "title": "Indian-origin man charged with wife's murder in US, daughter, 13, unharmed",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/indian-origin-man-charged-with-killing-wife-at-home-13-year-old-daughter-found-unharmed-3068943-2026-12-26?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T23:20:08.000Z",
+    "category": "international",
+    "papers": 3,
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/indian-origin-man-kills-wife-sleeps-beside-her-in-bed-at-us-home-12511489#publisher=newsstand"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/national/indian-origin-man-arrested-in-us-for-murdering-wife/article71857063.ece"
+     }
+    ],
+    "top": true,
+    "brief": "An Indian-origin man was arrested in the U.S. for murdering his wife. Police believe the killing occurred after she asked to move to India with their 13-year-old daughter, who discovered the body."
+   },
+   {
     "title": "First time in nearly 40 years, no CRPF jawan killed in a year: Amit Shah",
     "summary": "",
     "link": "https://www.indiatoday.in/india/story/amit-shah-no-crpf-deaths-2026-neemuch-centre-renamed-lachit-borphukan-3068936-2026-12-25?utm_source=rss",
@@ -4529,27 +4566,6 @@
     "brief": "The Congress party released its first list of 51 candidates for the upcoming Punjab Assembly elections. The list includes several sitting MLAs, such as Sukhpal Khaira and Anil Joshi, but does not feature Punjab Congress president Pargat Singh."
    },
    {
-    "title": "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films",
-    "summary": "Ram Kumar’s Vishnu Vishal and Mamitha Baiju-starrer Irandu Vaanam has finally released in theatres after facing several delays.",
-    "link": "https://www.hindustantimes.com/entertainment/tamil-cinema/irandu-vaanam-twitter-reviews-vishnu-vishal-and-mamitha-baiju-film-gets-overwhelming-love-from-audience-is-called-one-of-the-years-best-tamil-films-101798186602093.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T08:59:25.000Z",
-    "category": "entertainment",
-    "papers": 3,
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/entertainment/movies/irandu-vaanam-movie-review-mamitha-baiju-vishnu-vishal-ram-kumar-dhibu-ninan-thomas/article71856278.ece"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/movies/reviews/story/irandu-vaanam-review-mamitha-baiju-vishnu-vishal-ramkumar-romantic-drama-3068629-2026-12-25?utm_source=rss"
-     }
-    ],
-    "top": true,
-    "brief": "The Tamil film Irandu Vaanam, starring Vishnu Vishal and Mamitha Baiju, has finally been released in theatres after several delays. The movie has received positive audience reviews and strong critical praise for its performances and romance."
-   },
-   {
     "title": "Cummins and Hazlewood return to bolster under-pressure Australia in Boxing Day Test",
     "summary": "",
     "link": "https://www.indiatoday.in/sports/cricket/story/australia-vs-new-zealand-boxing-day-test-cummins-hazlewood-return-3068575-2026-12-25?utm_source=rss",
@@ -4571,19 +4587,25 @@
     "brief": "Australia made four changes for the Boxing Day Test against New Zealand. Pat Cummins returned as captain and fast bowler Josh Hazlewood rejoined the team."
    },
    {
-    "title": "Texas man gets custody of children, home after wife moves to India; appeals court overturns decree",
-    "summary": "A Texas appeals court has overturned a divorce decree that gave a man custody of his four children and the family home after his wife was not properly served with court papers in India. The woman had taken the children…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-texas-woman-took-her-four-children-to-india-in-2021-to-be-with-her-sick-mother-and-her-husband-filed-for-divorce-he-was-awarded-the-house-and-custody-but-judges-have-now-ruled-the-decree-void/articleshow/137005483.cms",
+    "title": "Indian-origin entrepreneur builds money transfer app with 150,000 customers in Canada",
+    "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a…",
+    "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
     "source": "Times of India",
-    "date": "2026-12-25T22:30:00.000Z",
+    "date": "2026-12-25T23:25:00.000Z",
     "category": "international"
    },
    {
-    "title": "Builders found 213 silver coins beneath a Dorset farmhouse; 22 years later, 200 sold for £61,735",
-    "summary": "A building project beneath a Dorset farmhouse uncovered 213 silver coins in 2004. Twenty years later, homeowner Peter Gray auctioned 200 coins in London for £61,735. Most were groats and half groats from Henry VII’s…",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-dorset-homeowner-called-in-builders-to-extend-his-farmhouse-and-they-unearthed-a-pot-containing-213-historical-coins-22-years-later-as-he-prepared-to-move-house-200-of-them-sold-for-61735/articleshow/137039332.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T22:25:00.000Z",
+    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-25T23:21:36.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece"
+     }
+    ],
     "category": "international"
    },
    {

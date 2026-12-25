@@ -1,34 +1,136 @@
 {
- "updated": "2026-12-25T03:29:41.832Z",
+ "updated": "2026-12-25T04:35:04.407Z",
  "categories": {
   "national": [
    {
-    "title": "Thane Crime Branch seizes nine firearms, 61 live cartridges; seven held over suspected criminal plots",
-    "summary": "Police are investigating whether the accused intended to sell the firearms or carry out criminal activities in Thane. Preliminary investigations have revealed a Madhya Pradesh connection",
-    "link": "https://www.thehindu.com/news/national/maharashtra/thane-crime-branch-seizes-nine-firearms-61-live-cartridges-seven-held-over-suspected-criminal-plots/article71853418.ece",
+    "title": "Bengal school van crash: Accused truck driver killed in police encounter",
+    "summary": "The deceased, identified as Rubel Sheikh, had been arrested from Daulatabad in Murshidabad district following December 23, 2026 accident in Kaliganj, in which three people, including two schoolchildren, were killed",
+    "link": "https://www.thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece",
     "source": "The Hindu",
-    "date": "2026-12-25T03:19:10.000Z"
+    "date": "2026-12-25T04:25:32.000Z",
+    "also": [
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/rubel-sheikh-truck-driver-accused-bengal-nadia-school-van-crash-dies-in-retaliatory-police-firing-101798167802557.html"
+     }
+    ]
    },
    {
-    "title": "Chhattisgarh LoP writes to Speaker, seeks special Assembly special session to discuss tribal issues",
-    "summary": "Charan Das Mahant said that all political parties should deliberate on the issue and find a way forward to prevent a recurrence",
-    "link": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-lop-writes-to-speaker-seeks-special-assembly-special-session-to-discuss-tribal-issues/article71853636.ece",
+    "title": "APTDC plans to expand boating activities across Andhra Pradesh",
+    "summary": "Chairman Nookasani Balaji calls for advance preparations for Godavari Pushkarams, transparent tendering and measures to attract private investments",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/aptdc-plans-to-expand-boating-activities-across-andhra-pradesh/article71855535.ece",
     "source": "The Hindu",
-    "date": "2026-12-25T03:16:28.000Z"
+    "date": "2026-12-25T04:18:05.000Z"
    },
    {
-    "title": "All set for DSC examinations in Nandyal district",
-    "summary": "The police have made security measures and prohibitory orders will be in force in the vicinity of the examination centers to maintain law and order",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/all-set-for-dsc-examinations-in-nandyal-district/article71855511.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T03:15:15.000Z"
+    "title": "Court rejects CBI closure report in NEET aspirant’s death case in Patna",
+    "summary": "The girl's family had alleged that she was sexually assaulted, accusing authorities of attempting a cover-up.",
+    "link": "https://www.hindustantimes.com/india-news/court-rejects-cbi-closure-report-in-neet-aspirant-s-death-case-in-patna-101798171779142.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T04:13:36.000Z"
    },
    {
-    "title": "Odisha govt. hails Union Cabinet’s approval of two key railway projects",
-    "summary": "Industrial projects are an estimated investment of ₹11,220 crore linking Talcher coalfield, which is country’s largest power-grade coal reserve",
-    "link": "https://www.thehindu.com/news/national/odisha/odisha-govt-hails-union-cabinets-approval-of-two-key-railway-projects/article71852679.ece",
+    "title": "BJP banks on Yogi Adityanath’s clean image and policies for a third term in Uttar Pradesh",
+    "summary": "The BJP also believes friction between the Samajwadi Party and Congress over seat-sharing, and the Congress’s campaign weaknesses, work in its favor.",
+    "link": "https://www.hindustantimes.com/india-news/bjp-banks-on-yogi-adityanath-s-clean-image-and-policies-for-a-third-term-in-uttar-pradesh-101798171242410.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T04:08:08.000Z"
+   },
+   {
+    "title": "Delhi sees blanket of fog on Christmas morning, AQI remains ‘very poor’",
+    "summary": "According to the India Meteorological Department (IMD), visibility at Safdarjung deteriorated through the night, falling to 300 metres at 8am.",
+    "link": "https://www.hindustantimes.com/india-news/delhi-sees-blanket-of-fog-on-christmas-morning-aqi-remains-very-poor-weather-aqi-imd-101798170842642.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T04:05:16.000Z"
+   },
+   {
+    "title": "The Marine Store’s 2027 calendar celebrates sea slugs and flatworms of India’s coastline",
+    "summary": "Featuring 12 photographs, the Marine Store’s 2027 calendar celebrates lesser-known marine life documented along India’s coastline, with proceeds supporting conservation",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-marine-stores-2027-calendar-celebrates-sea-slugs-and-flatworms-of-indias-coastline/article71847813.ece",
     "source": "The Hindu",
-    "date": "2026-12-25T03:10:24.000Z"
+    "date": "2026-12-25T04:03:19.000Z"
+   },
+   {
+    "title": "PM Modi pays tributes to Vajpayee on his birth anniversary",
+    "summary": "The government observes his birth anniversary as Good Governance Day",
+    "link": "https://www.thehindu.com/news/national/leaders-pay-tribute-former-pm-vajpayee-birth-annivesary/article71855572.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:03:08.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/took-democracy-to-new-heights-pm-modi-pays-tribute-to-atal-bihari-vajpayee-on-birth-anniversary/articleshow/137031279.cms"
+     }
+    ]
+   },
+   {
+    "title": "World rings in Christmas 2026 | In pictures",
+    "summary": "It is Christmas, and people are celebrating the birth of Jesus Christ in different ways across the world. Here's a look at the Christmas celebrations",
+    "link": "https://www.thehindu.com/photos/christmas-2026-across-india-xmas-celebrations-in-different-cities-states/article71852262.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:59:49.000Z"
+   },
+   {
+    "title": "government issues consultation paper to tackle digital harms and financial fraud online",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/video/government-consultation-paper-on-combating-digital-harms-and-online-financial-fraud-ytvd-3068585-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T03:59:04.000Z"
+   },
+   {
+    "title": "‘Merry Christmas!’ PM Modi celebrates Christ's teachings, greets nation",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/merry-christmas-pm-modi-celebrates-christs-teachings-greets-nation/articleshow/137031803.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T03:43:01.000Z"
+   },
+   {
+    "title": "Stalin questions CM Vijay’s ‘silence’ on issues concerning rights of Tamil Nadu",
+    "summary": "The DMK president said the party would continue to fight and only his party would continue to set the agenda for Tamil Nadu politics, whether or not it was in power",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-questions-cm-vijays-silence-on-issues-concerning-rights-of-tamil-nadu/article71855525.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:41:12.000Z"
+   },
+   {
+    "title": "Silent killer: On the Odisha asphyxiation deaths",
+    "summary": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+    "link": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:41:09.000Z"
+   },
+   {
+    "title": "Several houseboats, huts catch fire on J&K’s Dal Lake; no casualties",
+    "summary": "Multiple LPG cylinder explosions, coupled with inadequate fire separation gaps between adjoining houseboats and sheds, contributed to the rapid propagation of the blaze",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:41:09.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/jk-fire-breaks-out-near-srinagars-dal-lake-several-huts-gutted/articleshow/137030580.cms"
+     }
+    ]
+   },
+   {
+    "title": "In Thar wilderness, young Great Indian Bustards brave human perils",
+    "summary": "The captive-bred chicks were destined to be pioneers. Their trajectory beyond the sanctuary would works towards recasting the future of the endangered species.",
+    "link": "https://www.hindustantimes.com/india-news/in-thar-wilderness-young-great-indian-bustards-brave-human-perils-rajasthan-jaisalmer-101798166289994.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:33:37.000Z"
+   },
+   {
+    "title": "Keralam Maritime Board opens minor ports to more bunkering operators",
+    "summary": "",
+    "link": "https://www.hindustantimes.com/india-news/keralam-maritime-board-opens-minor-ports-to-more-bunkering-operators-101798169303418.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:28:22.000Z"
+   },
+   {
+    "title": "Govt shifts Northeast development strategy, focuses on indigenous products, tourism, manufacturing",
+    "summary": "A ₹82.50 crore initiative seeks to modernise handicraft clusters and establish engineered bamboo manufacturing units",
+    "link": "https://www.hindustantimes.com/india-news/govt-shifts-northeast-development-strategy-focuses-on-indigenous-products-tourism-manufacturing-101798169067212.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:25:00.000Z"
    },
    {
     "title": "Woman, 2 children die in UP house fire; in-laws accused of setting them ablaze",
@@ -45,13 +147,6 @@
     "date": "2026-12-25T02:51:57.000Z"
    },
    {
-    "title": "'Took democracy to new heights': PM Modi pays tribute to Atal Bihari Vajpayee on birth anniversary",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/took-democracy-to-new-heights-pm-modi-pays-tribute-to-atal-bihari-vajpayee-on-birth-anniversary/articleshow/137031279.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T02:49:21.000Z"
-   },
-   {
     "title": "Man stabbed three times, robbed of ₹600 and mobile in Delhi's Wazirpur, four apprehended",
     "summary": "On Thursday, the police said that it nabbed the main accused, an 18-year-old man, and also apprehended his three minor associates.",
     "link": "https://www.hindustantimes.com/india-news/man-stabbed-three-times-robbed-of-600-and-mobile-in-delhis-wazirpur-four-apprehended-101798166061702.html",
@@ -59,46 +154,11 @@
     "date": "2026-12-25T02:47:10.000Z"
    },
    {
-    "title": "AAI orders SpiceJet to vacate offices from its airports amid financial crisis",
-    "summary": "An official said the Airports Authority of India (AAI) headquarters has communicated to its managed airports to evacuate SpiceJet's assets.",
-    "link": "https://www.hindustantimes.com/india-news/aai-orders-spicejet-to-vacate-offices-from-its-airports-amid-financial-crisis-101798166206592.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T02:46:44.000Z"
-   },
-   {
-    "title": "Goa’s Scheduled Tribes population pegged at 1.33 lakh as Centre notifies 2001 Census figures",
-    "summary": "According to the notification, Goa had a total population of 13,47,668 (13.47 lakh) in the 2001 Census, of which 1,33,156 (1.33 lakh) belonged to Scheduled Tribes",
-    "link": "https://www.thehindu.com/news/national/goa/centre-notifies-2001-census-figures-of-scheduled-tribes-in-goa-at-99-of-total-population/article71855440.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T02:46:35.000Z"
-   },
-   {
-    "title": "Sheikh Hasina Bangladesh return LIVE updates: Dhaka ups security ahead of Hasina’s possible return",
-    "summary": "Sheikh Hasina Bangladesh return LIVE updates: Dhaka has stepped up security nationwide and along its border with India as Sheikh Hasina prepares to return over the weekend.",
-    "link": "https://www.hindustantimes.com/india-news/sheikh-hasina-bangladesh-return-live-updates-kolkata-benapole-petrapole-border-awami-league-protests-dhaka-news-101798165424188.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T02:45:17.000Z"
-   },
-   {
     "title": "Swathi's beheading in Coimbatore sparks outrage and police probe into suspect",
     "summary": "",
     "link": "https://www.indiatoday.in/india/video/beheading-of-24-year-old-it-employee-swathi-in-coimbatore-sparks-outrage-ytvd-3068564-2026-12-25?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-25T02:41:56.000Z"
-   },
-   {
-    "title": "Pedestrians account for up to 51% of Delhi road deaths, CAG report finds",
-    "summary": "It cited weak safety planning, limited enforcement, poor road audits and the absence of a non-motorised transport policy.",
-    "link": "https://www.hindustantimes.com/india-news/pedestrians-account-for-up-to-51-of-delhi-road-deaths-cag-report-finds-101798165515399.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T02:37:30.000Z"
-   },
-   {
-    "title": "One dead, four injured as car collides with truck in Delhi's Jagatpuri, truck driver apprehended",
-    "summary": "Police said dense fog could be one of the reasons behind the crash. However, the cops clarified that the investigation into the incident is still pending.",
-    "link": "https://www.hindustantimes.com/india-news/one-dead-four-injured-as-car-collides-with-truck-in-delhis-jagatpuri-truck-driver-apprehended-101798164812523.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T02:29:22.000Z"
    },
    {
     "title": "From Urdu calligraphy to 5 languages: J&K academy gets new logo",
@@ -121,20 +181,6 @@
     ]
    },
    {
-    "title": "Haryana farmers to continue stir as talks with CM on sugarcane SAP hike fail",
-    "summary": "The farmers’ representatives said they would hold a meeting at the protest site to decide the future course of the agitation",
-    "link": "https://www.thehindu.com/news/national/haryana/haryana-farmers-to-continue-stir-as-talks-with-cm-on-sugarcane-sap-hike-fail/article71854150.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T02:22:20.000Z"
-   },
-   {
-    "title": "Modernist painter Vishwanathan dies in paris at 86",
-    "summary": "Velu Vishwanathan, also known as Viswanadhan, an important figure of Indian modernism, passed away on December 22 in Paris, his long-time partner Nadine Tarbouriech confirmed.",
-    "link": "https://www.hindustantimes.com/india-news/modernist-painter-vishwanathan-dies-in-paris-at-86-101798140258460.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T02:22:10.000Z"
-   },
-   {
     "title": "ED moves HC against Karti’s discharge in 2011 visa case",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/ed-moves-hc-against-kartis-discharge-in-2011-visa-case/articleshow/137031012.cms",
@@ -153,20 +199,6 @@
     "link": "https://timesofindia.indiatimes.com/india/ed-to-challenge-former-rcom-mds-bail-in-hc/articleshow/137030981.cms",
     "source": "Times of India",
     "date": "2026-12-25T02:16:54.000Z"
-   },
-   {
-    "title": "Assam govt. launches drive to clear over 1,150 acres of land",
-    "summary": "The operation in the Sarthebari Revenue Circle is aimed at clearing encroachments from more than 1,150 acres",
-    "link": "https://www.thehindu.com/news/national/assam/assam-govt-launches-drive-to-clear-over-1150-acres-of-land/article71853620.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T02:10:25.000Z"
-   },
-   {
-    "title": "‘Operation LUNGS’ stifles small vendors in Visakhapatnam",
-    "summary": "The GVMC is at loggerheads with traditional vendors and young entrepreneurs following repeated drives to clear encroachments and reoccupy roadside stall areas. Affected business owners report a severe drop in footfall…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/operation-lungs-stifles-small-vendors-in-visakhapatnam/article71854334.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T02:04:35.000Z"
    },
    {
     "title": "Bihar cracks down on VIP culture; ministers, officials remove hooters and sirens",
@@ -190,11 +222,11 @@
     "date": "2026-12-25T01:36:21.000Z"
    },
    {
-    "title": "J&K: Fire breaks out near Srinagar's Dal Lake, several huts gutted",
+    "title": "Government looking at messaging apps’ interoperability",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/jk-fire-breaks-out-near-srinagars-dal-lake-several-huts-gutted/articleshow/137030580.cms",
+    "link": "https://timesofindia.indiatimes.com/india/government-looking-at-messaging-apps-interoperability/articleshow/137030576.cms",
     "source": "Times of India",
-    "date": "2026-12-25T01:23:09.000Z"
+    "date": "2026-12-25T01:20:13.000Z"
    },
    {
     "title": "Intellectually disabled woman raped in Palghar, gives birth to baby girl",
@@ -216,30 +248,6 @@
     "link": "https://www.indiatoday.in/india/story/maharashtra-mla-extortion-threats-suspended-gujarat-policeman-arrested-bihar-ptag-3068426-2026-12-25?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-24T18:41:35.000Z"
-   },
-   {
-    "title": "Alwar firing linked to Rs 7 crore crypto fraud, main accused arrested in Haryana",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/story/alwar-shooting-usdt-transaction-fraud-hisar-police-action-3068517-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T18:26:29.000Z"
-   },
-   {
-    "title": "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
-    "summary": "Tremors lasting several seconds sent residents of Palampur, Dharamshala and nearby areas rushing out of homes; Chandigarh, Punjab and Haryana felt them too.",
-    "link": "https://www.hindustantimes.com/india-news/48-magnitude-earthquake-hits-himachals-kangra-tremors-felt-in-chandigarh-lasted-for-several-seconds-101798133459673.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T17:37:49.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/national/himachal-pradesh/himachal-kangra-earthquake-no-casualties-reported/article71855478.ece"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/india/story/earthquake-of-magnitude-48-hits-himachal-pradeshs-kangra-tremors-felt-in-chamba-and-chandigarh-3068460-2026-12-24?utm_source=rss"
-     }
-    ]
    },
    {
     "title": "Anupam Kher targets Rahul Gandhi after Youth Congress defaces his school: ‘Did you allow them?’",
@@ -312,6 +320,59 @@
    }
   ],
   "international": [
+   {
+    "title": "Awami League cuts off parts of Bangladesh as Sheikh Hasina vows to return",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/bangladesh-news-awami-league-lockdown-sheikh-hasina-return-bnp-tarique-rahman-itspc-3068053-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T04:32:09.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-readies-for-showdown-amid-buzz-of-sheikh-hasinas-return/articleshow/137030788.cms"
+     },
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/bangladesh-halts-cargo-trains-from-india-ahead-of-sheikh-hasina-homecoming-12509979#publisher=newsstand"
+     },
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece"
+     }
+    ]
+   },
+   {
+    "title": "\"Iran Won't Be Around Unless They Behave\": Trump's Christmas Eve Warning",
+    "summary": "Asked about his top accomplishments this year, Trump said ordering the raid that toppled Venezuelan President Nicolas Maduro was one of them.",
+    "link": "https://www.ndtv.com/world-news/iran-wont-be-around-unless-they-behave-trumps-christmas-eve-warning-12510861#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-25T04:14:32.000Z"
+   },
+   {
+    "title": "No Santa or revealing clothes: Maldives bans public Christmas festivities",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/maldives-christmas-celebrations-authorities-order-crackdown-at-resorts-and-islands-no-christmas-trees-santa-or-revealing-clothes-3068588-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T04:11:28.000Z"
+   },
+   {
+    "title": "Diane Keaton's personal collection surprises bidders with $4.2 million haul",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/diane-keatons-personal-belongings-fetched-4-2-million-across-four-auctions-her-original-annie-hall-script-sold-for-394200-after-a-22-minute-bidding-war-while-her-bowler-hat-and-prescription-glasses-fetched-thousands/articleshow/137032130.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T04:07:33.000Z"
+   },
+   {
+    "title": "Indian-Origin Astronaut's 6-Hour Spacewalk For Critical Space Station Repair",
+    "summary": "Two astronauts, one from the US and the other from Canada, concluded a sixhourplus spacewalk on Thursday outside the International Space Station as the crew began",
+    "link": "https://www.ndtv.com/world-news/indian-origin-astronaut-anil-menon-joshua-kutryk-6-hour-spacewalk-international-space-station-repair-12510621#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-25T03:54:32.000Z"
+   },
    {
     "title": "Join anti-govt protests in India, face deportation: Canada warns its citizens",
     "summary": "",
@@ -439,7 +500,7 @@
     "date": "2026-12-25T01:31:00.000Z"
    },
    {
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
@@ -467,11 +528,11 @@
     "date": "2026-12-25T00:30:00.000Z"
    },
    {
-    "title": "Babe Ruth Photo Auction: 1915 portrait sells for $488,000; rare images draw collector demand",
-    "summary": "A 1915 Babe Ruth card showing him pitching for Boston sold at auction for $488,000. The image captures Ruth at age 20, before home runs made him famous. He won 18 games that season, helping Boston capture the World…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-photograph-of-20-year-old-babe-ruth-sold-for-57600-in-2019-and-has-now-fetched-488000-at-auction-the-1915-portrait-shows-him-as-a-boston-red-sox-pitcher-years-before-he-became-a-baseball-icon/articleshow/137004673.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:20:00.000Z"
+    "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-25T00:22:28.000Z"
    },
    {
     "title": "Libya reopens Tripoli airport after 12 years, eyes 20 million annual passengers",
@@ -501,6 +562,10 @@
     "source": "India Today",
     "date": "2026-12-24T23:18:58.000Z",
     "also": [
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+     },
      {
       "source": "The Hindu",
       "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece"
@@ -543,13 +608,6 @@
     "date": "2026-12-24T22:25:41.000Z"
    },
    {
-    "title": "Trump to sign AI chip curbs on China, Beijing warns of countermeasures",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-countermeasures-3068541-2026-12-25?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T21:53:53.000Z"
-   },
-   {
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
@@ -562,6 +620,13 @@
     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-24T20:54:43.000Z"
+   },
+   {
+    "title": "India, Nepal committed to taking ties to new heights: Modi",
+    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T20:45:20.000Z"
    },
    {
     "title": "Bangladesh Signs $2.3 Billion Deal To Acquire 20 Chinese J-10CE Fighter Jets",
@@ -577,39 +642,11 @@
     ]
    },
    {
-    "title": "Rain, blizzards, floods: Severe weather in US triggers Christmas travel chaos",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/us-news/story/us-winter-storm-disrupts-christmas-travel-as-flights-are-delayed-and-cancelled-3068539-2026-12-25?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T20:07:42.000Z"
-   },
-   {
     "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
     "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
     "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-24T19:53:56.000Z"
-   },
-   {
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T19:16:27.000Z"
-   },
-   {
-    "title": "\"Nightmare Of Adult Children\": Indian Man Scams Elderly Woman From Inside US Jail",
-    "summary": "Sumit Kumar Singh pleaded guilty to conspiracy to commit mail fraud on October 13. US District Judge George C Hanks Jr also ordered him to serve three years of supervised release after completing his prison term.",
-    "link": "https://www.ndtv.com/world-news/nightmare-of-adult-children-indian-man-scams-elderly-woman-from-inside-us-jail-12510394#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-24T18:59:59.000Z"
-   },
-   {
-    "title": "2 Indian Sailors Missing After Projectile Strike On Tanker In Gulf of Oman",
-    "summary": "According to a statement from the Ministry of External Affairs, 13 Indian crew members were aboard the vessel, of which eight have been safely evacuated ashore, and three are receiving medical treatment for injuries.",
-    "link": "https://www.ndtv.com/world-news/2-indian-sailors-missing-after-projectile-strike-on-tanker-in-gulf-of-oman-12509292#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-24T14:47:58.000Z"
    },
    {
     "title": "At least 27 killed in suicide blast in Pakistan’s Khyber Pakhtunkhwa",
@@ -625,31 +662,6 @@
      {
       "source": "BBC News",
       "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-    "summary": "Abu Obaidha Arin said that Ms. Hasina outlined plans for her homecoming “by the 26th night” of December and asked supporters to gather at the border between Bangladesh's Jashore district and West Bengal State",
-    "link": "https://www.thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T09:54:09.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/story/bangladesh-lockdown-awami-league-itspc-48-hour-shutdown-sheikh-hasina-return-yunus-bangabandhus-daughter-3068569-2026-12-25?utm_source=rss"
-     },
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-readies-for-showdown-amid-buzz-of-sheikh-hasinas-return/articleshow/137030788.cms"
-     },
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/bangladesh-halts-cargo-trains-from-india-ahead-of-sheikh-hasina-homecoming-12509979#publisher=newsstand"
-     },
-     {
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -672,6 +684,33 @@
    }
   ],
   "sports": [
+   {
+    "title": "IPL controversy behind him, Marco Jansen backed to bounce back in Boxing Day Test",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-withdrawal-boxing-day-test-south-africa-england-3068589-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T04:23:26.000Z"
+   },
+   {
+    "title": "Abhishek Sharma creates history, equals world record in Cuttack",
+    "summary": "Abhishek Sharma equalled the record for most T20I appearances in a calendar year, featuring in 41 matches for India in 2025. India defeated Sri Lanka by 30 runs to take the series 2-0, despite Sharma scoring just two…",
+    "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/abhishek-sharma-creates-history-equals-world-record-in-cuttack-despite-two-run-outing/articleshow/137032045.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T04:02:14.000Z"
+   },
+   {
+    "title": "'I'll start by being honest': Marsh breaks silence on ditching IPL for PSL",
+    "summary": "For Marsh, the choice of Hyderabad Kingsmen came down to pay and family priorities, with a PSL deal worth USD 8.4 million. Though Lucknow Super Giants retained him for IPL 2027, he opted out, pointing to time at home…",
+    "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ill-start-by-being-honest-mitchell-marsh-breaks-silence-on-ditching-ipl-for-record-breaking-psl-deal/articleshow/137031573.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T03:27:55.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/sports/cricket/story/mitchell-marsh-ipl-exit-psl-money-hyderabad-kingsmen-deal-breaks-silence-3068224-2026-12-24?utm_source=rss"
+     }
+    ]
+   },
    {
     "title": "Cummins and Hazlewood return to bolster under-pressure Australia in Boxing Day Test",
     "summary": "",
@@ -927,25 +966,11 @@
     "date": "2026-12-24T15:50:15.000Z"
    },
    {
-    "title": "Chameera creates history, joins Saqib Mahmood in rare T20I record against India",
-    "summary": "During the second T20I, Chameera produced a double-wicket maiden in the fourth over, dismissing Abhishek Sharma and Shreyas Iyer to leave India 36 for three. Mahmood had claimed T20Is’ first triple-wicket maiden against…",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/dushmantha-chameera-creates-history-joins-saqib-mahmood-in-rare-t20i-record-against-india/articleshow/137020580.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T15:47:36.000Z"
-   },
-   {
     "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
     "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2026-12-24T15:38:55.000Z"
-   },
-   {
-    "title": "Ishan scripts history, surpasses Rizwan as highest T20I run-scorer in a calendar year",
-    "summary": "Ishan Kishan surpassed Mohammad Rizwan's calendar-year T20I scoring record during India's second T20I against Sri Lanka. India lost early wickets as Vaibhav Sooryavanshi, Abhishek Sharma and captain Shreyas Iyer…",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/ishan-kishan-scripts-history-surpasses-mohammad-rizwan-as-highest-t20i-run-scorer-in-a-calendar-year/articleshow/137019943.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T15:15:57.000Z"
    },
    {
     "title": "Shreyas Iyer's bat fails to talk: No homework against bouncers?",
@@ -960,16 +985,37 @@
     "link": "https://www.indiatoday.in/sports/cricket/story/shaheen-afridi-psl-contract-sameen-rana-mitchell-marsh-deal-3068381-2026-12-24?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-24T14:10:08.000Z"
-   },
-   {
-    "title": "In first appearance since quitting selector's role, Agarkar reveals toughest call",
-    "summary": "",
-    "link": "https://www.indiatoday.in/sports/cricket/story/ind-vs-sl-ajit-agarkar-vaibhav-sooryavanshi-india-selection-commentary-return-3068342-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T13:35:41.000Z"
    }
   ],
   "business": [
+   {
+    "title": "Woman’s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief",
+    "summary": "A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account. She subsequently purchased another residential property for Rs 1.6 crore in December 2023. The woman had filed her…",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T04:30:07.000Z"
+   },
+   {
+    "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+    "summary": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
+    "link": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:30:35.000Z"
+   },
+   {
+    "title": "Air India's new CEO could earn Rs 60 crore as airline battles Rs 22,238 crore loss",
+    "summary": "",
+    "link": "https://www.indiatoday.in/business/story/air-india-ceo-salary-tewolde-gebremariam-rs-60-crore-pay-package-3068576-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T03:30:08.000Z"
+   },
+   {
+    "title": "Indian financial markets closed on December 25, trading to resume on Monday",
+    "summary": "Equity, currency and debt markets are closed Friday for Christmas and will reopen Monday.",
+    "link": "https://www.hindustantimes.com/business/indian-financial-markets-closed-on-december-25-trading-to-resume-on-monday-101798167153003.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:21:05.000Z"
+   },
    {
     "title": "NSE, BSE holiday today: Is the Indian stock market closed for Christmas 2026?",
     "summary": "",
@@ -1113,13 +1159,6 @@
     "date": "2026-12-24T16:50:51.000Z"
    },
    {
-    "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
-    "summary": "Recent months have also witnessed cyber incidents involving State Bank of India, Kotak Mahindra Bank, Punjab and Sind Bank, AU Small Finance Bank and fintech major Razorpay.",
-    "link": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T16:27:33.000Z"
-   },
-   {
     "title": "Accenture's IIT offer row: Is AI changing how students 'cheat' for jobs?",
     "summary": "A recent report by HirePro, a recruitment technology and hiring-services platform highlights the growing instances of AI-based cheating in interviews. The biggest takeaway is that remote hiring assessments are becoming…",
     "link": "https://timesofindia.indiatimes.com/business/india-business/accenture-withdrew-iit-job-offers-over-suspected-malpractice-ai-assisted-cheating-the-new-hiring-threat/articleshow/137017695.cms",
@@ -1176,25 +1215,11 @@
     "date": "2026-12-24T10:04:58.000Z"
    },
    {
-    "title": "Government proposes raising FDI limit in public sector banks to 49% from 20%",
-    "summary": "",
-    "link": "https://www.indiatoday.in/business/story/psu-bank-fdi-limit-49-percent-banking-corporate-governance-reform-bill-2026-3068102-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T09:42:55.000Z"
-   },
-   {
     "title": "`India’s first Telecom Manufacturing Zone set for groundbreaking in Gwalior",
     "summary": "According to the government, the Telecom Manufacturing Zone (TMZ) would make more telecom products in India, strengthen supply chains, reduce imports and increase exports.",
     "link": "https://www.hindustantimes.com/business/indias-first-telecom-manufacturing-zone-set-for-groundbreaking-in-gwalior-101798103710154.html",
     "source": "Hindustan Times",
     "date": "2026-12-24T09:15:09.000Z"
-   },
-   {
-    "title": "E3 Group eyes growth with Make in India push, extends Saif Ali Khan deal",
-    "summary": "",
-    "link": "https://www.indiatoday.in/business/story/e3-group-charts-next-growth-phase-with-make-in-india-focus-extends-partnership-with-saif-ali-khan-until-2028-3068076-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T09:01:45.000Z"
    },
    {
     "title": "Air India to expand Mumbai international airport network to 43 routes from April 2027",
@@ -1253,13 +1278,6 @@
     "date": "2026-12-23T09:30:25.000Z"
    },
    {
-    "title": "The year record exports couldn’t fix China’s broader economic troubles",
-    "summary": "Exports powered growth in 2026, but property-market woes and an investment crunch dragged on the economy.",
-    "link": "https://www.hindustantimes.com/business/the-year-record-exports-couldn-t-fix-china-s-broader-economic-troubles-101798009115878.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-23T09:00:25.000Z"
-   },
-   {
     "title": "India's trade deals could put $6.6 billion more on the export map: ICRA",
     "summary": "ICRA estimates new trade agreements could lift five Indian export sectors by USD 6.6 billion above normal growth by FY2031. Exports could reach USD 65.7 billion by FY2031, compared with USD 59.1 billion under the trend…",
     "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-trade-deals-could-put-6-6-billion-more-on-the-export-map-icra/articleshow/136969634.cms",
@@ -1269,11 +1287,86 @@
   ],
   "entertainment": [
    {
+    "title": "Telugu cinema in 2026: The year the underdog earned the spotlight",
+    "summary": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs",
+    "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:02:04.000Z"
+   },
+   {
+    "title": "Fury, framed | Four artists and their response to a world on edge",
+    "summary": "A tiger eating the sun, hands as vessels of labour — four art industry insiders pick works that touched them in 2026",
+    "link": "https://www.thehindu.com/entertainment/art/indian-artists-anger-fury-protest-caste-four-arworks-rage-environmental-destruction/article71830834.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:00:02.000Z"
+   },
+   {
+    "title": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
+    "summary": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
+    "link": "https://www.thehindu.com/entertainment/art/bahaish-kapoor-2026-reality-lost-credibility-absurdism-memes/article71844827.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:59:24.000Z"
+   },
+   {
+    "title": "Anything But Ghosts trailer: Obsession director Curry Barker returns to comedy roots in film on fake ghostbusters battling real ghosts",
+    "summary": "Curry Barker makes his acting debut in his second directorial, a horror comedy titled Anything But Ghosts.",
+    "link": "https://www.hindustantimes.com/entertainment/hollywood/anything-but-ghosts-trailer-obsession-director-curry-barker-returns-to-comedy-roots-in-film-on-fake-ghostbusters-battling-real-ghosts-101798169157700.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:52:29.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/entertainment/movies/anything-but-ghosts-trailer-curry-barker-follows-obsession-with-horror-comedy-about-fake-ghost-hunters/article71851857.ece"
+     }
+    ]
+   },
+   {
+    "title": "Tanmay Bhat gets on his knees to apologise to ‘queen of quips’ Medha Shankr after saying she ‘should not act’ on Koffee With Karan 9",
+    "summary": "Tanmay Bhat apologised to Medha Shankr after naming her when asked which Bollywood actor should not be acting. She accepted the apology with a playful response.",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/tanmay-bhat-gets-on-his-knees-to-apologise-to-queen-of-quips-medha-shankr-after-saying-she-should-not-act-on-koffee-with-karan-9-bollywood-samay-r-101798167078719.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:44:21.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tanmay-bhatt-apologises-to-medha-shankr-after-he-took-her-name-when-asked-about-a-bollywood-actor-who-should-not-act-she-reacts/articleshow/137026907.cms"
+     }
+    ]
+   },
+   {
+    "title": "2026 trends we are bidding goodbye to: ‘Hidden gem’ restaurants, running raves, and virality for the sake of it",
+    "summary": "This year has given us questionable trends and unsolicited opinions to last a lifetime. Naturally, we have a few opinions of our own. Consider this your annual invitation to agree, disagree or get mildly offended. Read…",
+    "link": "https://www.thehindu.com/life-and-style/2026-trends-we-are-bidding-goodbye-to-hidden-gem-restaurants-running-raves-and-virality-for-the-sake-of-it/article71844452.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:43:57.000Z"
+   },
+   {
+    "title": "Telugu cinema 2026 in review: Best films, biggest misses and hidden gems",
+    "summary": "Star-led spectacles stumbled on tired tropes and graphic violence, while smaller and mid-budget films with engaging narratives showed what audiences really wanted",
+    "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-2026-in-review-best-films-biggest-misses-and-hidden-gems/article71840271.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:43:41.000Z"
+   },
+   {
+    "title": "Keke Wyatt shares the news of her 4-year-old son Ke’Zyah’s demise",
+    "summary": "The loss of Ke’Zyah, Keke Wyatt’s son, was announced by the singer on December 23. He had lived with trisomy 13, a condition that may affect the brain and heart. Wyatt previously said he was born with the condition and…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/music/news/singer-keke-wyatts-4-year-old-son-kezyah-passes-away-she-expressed-gratitude-towards-people-who-supported-the-artist-and-her-family-during-this-difficult-time/articleshow/137031714.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T03:27:15.000Z"
+   },
+   {
     "title": "Qazi Touqeer reacts to 'vote rigging' allegations after losing Bigg Boss 20 to Yung DSA",
     "summary": "Qazi Touqeer, who was heavily favoured to win Bigg Boss 20, eventually lost to rapper Yung DSA, prompting many fans to question the decision.",
     "link": "https://www.hindustantimes.com/entertainment/tv/qazi-touqeer-reacts-to-vote-rigging-allegations-after-losing-bigg-boss-20-to-yung-dsa-101798166078058.html",
     "source": "Hindustan Times",
     "date": "2026-12-25T03:23:48.000Z"
+   },
+   {
+    "title": "Banaras Biennale: The ancient city turns into a hub of art",
+    "summary": "From forgotten museum holdings and rare miniatures to contemporary interpretations, Banaras Biennale illuminates the ancient city’s artistic legacy.",
+    "link": "https://www.thehindu.com/entertainment/art/banaras-biennale-brings-rare-art-treasures-to-the-fore/article71812958.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:23:32.000Z"
    },
    {
     "title": "‘Kaaka’: Anurag Kashyap’s menacing look as Anwar Malik unveiled",
@@ -1288,19 +1381,6 @@
     "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/are-george-and-amal-clooney-facing-issues-with-their-marriage-heres-what-we-know/articleshow/137031368.cms",
     "source": "Times of India",
     "date": "2026-12-25T02:56:35.000Z"
-   },
-   {
-    "title": "Kangana Praises Shraddha Kapoor’s Eetha performance",
-    "summary": "Shraddha Kapoor is winning praise for ‘Eetha’, including from Kangana Ranaut, who lauded her “character and depth”. The December 4 musical drama, inspired by lavani artiste Vithabai, overcame a legal challenge and a…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kangana-ranaut-praises-shraddha-kapoors-eetha-act-says-she-has-gained-character-and-depth-with-time/articleshow/137031388.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T02:55:11.000Z",
-    "also": [
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-cheers-for-shraddha-kapoor-for-her-performance-in-eetha-says-the-actor-has-developed-so-much-character-and-depth-with-time-101798122971743.html"
-     }
-    ]
    },
    {
     "title": "Imran Khan thanks Bhumi Pednekar for making him feel safe as he returns to Bollywood after a decade with Adhure Hum Adhure Tum",
@@ -1392,13 +1472,6 @@
     "date": "2026-12-25T00:25:48.000Z"
    },
    {
-    "title": "2026 trends we are bidding goodbye to: ‘Hidden gem’ restaurants, running raves, and virality for the sake of it",
-    "summary": "This year has given us questionable trends and unsolicited opinions to last a lifetime. Naturally, we have a few opinions of our own. Consider this your annual invitation to agree, disagree or get mildly offended. Read…",
-    "link": "https://www.thehindu.com/life-and-style/2026-trends-we-are-bidding-goodbye-to-hidden-gem-restaurants-running-raves-and-virality-for-the-sake-of-it/article71844452.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T19:04:00.000Z"
-   },
-   {
     "title": "Absurdist, archival and retrospective: Three art exhibitions to visit in Kochi",
     "summary": "From an interactive, Dadaist-inspired show to a brush with history and an artist’s retrospective, here are three exhibitions in Kochi that deserve a spot on your must-see list",
     "link": "https://www.thehindu.com/entertainment/art/absurdist-archival-and-retrospective-three-art-exhibitions-to-visit-in-kochi/article71852733.ece",
@@ -1427,6 +1500,23 @@
     "date": "2026-12-24T15:47:06.000Z"
    },
    {
+    "title": "Kangana Ranaut cheers for Shraddha Kapoor for her performance in Eetha, says the actor has developed so much ‘character and depth’ with time",
+    "summary": "Laxman Utekar's Eetha sees Shraddha Kapoor as a tamasha and lavani artiste. It clashed with Salman Khan's Maatrubhumi at the box office.",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-cheers-for-shraddha-kapoor-for-her-performance-in-eetha-says-the-actor-has-developed-so-much-character-and-depth-with-time-101798122971743.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T15:04:16.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-cheers-for-shraddha-kapoor-shine-on-my-friend-eetha-actor-responds-3068582-2026-12-25?utm_source=rss"
+     },
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kangana-ranaut-praises-shraddha-kapoors-eetha-act-says-she-has-gained-character-and-depth-with-time/articleshow/137031388.cms"
+     }
+    ]
+   },
+   {
     "title": "Quiz | Easy like Sunday morning — Don’t look back in anger",
     "summary": "",
     "link": "https://www.thehindu.com/entertainment/quiz-easy-like-sunday-morning-dont-look-back-in-anger/article71844141.ece",
@@ -1446,13 +1536,6 @@
     "link": "https://www.hindustantimes.com/htcity/cinema/bosco-martis-you-re-responsible-for-making-actors-and-stars-shine-101798121596684.html",
     "source": "Hindustan Times",
     "date": "2026-12-24T14:21:23.000Z"
-   },
-   {
-    "title": "Genelia D'Souza draws ire after saying she is not a feminist and does not relate to the word which can be associated with male-bashing",
-    "summary": "Genelia D'Souza's recent comments on feminism has left many on the internet scratching their heads.",
-    "link": "https://www.hindustantimes.com/entertainment/bollywood/genelia-dsouza-draws-ire-after-saying-she-is-not-a-feminist-and-does-not-relate-to-the-word-which-can-be-associated-with-malebashing-101798118725040.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T13:54:32.000Z"
    },
    {
     "title": "Genelia Deshmukh says she's no feminist, thinks it means 'going against men'",
@@ -1482,13 +1565,6 @@
     "date": "2026-12-24T13:00:26.000Z"
    },
    {
-    "title": "Malayalam actor Siju Wilson calls Anurag Kashyap inspiring after catching-up over dinner and movie",
-    "summary": "Siju Wilson and Anurag Kashyap recently collaborated on the Malayalam film Metro Paramo, which debuted at the International Film Festival of Kerala.",
-    "link": "https://www.hindustantimes.com/entertainment/others/malayalam-actor-siju-wilson-calls-anurag-kashyap-inspiring-after-catching-up-over-dinner-and-movie-101798114633592.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T12:43:43.000Z"
-   },
-   {
     "title": "Trishuls, sarees and swords: SRK's Durga Puja scene in King divides internet",
     "summary": "",
     "link": "https://www.indiatoday.in/movies/bollywood/story/king-srk-durga-puja-fight-scene-sparks-row-over-religious-imagery-fun-content-featuring-trishul-sarees-swords-3068250-2026-12-24?utm_source=rss",
@@ -1513,67 +1589,11 @@
     ]
    },
    {
-    "title": "‘Thagappan’ movie review: Jiiva takes the sentimental route in this old-school family drama",
-    "summary": "Directed by Ra Venkat, Jiiva’s ‘Thagappan’ revisits a traditional Tamil cinema formula, with a generous dose of sentimentality, routine action sequences and some silly comedy sequences",
-    "link": "https://www.thehindu.com/entertainment/movies/thagappan-tamil-movie-review-jiiva-jeeva-rajisha-vijayan-ra-venkat-marshall-robinson/article71852220.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T12:32:02.000Z"
-   },
-   {
-    "title": "Banaras Biennale: The ancient city turns into a hub of art",
-    "summary": "From forgotten museum holdings and rare miniatures to contemporary interpretations, Banaras Biennale illuminates the ancient city’s artistic legacy.",
-    "link": "https://www.thehindu.com/entertainment/movies/banaras-biennale-brings-rare-art-treasures-to-the-fore/article71812958.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T12:31:08.000Z"
-   },
-   {
-    "title": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
-    "summary": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
-    "link": "https://www.thehindu.com/entertainment/art/bahaish-kapoor-2026-reality-lost-credibility-absurdism-memes/article71844827.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T11:41:36.000Z"
-   },
-   {
-    "title": "Fury, framed | Four artists and their response to a world on edge",
-    "summary": "A tiger eating the sun, hands as vessels of labour — four art industry insiders pick works that touched them in 2026",
-    "link": "https://www.thehindu.com/entertainment/art/indian-artists-anger-fury-protest-caste-four-arworks-rage-environmental-destruction/article71830834.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T11:40:11.000Z"
-   },
-   {
-    "title": "‘Uriyadi’ Vijay Kumar on choosing angry young man stories: ‘I am biologically wired this way’",
-    "summary": "Actor Vijay Kumar speaks about his recent release ‘Arivu’, the burden of empathy, and his plans to direct an entertaining film next",
-    "link": "https://www.thehindu.com/entertainment/movies/uriyadi-vijay-kumar-interview-arivu-tamil-movie-sathyasiva-kayal-anandhi-d56-dhanush/article71790675.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T11:18:59.000Z"
-   },
-   {
     "title": "Divya Agarwal heads for divorce after 2 years of marriage",
     "summary": "",
     "link": "https://www.indiatoday.in/movies/celebrities/story/divya-agarwal-divorce-apurva-padgaonkar-two-year-separation-3068109-2026-12-24?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-24T10:29:05.000Z"
-   },
-   {
-    "title": "Ranveer Singh’s next film Pralay’s producer Hansal Mehta backs Naseeruddin Shah amid Dhurandhar row, says ‘right to an opinion outranks your outrage’",
-    "summary": "Hansal Mehta and filmmaker Rahul Dholakia backed Naseeruddin Shah after his criticism of Dhurandhar drew calls for an apology from film industry bodies.",
-    "link": "https://www.hindustantimes.com/entertainment/bollywood/ranveer-singh-next-film-pralay-producer-hansal-mehta-backs-naseeruddin-shah-amid-dhurandhar-row-says-right-to-an-opinion-outranks-your-outrage-101798100290782.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T09:24:12.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/chinmayi-sripaada-defends-naseeruddin-shah-calls-him-a-goat-amid-dhurandhar-row-says-he-belongs-to-the-rare-group-who-speak-truth-to-power/articleshow/137017373.cms"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/movies/celebrities/story/chill-dude-hansal-mehta-backs-naseeruddin-shahs-right-to-opinion-amid-dhurandhar-row-3067922-2026-12-24?utm_source=rss"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/entertainment/movies/two-film-bodies-demand-apology-from-naseeruddin-shah-over-remarks-against-aditya-dhar/article71847759.ece"
-     }
-    ]
    },
    {
     "title": "Dada review: Balayya's film is guns, gore and old wine in an old bottle",
@@ -1604,15 +1624,15 @@
     "also": [
      {
       "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/dune-part-three-box-office-collection-day-7-timothe-chalamet-starrer-fails-to-cross-rs-40-crore-mark-in-its-first-week-run/articleshow/137030990.cms"
+      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dalip-tahil-breaks-silence-on-naseeruddin-shahs-statement-about-aditya-dhars-film-dhurandhar-this-is-a-passing-phase-we-hope/articleshow/137032280.cms"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/entertainment/movies/king-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece"
      },
      {
       "source": "India Today",
       "link": "https://www.indiatoday.in/movies/celebrities/story/karan-johar-calls-suhana-khan-shah-rukh-khan-worthy-successor-after-watching-king-3068546-2026-12-25?utm_source=rss"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/entertainment/movies/king-is-here-but-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece"
      }
     ]
    }
@@ -1901,6 +1921,13 @@
   ],
   "editorials": [
    {
+    "title": "Silent killer: On the Odisha asphyxiation deaths",
+    "summary": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
+    "link": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:41:09.000Z"
+   },
+   {
     "title": "Development as a state of mind",
     "summary": "It is difficult to think of a great nation that was built without many of its citizens willing to make some personal sacrifice in the larger public interest",
     "link": "https://www.hindustantimes.com/opinion/development-as-a-state-of-mind-101798134501528.html",
@@ -1927,13 +1954,6 @@
     "link": "https://www.hindustantimes.com/opinion/state-human-rights-bodies-mustn-t-await-complaints-101798134494432.html",
     "source": "Hindustan Times",
     "date": "2026-12-25T00:35:15.000Z"
-   },
-   {
-    "title": "Silent killer: On the Odisha asphyxiation deaths",
-    "summary": "Odisha asphyxiation deaths are a reminder that ignorance can be fatal",
-    "link": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T19:23:15.000Z"
    },
    {
     "title": "Lebanon on the brink: On the protests by Hezbollah",
@@ -2183,7 +2203,28 @@
   ],
   "scitech": [
    {
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "title": "Daddy, regulate us hard — Dario, Altman, Nadella need to stop their Uncle Sam fetish",
+    "summary": "",
+    "link": "https://www.indiatoday.in/technology/talking-points/story/daddy-regulate-us-hard-dario-altman-nadella-need-to-stop-their-uncle-sam-fetish-3068592-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T04:29:05.000Z"
+   },
+   {
+    "title": "iPhone users alert as govt warns App Store utility apps hide loan, gaming traps",
+    "summary": "",
+    "link": "https://www.indiatoday.in/technology/news/story/iphone-users-alert-as-govt-warns-app-store-utility-apps-hide-loan-and-gaming-traps-3068581-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T03:54:06.000Z"
+   },
+   {
+    "title": "Sridhar Vembu reveals AI era's top commodity, says he stopped coding by hand",
+    "summary": "",
+    "link": "https://www.indiatoday.in/technology/news/story/sridhar-vembu-reveals-most-precious-commodity-of-ai-era-says-he-has-stopped-coding-by-hand-3068577-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T03:35:22.000Z"
+   },
+   {
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
@@ -2379,20 +2420,6 @@
     "date": "2026-12-24T08:15:37.000Z"
    },
    {
-    "title": "AI dramas taking over Insta and YT because Indians are loving them",
-    "summary": "",
-    "link": "https://www.indiatoday.in/technology/features/story/ai-dramas-taking-over-insta-and-yt-with-a-helping-hand-from-indians-who-are-loving-them-3068050-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T08:12:32.000Z"
-   },
-   {
-    "title": "Mobile covers to get costlier? India slaps $72 dumping duty on Chinese imports",
-    "summary": "",
-    "link": "https://www.indiatoday.in/technology/news/story/mobile-covers-to-get-costlier-india-slaps-72-dumping-duty-on-chinese-imports-3068015-2026-12-24?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-24T07:35:17.000Z"
-   },
-   {
     "title": "How major smartphone brands weathered 2026 amid memory chip crunch",
     "summary": "While the broader smartphone market faced headwinds from rising memory prices and component costs, the foldable segment remained a relative bright spot in India",
     "link": "https://www.thehindu.com/sci-tech/technology/how-major-smartphone-brands-weathered-2026-amid-memory-chip-crunch/article71851791.ece",
@@ -2454,16 +2481,16 @@
     "link": "https://www.thehindu.com/sci-tech/technology/ipad-mini-2026-review-the-best-ipad-mini-yet-and-perhaps-an-ideal-reading-device/article71851374.ece",
     "source": "The Hindu",
     "date": "2026-12-24T03:25:39.000Z"
-   },
-   {
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T02:24:17.000Z"
    }
   ],
   "govt": [
+   {
+    "title": "PIB Backgrounder - Press Information Bureau",
+    "summary": "PIB Backgrounder Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc3dOQnFvVm83UzFnMDg3bDJJVFV0ekkzRHhRZmx1T25FWHJNbkpENE1Yd1poMjR5WnpNWkZxdWpVeGlmWTNUUnVvOTVIU0dYNWcyM01zenZIVDJEWmRuSHBwNGN4Z0I4Z3hwYjhzNDV5LTRrX2M2N3lwbE1TbWx4cG1wZFZ1QQ?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-25T04:20:00.000Z"
+   },
    {
     "title": "Related Links - Press Information Bureau",
     "summary": "Related Links Press Information Bureau",
@@ -2570,6 +2597,13 @@
     "date": "2026-12-24T12:01:00.000Z"
    },
    {
+    "title": "Direct Recruitment to various posts in Government of India - Press Information Bureau",
+    "summary": "Direct Recruitment to various posts in Government of India Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHR0Q0eGIwS2N1RzgzendBX1JPc2xaR0lfbzZXVzFDdjlYblEyOG5FV3Bsd0FFc2lmcEtPWk9rc3ZkSFR4SVpTQjlGLTdyVUVyb0xJSXktRFR2OGdFTmZidEwzcnhIRUNrQ2dV?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-24T11:51:00.000Z"
+   },
+   {
     "title": "ESTABLISHMENT OF EMRSs IN WEST BENGAL - Press Information Bureau",
     "summary": "ESTABLISHMENT OF EMRSs IN WEST BENGAL Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GcGhPWTlkY25QOExfUkMxcTRUOVRnRTBsNXJRaTNmNER4RmZ1bjdRYndWREtJeE9IeFZCM0hKZWE0YmJNVnEwWWQ3TnlkUEtlXzlxaDQ1YTk4SWFlYnAtVld0N3NzQUItX1Qw?oc=5",
@@ -2668,16 +2702,16 @@
     "date": "2026-12-24T09:52:00.000Z"
    },
    {
-    "title": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km - Press Information Bureau",
-    "summary": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWUHlaU1VGTkVJYUg2WjJ3c2VhR294RW5yM1k3Nk9LQ0lzWEpfZGwzTVljSmV3c0RHTEJqVzh1STJBbnNnMGEzZVg2SWZjc0ZFS2NNSHNzTllXdFNCODIzQjJfNnU4Y1JLejgxcUVsUWdxRXBDSS1YbkFvZw?oc=5",
+    "title": "SEVA BHOJ YOJANA - Press Information Bureau",
+    "summary": "SEVA BHOJ YOJANA Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OZ3lDVDRYbUNWejRyTHVGUzJVUEVQaU42OVZWNVhPMlpzY0dHQldXNEJRdTlOT2JBVkFxRUFEYVh1WHhMQTN5TEdPUlpJQTIteGFCekRkbm1DLUM3UTVZb3FkWHZIbjJ2VWc?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-24T09:47:00.000Z"
    },
    {
-    "title": "SEVA BHOJ YOJANA - Press Information Bureau",
-    "summary": "SEVA BHOJ YOJANA Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OZ3lDVDRYbUNWejRyTHVGUzJVUEVQaU42OVZWNVhPMlpzY0dHQldXNEJRdTlOT2JBVkFxRUFEYVh1WHhMQTN5TEdPUlpJQTIteGFCekRkbm1DLUM3UTVZb3FkWHZIbjJ2VWc?oc=5",
+    "title": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km - Press Information Bureau",
+    "summary": "Cabinet approves two new railway lines in the state of Odisha under the Public Private Partnership (Hybrid Annuity Model), increasing the existing network of Indian Railways by about 163 km Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yRmdlZkFuMFpyb1RHanJSYklzQ0Y1LXBXRzNFeWtrWnd6NGh4WlozLTAyNzBVd21ZUHVtWkQ3cjdCbUVmNE5PeThoaVRKYWdjLUdZNEpsenJOU0FzZkNIQ1pNRV90Qk9PcnpF?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-24T09:47:00.000Z"
    },
@@ -2717,32 +2751,18 @@
     "date": "2026-12-24T09:03:00.000Z"
    },
    {
+    "title": "PARLIAMENT QUESTION: STATUS OF DEEP OCEAN MISSION - Press Information Bureau",
+    "summary": "PARLIAMENT QUESTION: STATUS OF DEEP OCEAN MISSION Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fWktFVi14MXJlMFJyRk54X3JzR282NHp2ZlozUjdjdXBWanB1NXFCdk9FNzR0RXNFTlFXbm96d29fRnQ1MzZ2Z1NPaXQ5NTNqZjQ0ZEdrTjgweEQ5VlpYQ01mYWxNT0U4ZmdV?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-24T08:58:00.000Z"
+   },
+   {
     "title": "MoSJE Highlights Compensation to Families of Deceased Sanitation Workers and Safety Measures under NAMASTE Scheme - Press Information Bureau",
     "summary": "MoSJE Highlights Compensation to Families of Deceased Sanitation Workers and Safety Measures under NAMASTE Scheme Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91aVhCakFCNkNndkw1NXNjRU5PSWpTRWNQaHZFTDVqVnBQM0doNXAzOHdfZ1ZWci1ub2FiZlFaMGNHTzdhdGVNM0pSSjg4SDVyWVdWRnN1bkhGd0pQUnBFRVFtd2JZQ0JaY0I0?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-24T08:58:00.000Z"
-   },
-   {
-    "title": "PARLIAMENT QUESTION: LATERAL ENTRY IN IMD - Press Information Bureau",
-    "summary": "PARLIAMENT QUESTION: LATERAL ENTRY IN IMD Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HRS0yVzZVYmc5Y255bVl2a3FGeVJaOHdWWC1uM3NhSzdxSHNYVXNjYm9SQjRZSUNVcEcwVkJ5T3haNUZ2VEJ5Vms3NG16cTRfRGNBZkhtcFpHMTlReVU2MTdiR1ZvVmIzYnZZ?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-24T08:53:00.000Z"
-   },
-   {
-    "title": "Media Invitations | PIB - Press Information Bureau",
-    "summary": "Media Invitations | PIB Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd3RrMmp5VUZ2Yk1HYThBZnpJUFhWU1JSOG1RWi1xNEtwQXR1aGNaQ0pTVFRmUFJEWGxGQ3pVQTNVUXJxV1BfLTRMOHJfNmpMaW5LUktyNzhtX0FIUExna3U2LU5qYk5FbWtNVHREaFNWNVFNbmZsVXlQczJWclZid0pYRml0UTdRamc?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-24T08:19:00.000Z"
-   },
-   {
-    "title": "PIB Backgrounder - Press Information Bureau",
-    "summary": "PIB Backgrounder Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBUbEVDdkZwY1dMZzllT2pZc3hob3ktcDlDdHZYSXUzOUE0QWJTVUdxeGJyLVR1WTRvcUp1V3ZlcmFKT3hFUF9neXFtTmlFdzBzdWd3VjJKN3NvR0gxQ3lNN1lFWFVVRWxWc08xVldvcDU1SXAtb2ZzRg?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-24T08:14:00.000Z"
    }
   ],
   "tourism": [
@@ -2917,13 +2937,6 @@
     "date": "2026-12-24T22:55:00.000Z"
    },
    {
-    "title": "Delhi HC judge who was superseded twice hits out at ‘opacity, arbitrariness’ of collegium system",
-    "summary": "Justice Kathpalia delivered a critique of the collegium system, saying he reached the High Court despite its decisions. He said the collegium superseded him twice without offering an explanation. Recalling a 2019…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/judge-who-was-superseded-twice-hits-out-at-opacity-arbitrariness-of-collegium-system/articleshow/137025522.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T22:54:00.000Z"
-   },
-   {
     "title": "Fresh CCTV footage shows moments before fatal Sangam Vihar bus crash",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/delhi/fresh-cctv-footage-shows-moments-before-fatal-sangam-vihar-bus-crash/articleshow/137025512.cms",
@@ -2934,6 +2947,13 @@
     "title": "26-yr-old killed, 4 injured as car hits trailer truck in Jagatpuri",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/delhi/26-yr-old-killed-4-injured-as-car-hits-trailer-truck-in-jagatpuri/articleshow/137025517.cms",
+    "source": "Times of India",
+    "date": "2026-12-24T22:54:00.000Z"
+   },
+   {
+    "title": "Delhi HC judge who was superseded twice hits out at ‘opacity, arbitrariness’ of collegium system",
+    "summary": "Justice Kathpalia delivered a critique of the collegium system, saying he reached the High Court despite its decisions. He said the collegium superseded him twice without offering an explanation. Recalling a 2019…",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/judge-who-was-superseded-twice-hits-out-at-opacity-arbitrariness-of-collegium-system/articleshow/137025522.cms",
     "source": "Times of India",
     "date": "2026-12-24T22:54:00.000Z"
    },
@@ -2952,16 +2972,16 @@
     "date": "2026-12-24T21:57:00.000Z"
    },
    {
-    "title": "Doctor’s drowning finding based on police version, complainant tells court",
+    "title": "Delhi Police cracks blind murder case after 35 days, friend arrested",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/doctors-drowning-finding-based-on-police-version-complainant-tells-court/articleshow/137025198.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-police-cracks-blind-murder-case-after-35-days-friend-arrested/articleshow/137025211.cms",
     "source": "Times of India",
     "date": "2026-12-24T21:56:00.000Z"
    },
    {
-    "title": "Delhi Police cracks blind murder case after 35 days, friend arrested",
+    "title": "Doctor’s drowning finding based on police version, complainant tells court",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-police-cracks-blind-murder-case-after-35-days-friend-arrested/articleshow/137025211.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/doctors-drowning-finding-based-on-police-version-complainant-tells-court/articleshow/137025198.cms",
     "source": "Times of India",
     "date": "2026-12-24T21:56:00.000Z"
    },
@@ -3393,13 +3413,6 @@
     "link": "https://www.thehindu.com/news/national/maharashtra/mumbai-fisherfolk-continue-protest-demanding-permanent-rights-at-csm-market-bmc-opens-sealed-gate/article71846224.ece",
     "source": "The Hindu",
     "date": "2026-12-23T05:10:53.000Z"
-   },
-   {
-    "title": "‘Main shooter’ in firing outside Ekta Kapoor’s Balaji Telefilms office held in Guwahati",
-    "summary": "Assam Police says Himanshu Goswami admitted to having been involved in the firing incident near Balaji Telefilms and in the Goa casino shooting earlier",
-    "link": "https://www.thehindu.com/news/national/maharashtra/main-shooter-in-firing-outside-ekta-kapoors-balaji-telefilms-office-arrested-from-guwahati/article71844669.ece",
-    "source": "The Hindu",
-    "date": "2026-12-23T04:29:55.000Z"
    }
   ],
   "city-bengaluru": [
@@ -3969,6 +3982,20 @@
   ],
   "city-kolkata": [
    {
+    "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling",
+    "summary": "Cabinet minister Ajay Poddar told PTI that the identification and handover of 34 bodies are complete and the process of handover for the remaining two bodies is expected soon",
+    "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:29:18.000Z"
+   },
+   {
+    "title": "Sealdah Division of Eastern Railway gets new DRM",
+    "summary": "This division handles over 200 railway stations and covers over five districts of West Bengal",
+    "link": "https://www.thehindu.com/news/cities/kolkata/sealdah-division-of-eastern-railway-gets-new-drm/article71853257.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:00:27.000Z"
+   },
+   {
     "title": "No safety lamps, no hourly gas checks: Bengal mine blast survivors allege safety lapses, say over 100 workers may have been underground",
     "summary": "Two survivors returned home ten days after the Chinakuri No 3 colliery explosion, alleging workers lacked gas detectors, hourly checks and safety lamps. Das said the blast hurled him nearly 13 feet, while a second blast…",
     "link": "https://timesofindia.indiatimes.com/city/kolkata/no-safety-lamps-no-hourly-gas-checks-bengal-mine-blast-survivors-allege-safety-lapses-say-over-100-workers-may-have-been-underground/articleshow/137030711.cms",
@@ -4046,8 +4073,8 @@
     "date": "2026-12-25T00:17:00.000Z"
    },
    {
-    "title": "Go for counselling, Calcutta High Court tells Hindu, Muslim couples after DNA test confirms baby swap",
-    "summary": "",
+    "title": "Go for counselling, Calcutta high court tells Hindu, Muslim couples after DNA test confirms baby swap",
+    "summary": "The Calcutta High Court ordered counselling after DNA tests confirmed girls were switched at birth. Muslim couple first reported concerns after noticing a tag change and a blood group discrepancy in 2023. DNA tests…",
     "link": "https://timesofindia.indiatimes.com/city/kolkata/go-for-counselling-calcutta-high-court-tells-hindu-muslim-couples-after-dna-test-confirms-baby-swap/articleshow/137026861.cms",
     "source": "Times of India",
     "date": "2026-12-25T00:15:00.000Z"
@@ -4074,16 +4101,16 @@
     "date": "2026-12-24T23:47:00.000Z"
    },
    {
-    "title": "Protest against JU dropping alumni award",
+    "title": "At convocation, Jadavpur University finds uttariya-robe middle ground",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/protest-against-ju-dropping-alumni-award/articleshow/137025621.cms",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/at-convocation-jadavpur-university-finds-uttariya-robe-middle-ground/articleshow/137025611.cms",
     "source": "Times of India",
     "date": "2026-12-24T23:28:00.000Z"
    },
    {
-    "title": "At convocation, Jadavpur University finds uttariya-robe middle ground",
+    "title": "Protest against JU dropping alumni award",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/at-convocation-jadavpur-university-finds-uttariya-robe-middle-ground/articleshow/137025611.cms",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/protest-against-ju-dropping-alumni-award/articleshow/137025621.cms",
     "source": "Times of India",
     "date": "2026-12-24T23:28:00.000Z"
    },
@@ -4156,13 +4183,6 @@
     "link": "https://www.thehindu.com/news/national/coal-minister-promises-strict-action-against-guilty-for-chinakuri-mine-blast/article71845447.ece",
     "source": "The Hindu",
     "date": "2026-12-23T05:12:43.000Z"
-   },
-   {
-    "title": "Army divers join Chinakuri search operation; toll remains at 42",
-    "summary": "34 bodies handed over for post-mortem, eight bodies located, says Chief Minister; presence of water in the underground mine slows down efforts; three, including director of mine operator, surrender before court",
-    "link": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece",
-    "source": "The Hindu",
-    "date": "2026-12-23T04:24:53.000Z"
    }
   ],
   "city-pune": [
@@ -4593,20 +4613,67 @@
   ],
   "city-shillong": [
    {
-    "title": "Why handing AIFF keys back to Praful Patel is a gut punch for Indian Football",
-    "summary": "Musical Chairs at Football House NEW DELHI, Dec 24: On December 20, Indian football did not elect a fresh vision for its future; it simply hit rewind. When Praful Patel walked back into the All India Football Federation…",
-    "link": "https://theshillongtimes.com/2026/12/25/why-handing-aiff-keys-back-to-praful-patel-is-a-gut-punch-for-indian-football/",
+    "title": "Kishan’s 82 hands India 30-run win",
+    "summary": "India wicket-keeper surpasses Rizwan to become top T20I run-scorer in a calendar year Cuttack, Dec 24: Ishan Kishan batted through the pain barrier to score a match-winning 82 as India beat Sri Lanka by 30 runs in the…",
+    "link": "https://theshillongtimes.com/2026/12/25/kishans-82-hands-india-30-run-win/",
     "source": "The Shillong Times",
-    "date": "2026-12-25T03:18:13.000Z",
-    "event": true
+    "date": "2026-12-25T03:42:19.000Z"
    },
    {
-    "title": "Jiwanjot ton powers Meghalaya into Vijay Hazare Trophy final",
-    "summary": "Shillong, Dec 24: Meghalaya produced a strong all-round performance to beat Manipur by 29 runs in their Vijay Hazare Trophy 2026-27 encounter, with Jiwanjot Singh leading the batting effort with a superb century…",
-    "link": "https://theshillongtimes.com/2026/12/25/jiwanjot-ton-powers-meghalaya-into-vijay-hazare-trophy-final/",
+    "title": "PSL owners should avoid tall claims, says Mushtaq Ahmed",
+    "summary": "Karachi, Dec 24: Former Pakistan spinner Mushtaq Ahmed has cautioned Pakistan Super League (PSL) franchise owners against making extravagant claims about player signings, saying the Indian Premier League (IPL) remains a…",
+    "link": "https://theshillongtimes.com/2026/12/25/psl-owners-should-avoid-tall-claims-says-mushtaq-ahmed/",
     "source": "The Shillong Times",
-    "date": "2026-12-25T03:14:17.000Z",
-    "event": true
+    "date": "2026-12-25T03:39:47.000Z"
+   },
+   {
+    "title": "How BCCI, OCA Turned a Milestone Match into an International Humiliation",
+    "summary": "Painted Stone for Fans, AC Boxes for VIPs CUTTACK, Dec 14: As the second T20 International between India and Sri Lanka wrapped up at Cuttack’s Barabati Stadium — a landmark fixture marking India’s 2,000th men’s…",
+    "link": "https://theshillongtimes.com/2026/12/25/how-bcci-oca-turned-a-milestone-match-into-an-international-humiliation/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:38:33.000Z"
+   },
+   {
+    "title": "David Warner signs PSL deal",
+    "summary": "New Delhi, Dec 24: Former Australian opener David Warner has joined The Pindiz for the 2027 edition of the Pakistan Super League (PSL), with the franchise announcing the signing on Thursday. Warner, who captained…",
+    "link": "https://theshillongtimes.com/2026/12/25/david-warner-signs-psl-deal/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:37:56.000Z"
+   },
+   {
+    "title": "Haris Rauf questions PSL pay gap",
+    "summary": "Lahore, Dec 24: Pakistan fast bowler Haris Rauf has called on the Pakistan Super League (PSL) to offer better financial rewards to local cricketers, questioning the growing disparity between the earnings of Pakistani…",
+    "link": "https://theshillongtimes.com/2026/12/25/haris-rauf-questions-psl-pay-gap/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:36:04.000Z"
+   },
+   {
+    "title": "Weatherald looks certain for Boxing Day return as Renshaw faces fitness concerns",
+    "summary": "MELBOURNE, Dec 24: Jake Weatherald looked all but certain to resume his opening partnership with Travis Head as doubts over Matthew Renshaw’s fitness grew ahead of the Boxing Day Test against New Zealand. The growing…",
+    "link": "https://theshillongtimes.com/2026/12/25/weatherald-looks-certain-for-boxing-day-return-as-renshaw-faces-fitness-concerns/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:33:32.000Z"
+   },
+   {
+    "title": "A rider navigates barrels during a competition on the opening day of the two-day ‘Ashva Show-2026’ at Race Course Ground, in Rajkot on Thursday,. About 145 horse enthusiasts and over 45 mounted police personnel from the Saurashtra-Kutch region are taking part in the event. (PTI)",
+    "summary": "",
+    "link": "https://theshillongtimes.com/2026/12/25/a-rider-navigates-barrels-during-a-competition-on-the-opening-day-of-the-two-day-ashva-show-2026-at-race-course-ground-in-rajkot-on-thursday-about-145-horse-enthusiasts-and-over-4/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:31:09.000Z"
+   },
+   {
+    "title": "Ansh Makorwal wins gold; brother Aditya bags bronze at Asian Kickboxing Championships",
+    "summary": "PHNOM PENH (Cambodia), Dec 24: Meerut’s Ansh Makorwal clinched gold at the Asian Kickboxing Championship in Phnom Penh, Cambodia, while his elder brother Aditya secured a bronze. Ansh defeated his Cambodian opponent…",
+    "link": "https://theshillongtimes.com/2026/12/25/ansh-makorwal-wins-gold-brother-aditya-bags-bronze-at-asian-kickboxing-championships/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:30:57.000Z"
+   },
+   {
+    "title": "Gurindervir recovers from niggle, vows to push boundaries after national record",
+    "summary": "NEW DELHI, Dec 24: India’s fastest man Gurindervir Singh says he is back to full fitness after recovering from a niggle and is determined to push his limits further after his historic national record-breaking run in…",
+    "link": "https://theshillongtimes.com/2026/12/25/gurindervir-recovers-from-niggle-vows-to-push-boundaries-after-national-record/",
+    "source": "The Shillong Times",
+    "date": "2026-12-25T03:30:40.000Z"
    },
    {
     "title": "Nitesh Siwach wants Greco-Roman wrestling included in PWL",
@@ -4614,55 +4681,6 @@
     "link": "https://theshillongtimes.com/2026/12/25/nitesh-siwach-wants-greco-roman-wrestling-included-in-pwl/",
     "source": "The Shillong Times",
     "date": "2026-12-25T03:26:57.000Z"
-   },
-   {
-    "title": "Indian hockey in 2026: Historic year for women’s team, mixed fortunes for men’s side",
-    "summary": "It was a year of contrasting fortunes for Indian hockey, with the women’s team dominating the international circuit by winning three major titles and achieving its best-ever world ranking, while the men’s side struggled…",
-    "link": "https://theshillongtimes.com/2026/12/25/indian-hockey-in-2026-historic-year-for-womens-team-mixed-fortunes-for-mens-side/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:25:55.000Z"
-   },
-   {
-    "title": "Stasya Pandya wins individual gold and team silver at Jr Equestrian",
-    "summary": "BENGALURU, Dec 24: Fourteen-year-old Mumbai equestrian Stasya Pandya has won the individual gold and the team silver in the Children 1 Dressage category at the ongoing Junior National Equestrian Championship (JNEC)…",
-    "link": "https://theshillongtimes.com/2026/12/25/stasya-pandya-wins-individual-gold-and-team-silver-at-jr-equestrian/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:25:47.000Z"
-   },
-   {
-    "title": "Sports Snippets",
-    "summary": "John Peers to retire from tennis after the Australian Open MELBOURNE, Dec 24: Olympic doubles gold medalist John Peers says he plans to retire following the Australian Open after making one last attempt to add to his…",
-    "link": "https://theshillongtimes.com/2026/12/25/sports-snippets-1274/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:25:42.000Z"
-   },
-   {
-    "title": "Arsenal chase title glory as Man United battle relegation fears",
-    "summary": "Manchester, Dec 24: Whether on top of the tree or at rock bottom at Christmas, there are no guarantees at this stage of the Premier League. But history can be an indicator of what to expect for the likes of Arsenal, in…",
-    "link": "https://theshillongtimes.com/2026/12/25/arsenal-chase-title-glory-as-man-united-battle-relegation-fears/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:21:33.000Z"
-   },
-   {
-    "title": "Girls Aim for Glory",
-    "summary": "Meghalaya’s Under-17 girls’ Yogasana team is set to compete in the Artistic, Rhythmic and Traditional Yogasana events at the 70th National School Games 2026-27 in Bikaner, Rajasthan. The team will be hoping to put up a…",
-    "link": "https://theshillongtimes.com/2026/12/25/girls-aim-for-glory/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:16:33.000Z"
-   },
-   {
-    "title": "Chelsea goalkeeper Mike Penders signs new contract",
-    "summary": "London, Dec 24: Chelsea goalkeeper Mike Penders has signed a new contract that will keep him at Stamford Bridge until 2033, the Premier League club announced on Thursday. The 21-year-old Belgian has made seven…",
-    "link": "https://theshillongtimes.com/2026/12/25/chelsea-goalkeeper-mike-penders-signs-new-contract/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:15:35.000Z"
-   },
-   {
-    "title": "Ganguly backs Baker, Beardman to fill Starc void at Delhi Capitals",
-    "summary": "New Delhi, Dec 24: Delhi Capitals have sought to fill the void left by veteran Australian pacer Mitchell Starc and tried to assemble a strong bowling attack by signing young fast bowlers Sonny Baker and Mahli Beardman…",
-    "link": "https://theshillongtimes.com/2026/12/25/ganguly-backs-baker-beardman-to-fill-starc-void-at-delhi-capitals/",
-    "source": "The Shillong Times",
-    "date": "2026-12-25T03:13:45.000Z"
    }
   ],
   "flash": [
@@ -4700,31 +4718,6 @@
     "brief": "Former Bangladesh Prime Minister Sheikh Hasina plans to end her exile in India and return home by December 26. Her potential return has sparked political tension, deadly clashes, and discussions regarding her extradition and bilateral relations."
    },
    {
-    "title": "Indian bus driver shot dead by Singapore police after 21 injured in highway rampage",
-    "summary": "The driver was taken to a hospital with gunshot injuries to his upper torso but later died.",
-    "link": "https://www.hindustantimes.com/world-news/indian-bus-driver-shot-dead-by-singapore-police-after-21-injured-in-highway-rampage-101798081658534.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T03:31:58.000Z",
-    "category": "national",
-    "papers": 4,
-    "also": [
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/indian-bus-driver-shot-dead-by-cops-in-singapore-wanted-to-see-aliens-12510691#publisher=newsstand"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/indian-national-shot-dead-by-police-after-two-hour-bus-chase-21-injured/article71851831.ece"
-     },
-     {
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "top": true,
-    "brief": "An Indian bus driver was shot dead by police in Singapore following a dramatic two-hour highway chase. The rampage left 21 people with non-life-threatening injuries and damaged 45 vehicles."
-   },
-   {
     "title": "King box office collection Day 1: Shah Rukh Khan's film trails Jawan and Pathaan",
     "summary": "",
     "link": "https://www.indiatoday.in/movies/bollywood/story/king-box-office-collection-day-1-shah-rukh-khan-gets-a-near-rs-100-crore-start-3068544-2026-12-25?utm_source=rss",
@@ -4735,19 +4728,61 @@
     "also": [
      {
       "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/dune-part-three-box-office-collection-day-7-timothe-chalamet-starrer-fails-to-cross-rs-40-crore-mark-in-its-first-week-run/articleshow/137030990.cms"
+      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/dalip-tahil-breaks-silence-on-naseeruddin-shahs-statement-about-aditya-dhars-film-dhurandhar-this-is-a-passing-phase-we-hope/articleshow/137032280.cms"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/entertainment/movies/king-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece"
      },
      {
       "source": "Hindustan Times",
       "link": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-8-marvel-film-sees-huge-dip-owing-to-king-release-crosses-430-crore-mark-in-india-101798131039554.html"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/entertainment/movies/king-is-here-but-where-is-the-shah-rukh-khan-we-love-deepika-padukone-anil-kapoor-suhana-khan/article71852045.ece"
      }
     ],
     "top": true,
     "brief": "Shah Rukh Khan starred in the new action film King, which had a strong box office opening and generated excitement among fans. Meanwhile, actor Anil Kapoor celebrated his 70th birthday at a star-studded bash."
+   },
+   {
+    "title": "Kangana Ranaut cheers for Shraddha Kapoor for her performance in Eetha, says the actor has developed so much ‘character and depth’ with time",
+    "summary": "Laxman Utekar's Eetha sees Shraddha Kapoor as a tamasha and lavani artiste. It clashed with Salman Khan's Maatrubhumi at the box office.",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/kangana-ranaut-cheers-for-shraddha-kapoor-for-her-performance-in-eetha-says-the-actor-has-developed-so-much-character-and-depth-with-time-101798122971743.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-24T15:04:16.000Z",
+    "category": "entertainment",
+    "papers": 3,
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/movies/celebrities/story/kangana-ranaut-cheers-for-shraddha-kapoor-shine-on-my-friend-eetha-actor-responds-3068582-2026-12-25?utm_source=rss"
+     },
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/kangana-ranaut-praises-shraddha-kapoors-eetha-act-says-she-has-gained-character-and-depth-with-time/articleshow/137031388.cms"
+     }
+    ],
+    "top": true,
+    "brief": "Actor Kangana Ranaut praised Shraddha Kapoor for her performance in the musical drama Eetha. The December film, directed by Laxman Utekar, features Kapoor as a lavani artiste and faced a box office clash."
+   },
+   {
+    "title": "Truck driver arrested over Bengal school van crash shot dead in custody escape bid: Police",
+    "summary": "Two girl students and the driver of a school car died after the speeding lorry, allegedly being driven by Rubel Sheikh, rammed into it from behind on Wednesday.",
+    "link": "https://www.hindustantimes.com/india-news/rubel-sheikh-truck-driver-accused-bengal-nadia-school-van-crash-dies-in-retaliatory-police-firing-101798167802557.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-25T03:42:05.000Z",
+    "category": "national",
+    "papers": 3,
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece"
+     },
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/indian-bus-driver-shot-dead-by-cops-in-singapore-wanted-to-see-aliens-12510691#publisher=newsstand"
+     }
+    ],
+    "top": true,
+    "brief": "An Indian bus driver was shot dead by police in Singapore following a dramatic two-hour highway chase. The rampage left 21 people with non-life-threatening injuries and damaged 45 vehicles."
    },
    {
     "title": "Cummins and Hazlewood return to bolster under-pressure Australia in Boxing Day Test",
@@ -4771,148 +4806,113 @@
     "brief": "Australia made four changes for the Boxing Day Test against New Zealand. Fast bowlers Pat Cummins and Josh Hazlewood returned to the team, with Cummins taking over the captaincy from Steve Smith."
    },
    {
-    "title": "Trump says weighing whether Cuba military action necessary: reports",
-    "summary": "Donald Trump said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign",
-    "link": "https://www.thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T03:09:57.000Z",
+    "title": "Christmas truce begins, but Ukraine and Russia trade accusations of violations",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/ukraine-russia-trade-ceasefire-violation-charges-as-christmas-truce-begins-3068542-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-24T23:18:58.000Z",
     "category": "international",
     "papers": 3,
     "also": [
      {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/trump-says-hell-decide-on-cuba-military-action-in-next-couple-of-weeks-12510436#publisher=newsstand"
-     },
-     {
       "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece"
      }
     ],
     "top": true,
-    "brief": "US President Donald Trump stated he will decide in the coming weeks whether to launch military operations against Cuba. Meanwhile, speculation about potential U.S. military action against the country is growing among officials and news reports."
+    "brief": "A U.S.-brokered 48-hour Christmas truce began between Russia and Ukraine following deadly missile and drone attacks. While the pontiff prayed for peace as the ceasefire largely held, both sides traded accusations of violations."
    },
    {
-    "title": "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
-    "summary": "Tremors lasting several seconds sent residents of Palampur, Dharamshala and nearby areas rushing out of homes; Chandigarh, Punjab and Haryana felt them too.",
-    "link": "https://www.hindustantimes.com/india-news/48-magnitude-earthquake-hits-himachals-kangra-tremors-felt-in-chandigarh-lasted-for-several-seconds-101798133459673.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-24T17:37:49.000Z",
-    "category": "national",
-    "papers": 3,
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/national/himachal-pradesh/himachal-kangra-earthquake-no-casualties-reported/article71855478.ece"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/india/story/earthquake-of-magnitude-48-hits-himachal-pradeshs-kangra-tremors-felt-in-chamba-and-chandigarh-3068460-2026-12-24?utm_source=rss"
-     }
-    ],
-    "top": true,
-    "brief": "An earthquake with a magnitude of 4.8 hit the Kangra district in Himachal Pradesh. Tremors were felt in Palampur, Dharamshala, Chamba, Chandigarh, and parts of Punjab and Haryana, with no reported casualties."
-   },
-   {
-    "title": "Join anti-govt protests in India, face deportation: Canada warns its citizens",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/canada-india-travel-advisory-foreigners-oci-protests-deportation-immigration-rules-3068571-2026-12-25?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-25T03:26:27.000Z",
-    "also": [
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/can-deport-canada-warns-citizens-against-joining-anti-government-protests-in-india-12510555#publisher=newsstand"
-     }
-    ],
-    "category": "international"
-   },
-   {
-    "title": "Qazi Touqeer reacts to 'vote rigging' allegations after losing Bigg Boss 20 to Yung DSA",
-    "summary": "Qazi Touqeer, who was heavily favoured to win Bigg Boss 20, eventually lost to rapper Yung DSA, prompting many fans to question the decision.",
-    "link": "https://www.hindustantimes.com/entertainment/tv/qazi-touqeer-reacts-to-vote-rigging-allegations-after-losing-bigg-boss-20-to-yung-dsa-101798166078058.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-25T03:23:48.000Z",
-    "category": "entertainment"
-   },
-   {
-    "title": "‘Kaaka’: Anurag Kashyap’s menacing look as Anwar Malik unveiled",
-    "summary": "Anurag Kashyap plays Anwar Malik, the armed adversary facing Chiranjeevi in Kaaka, set for a January 13, 2027, Sankranti release. The makers’ introduction video shows Malik among men handling weapons; an earlier teaser…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/a-walking-nightmare-anurag-kashyaps-sports-a-menacing-look-with-gold-teeth-as-anwar-malik-in-chiranjeevis-kaaka/articleshow/137031662.cms",
+    "title": "Woman’s Rs 2.25 crore property sale draws Rs 1.57 crore tax hit; ITAT grants relief",
+    "summary": "A woman sold a property for Rs 2.25 crore in January 2022. She kept the capital gains in a bank account. She subsequently purchased another residential property for Rs 1.6 crore in December 2023. The woman had filed her…",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/woman-sells-property-for-rs-2-25-crore-but-says-sons-death-changed-plans-to-sell-it-furnished-inadvertently-claims-improvement-costs-keeps-capital-gains-in-bank-account-and-later-buys-rs-1-6-crore-house-but-taxman-denies-section-54f-relief-and-adds-rs-1-57-crore-before-itat-delhi-gives-relief/articleshow/137031609.cms",
     "source": "Times of India",
-    "date": "2026-12-25T03:19:24.000Z",
-    "category": "entertainment"
-   },
-   {
-    "title": "Thane Crime Branch seizes nine firearms, 61 live cartridges; seven held over suspected criminal plots",
-    "summary": "Police are investigating whether the accused intended to sell the firearms or carry out criminal activities in Thane. Preliminary investigations have revealed a Madhya Pradesh connection",
-    "link": "https://www.thehindu.com/news/national/maharashtra/thane-crime-branch-seizes-nine-firearms-61-live-cartridges-seven-held-over-suspected-criminal-plots/article71853418.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T03:19:10.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Chhattisgarh LoP writes to Speaker, seeks special Assembly special session to discuss tribal issues",
-    "summary": "Charan Das Mahant said that all political parties should deliberate on the issue and find a way forward to prevent a recurrence",
-    "link": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-lop-writes-to-speaker-seeks-special-assembly-special-session-to-discuss-tribal-issues/article71853636.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T03:16:28.000Z",
-    "category": "national"
-   },
-   {
-    "title": "NSE, BSE holiday today: Is the Indian stock market closed for Christmas 2026?",
-    "summary": "",
-    "link": "https://www.indiatoday.in/business/market/story/indian-stock-market-holiday-nse-bse-mcx-closed-christmas-reopen-december-28-3068572-2026-12-25?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-25T03:12:16.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/stock-market-today-check-if-nse-bse-are-open-or-shut-for-christmas-december-25/articleshow/137031123.cms"
-     },
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/business/stock-market-holiday-2027-when-is-the-stock-market-closed-in-2027-complete-schedule-for-traders-and-investors-muhurat-trading-sensex-nifty-101798011271050.html"
-     }
-    ],
+    "date": "2026-12-25T04:30:07.000Z",
     "category": "business"
    },
    {
-    "title": "Sheikh Hasina Knows Dhaka Homecoming Playbook. She Did It In 1981, 2007",
-    "summary": "This is not Hasina's first homecoming bid to reclaim her family's political legacy. The first time was in 1981, when, on May 17, she reached Dhaka as the exiled daughter of the dead founder of Bangladesh, Bangabandhu…",
-    "link": "https://www.ndtv.com/world-news/sheikh-hasina-knows-dhakas-homecoming-playbook-she-did-it-in-1981-2007-12507434#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-25T03:10:12.000Z",
-    "category": "international"
+    "title": "Daddy, regulate us hard — Dario, Altman, Nadella need to stop their Uncle Sam fetish",
+    "summary": "",
+    "link": "https://www.indiatoday.in/technology/talking-points/story/daddy-regulate-us-hard-dario-altman-nadella-need-to-stop-their-uncle-sam-fetish-3068592-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T04:29:05.000Z",
+    "category": "scitech"
    },
    {
-    "title": "Lok Sabha clears GST bills, officials to lose powers to arrest",
-    "summary": "The Lok Sabha passed three GST bills to lower compliance costs and ease business burdens. They remove officers’ arrest powers, raise prosecution threshold to Rs 5 crore and waive notices below Rs 10,000. The Centre had…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/lok-sabha-clears-gst-bills-officials-to-lose-powers-to-arrest/articleshow/137031558.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T03:10:05.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
-     }
-    ],
-    "category": "business"
-   },
-   {
-    "title": "AUS vs NZ third Test: ‘Proud’ Tom Latham joins elite few New Zealanders to play 100 Tests",
-    "summary": "The 34-year-old, who made his debut against India at home in 2014, will bring up the milestone in the third Test against Australia in Melbourne",
-    "link": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-tom-latham-100th-test/article71855501.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T03:08:22.000Z",
+    "title": "IPL controversy behind him, Marco Jansen backed to bounce back in Boxing Day Test",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-ipl-withdrawal-boxing-day-test-south-africa-england-3068589-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T04:23:26.000Z",
     "category": "sports"
    },
    {
-    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-25T01:21:15.000Z",
+    "title": "PIB Backgrounder - Press Information Bureau",
+    "summary": "PIB Backgrounder Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc3dOQnFvVm83UzFnMDg3bDJJVFV0ekkzRHhRZmx1T25FWHJNbkpENE1Yd1poMjR5WnpNWkZxdWpVeGlmWTNUUnVvOTVIU0dYNWcyM01zenZIVDJEWmRuSHBwNGN4Z0I4Z3hwYjhzNDV5LTRrX2M2N3lwbE1TbWx4cG1wZFZ1QQ?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-25T04:20:00.000Z",
+    "category": "govt"
+   },
+   {
+    "title": "APTDC plans to expand boating activities across Andhra Pradesh",
+    "summary": "Chairman Nookasani Balaji calls for advance preparations for Godavari Pushkarams, transparent tendering and measures to attract private investments",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/aptdc-plans-to-expand-boating-activities-across-andhra-pradesh/article71855535.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:18:05.000Z",
+    "category": "national"
+   },
+   {
+    "title": "\"Iran Won't Be Around Unless They Behave\": Trump's Christmas Eve Warning",
+    "summary": "Asked about his top accomplishments this year, Trump said ordering the raid that toppled Venezuelan President Nicolas Maduro was one of them.",
+    "link": "https://www.ndtv.com/world-news/iran-wont-be-around-unless-they-behave-trumps-christmas-eve-warning-12510861#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-25T04:14:32.000Z",
+    "category": "international"
+   },
+   {
+    "title": "Abhishek Sharma creates history, equals world record in Cuttack",
+    "summary": "Abhishek Sharma equalled the record for most T20I appearances in a calendar year, featuring in 41 matches for India in 2025. India defeated Sri Lanka by 30 runs to take the series 2-0, despite Sharma scoring just two…",
+    "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/abhishek-sharma-creates-history-equals-world-record-in-cuttack-despite-two-run-outing/articleshow/137032045.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T04:02:14.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Telugu cinema in 2026: The year the underdog earned the spotlight",
+    "summary": "From first-time directors to emerging actors breaking free from familiar moulds, here are some of the year’s rewarding breakthroughs",
+    "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2026-the-year-the-underdog-earned-the-spotlight/article71847925.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:02:04.000Z",
+    "category": "entertainment"
+   },
+   {
+    "title": "Fury, framed | Four artists and their response to a world on edge",
+    "summary": "A tiger eating the sun, hands as vessels of labour — four art industry insiders pick works that touched them in 2026",
+    "link": "https://www.thehindu.com/entertainment/art/indian-artists-anger-fury-protest-caste-four-arworks-rage-environmental-destruction/article71830834.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T04:00:02.000Z",
+    "category": "entertainment"
+   },
+   {
+    "title": "iPhone users alert as govt warns App Store utility apps hide loan, gaming traps",
+    "summary": "",
+    "link": "https://www.indiatoday.in/technology/news/story/iphone-users-alert-as-govt-warns-app-store-utility-apps-hide-loan-and-gaming-traps-3068581-2026-12-25?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-25T03:54:06.000Z",
     "category": "scitech"
+   },
+   {
+    "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+    "summary": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
+    "link": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T03:30:35.000Z",
+    "category": "business"
    },
    {
     "title": "What it's like to work the Christmas shift - by those on the NHS front line",
@@ -4921,14 +4921,6 @@
     "source": "BBC News",
     "date": "2026-12-25T00:06:55.000Z",
     "category": "health"
-   },
-   {
-    "title": "DR Congo floods kill at least 115 in Kinshasa",
-    "summary": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T23:14:26.000Z",
-    "category": "scitech"
    },
    {
     "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
@@ -4944,14 +4936,6 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yVGF2c2VxX0luNjJxX0JaZDBuR1Vtb0JITjYwNUZKRjBVMlByX2dvOC1VdmNURTA2cXJWMURwdHFGcnp4azlNQkQ1aXBwazYtMlR0dkJUMjM2WWs2bWhkTTdhc1V1TUNqM1BzQ2ZkWTZmZDhmUzBR?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-24T21:19:49.000Z",
-    "category": "govt"
-   },
-   {
-    "title": "Photo Album | PIB - Press Information Bureau",
-    "summary": "Photo Album | PIB Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10YVdmMFJ1V24yanp0VVQteGVqWlQ4WUU4eDAzRUhUdTMwLU5Ycno5VTFjVE1ramlza1dmQldyOENZNk1Qd3NWb2gweVRWZDhJY2lXMkhvXzQ2ejhtbVNSdHFMNDNGZ0lCSVlQYlljTTNuX1Bh?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-24T18:12:00.000Z",
     "category": "govt"
    }
   ]

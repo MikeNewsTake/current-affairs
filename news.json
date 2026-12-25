@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-25T20:45:14.012Z",
+ "updated": "2026-12-25T21:18:27.700Z",
  "categories": {
   "national": [
+   {
+    "title": "India, Nepal committed to taking ties to new heights: Modi",
+    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T20:46:47.000Z"
+   },
    {
     "title": "NEET-PG merit-based entry on table amid 20k vacancies",
     "summary": "",
@@ -78,19 +85,6 @@
     "link": "https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece",
     "source": "The Hindu",
     "date": "2026-12-25T19:10:48.000Z"
-   },
-   {
-    "title": "JD(S) leader H.D. Kumaraswamy accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura, dares him to try contesting from elsewhere",
-    "summary": "‘If I don’t accept a challenge, how can I call myself Deve Gowda’s son?’ H.D. Kumarswamy, while addressing a milk producers’ convention organised by the Tumakuru Milk Union at Benche Gate in Sira of Tumakuru district.",
-    "link": "https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T19:07:44.000Z",
-    "also": [
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/india-news/dk-shivakumar-invites-hd-kumaraswamy-to-contest-2028-polls-from-kanakapura-101798115559304.html"
-     }
-    ]
    },
    {
     "title": "India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended",
@@ -313,6 +307,20 @@
   ],
   "international": [
    {
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-25T21:15:05.000Z"
+   },
+   {
+    "title": "Christmas crashout: Texas Republican leader Bo French says he prays for people like Harmeet K Dhillon to be removed from the US",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/christmas-crashout-texas-republican-leader-bo-french-says-he-prays-for-people-like-harmeet-k-dhillon-to-be-removed-from-the-us/articleshow/137048980.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:41:14.000Z"
+   },
+   {
     "title": "Scottish landlady ordered to pay tenant £1,500 over unprotected £750 deposit",
     "summary": "Lorna Dunlop was ordered to pay £1,500 after failing to protect Inede’s £750 deposit under their January 2024 agreement. She claimed resident-landlord status, but evidence showed she lived mainly in Oxfordshire and…",
     "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-landlady-said-she-lived-in-the-house-where-she-rented-out-a-room-so-she-did-not-need-to-protect-his-750-deposit-a-tribunal-found-she-visited-about-once-a-month-and-ordered-her-to-pay-him-1500/articleshow/137039145.cms",
@@ -396,13 +404,6 @@
     "date": "2026-12-25T19:20:00.000Z"
    },
    {
-    "title": "How a childhood Christmas wish brought Bradley Cooper to Bernstein",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/bradley-cooper-was-just-8-when-he-asked-santa-for-a-conductors-baton-after-watching-tom-and-jerry-years-later-the-boy-who-conducted-imaginary-orchestras-brought-legendary-maestro-leonard-bernstein-to-life-on-screen-in-maestro/articleshow/137003015.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T19:15:00.000Z"
-   },
-   {
     "title": "'Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message",
     "summary": "Trump's latest remark focusses heavily on urban law enforcement and immigration controls.",
     "link": "https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand",
@@ -436,13 +437,6 @@
     "link": "https://www.ndtv.com/world-news/indian-origin-man-kills-wife-sleeps-beside-her-in-bed-at-us-home-12511489#publisher=newsstand",
     "source": "NDTV",
     "date": "2026-12-25T17:54:00.000Z"
-   },
-   {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-25T17:30:13.000Z"
    },
    {
     "title": "Sheikh Dr Mohammed Al-Issa discusses interfaith unity and AI regulation",
@@ -519,13 +513,6 @@
       "link": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece"
      }
     ]
-   },
-   {
-    "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-    "summary": "Relations between the two neighbours have deteriorated in recent months, with Sudan accusing Ethiopia of supporting the RSF and Addis Ababa accusing Khartoum of backing Ethiopian rebels; Both deny the allegations",
-    "link": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T15:47:53.000Z"
    },
    {
     "title": "Why are tensions high between the US and Cuba right now?",
@@ -619,9 +606,36 @@
     "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-25T00:02:53.000Z"
+   },
+   {
+    "title": "U.S.-brokered Christmas truce begins between Russia, Ukraine",
+    "summary": "The ceasefire is the first of three 48-hour pauses planned over the holidays. The others are set for New Year’s, from December 31 to January 2, and Orthodox Christmas, from January 6 to January 8",
+    "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+    "source": "The Hindu",
+    "date": "2026-12-24T16:18:19.000Z",
+    "also": [
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
    }
   ],
   "sports": [
+   {
+    "title": "After Gukesh's title heartbreak, Indian stars eye redemption at World Rapid and Blitz",
+    "summary": "With a formidable presence in both sections, India will have plenty to play for, with Arjun Erigaisi, R. Praggnanandhaa, D. Harika and Koneru Humpy among the leading medal hopefuls, while R. Vaishali will also be keen…",
+    "link": "https://www.thehindu.com/sport/after-gukeshs-title-heartbreak-indian-stars-eye-redemption-at-world-rapid-and-blitz/article71857448.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T21:10:05.000Z"
+   },
+   {
+    "title": "Relegation-haunted Man United seek festive cheer",
+    "summary": "Manchester United boss Mauricio Pochettino will be eyeing reinforcements next month as he contemplates a daunting fixture list that includes games against Brighton, Newcastle, Aston Villa and Liverpool.",
+    "link": "https://www.thehindu.com/sport/football/relegation-haunted-man-united-seek-festive-cheer/article71857449.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T21:04:03.000Z"
+   },
    {
     "title": "One win down, Centurion challenge awaits: England face South Africa in Boxing Day Test",
     "summary": "England have also suffered another setback with Asa Tribe ruled out of the series.",
@@ -714,13 +728,6 @@
     "date": "2026-12-25T15:07:32.000Z"
    },
    {
-    "title": "IPL will just go from strength to strength: DC co-owner Parth Jindal",
-    "summary": "He says the franchise’s latest buys Baker and Beardman would want to carve their reputation in the league",
-    "link": "https://www.thehindu.com/sport/cricket/ipl-will-just-go-from-strength-to-strength-dc-co-owner-parth-jindal/article71856892.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T15:00:20.000Z"
-   },
-   {
     "title": "IPL vs PSL battle: Jofra Archer rules out Pakistan move after Rajasthan retention",
     "summary": "",
     "link": "https://www.indiatoday.in/sports/cricket/story/jofra-archer-denies-psl-offer-rajasthan-royals-ipl-2027-retention-3068878-2026-12-25?utm_source=rss",
@@ -739,13 +746,6 @@
       "link": "https://timesofindia.indiatimes.com/sports/cricket/news/i-dont-like-to-be-injured-pat-cummins-responds-to-ricky-pontings-criticism-of-cricket-australias-contract-model/articleshow/137035997.cms"
      }
     ]
-   },
-   {
-    "title": "Jadeja hopes to realise his dream of playing for India",
-    "summary": "The 36-year-old left-arm spinner has moved to Chhattisgarh this season from Saurashtra and continues to impress",
-    "link": "https://www.thehindu.com/sport/cricket/jadeja-hopes-to-realise-his-dream-of-playing-for-india/article71856516.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T13:05:00.000Z"
    },
    {
     "title": "After 30 wickets in three ODIs, India coach has a new demand from bowlers",
@@ -2141,11 +2141,11 @@
   ],
   "scitech": [
    {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "date": "2026-12-25T17:30:13.000Z"
+    "date": "2026-12-25T21:15:05.000Z"
    },
    {
     "title": "Cyberlaw expert warns of rising cyber disruptions targeting banking and utilities",
@@ -2598,6 +2598,13 @@
     "date": "2026-12-24T11:45:00.000Z"
    },
    {
+    "title": "FUNCTIONING OF EMRSs - Press Information Bureau",
+    "summary": "FUNCTIONING OF EMRSs Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CQ2xuMWtmRmQ2ZWZ4VmdiZzBkYU9qSXhDOTRUNjRlVFQwcW1jOHFlaU00SkpmNlFQYlBSRW9MNzl1c2N1WG0zN1k5SjBlVzBqV01CYzNpOG9oUlJvSUhrS1R4Q1dDNFI3Xzg0?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-24T11:43:00.000Z"
+   },
+   {
     "title": "Progress of Ongoing Tribal Development Schemes - Press Information Bureau",
     "summary": "Progress of Ongoing Tribal Development Schemes Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PdHJOMGp1TXJua2lNdWN1WTJQaEtSd0cyRkk0VHJWZUFMSnBkMDVzUkRNa251YTJCM3VVMkw0NTQ4SE1zX0RsRU8ySUc4MS1oMkZocjVDYS1yVnMxT1hfZWRTazh6SGNqY2NV?oc=5",
@@ -2694,13 +2701,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iZGx4Wkh1QURTWFh2cVkyUGFQWTZfZDNTUDg2NTBENHdscVlYd0VHaTRCRlk2Z1FUOGRNSjZob0FKVkZRUnBRQ0x2NW5OTk9ZZjJrNi1Pc1lNSU1tSmtFT0R6elJhUTctUF9B?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-24T09:08:00.000Z"
-   },
-   {
-    "title": "PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR - Press Information Bureau",
-    "summary": "PARLIAMENT QUESTION: PARTICIPATION OF PRIVATE COMPANIES IN SPACE SECTOR Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wUTNORC1kNWF4UWlDN3ZsX2tfMnFaOHRJN0dBQ25PQXlJRFFwMWtiNjMxT2lLaGNBYUpPWW9ldHFVSXFsUmN0MlZFXzVhTnpRM2l1UklMc1ZxLVF0Wk5zTFBldFFsVFBQazJJ?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-24T09:03:00.000Z"
    }
   ],
   "tourism": [
@@ -2755,6 +2755,55 @@
    }
   ],
   "city-delhi": [
+   {
+    "title": "Under bridge, new civic buzz: ITO flyover space set for Rs 16cr makeover",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/under-bridge-new-civic-buzz-ito-flyover-space-set-for-rs-16cr-makeover/articleshow/137047939.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:48:00.000Z"
+   },
+   {
+    "title": "As schools shut for winter, 238 teams to look for kids left out of classrooms",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/as-schools-shut-for-winter-238-teams-to-look-for-kids-left-out-of-classrooms/articleshow/137047935.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:47:00.000Z"
+   },
+   {
+    "title": "Elevated road to be part of ₹360cr Delhi Cantt station revamp",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/elevated-road-to-be-part-of-360cr-delhi-cantt-station-revamp/articleshow/137047932.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:47:00.000Z"
+   },
+   {
+    "title": "No proof of concealed illness, LIC told to pay widow Rs 5L",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/no-proof-of-concealed-illness-lic-told-to-pay-widow-rs-5l/articleshow/137047937.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:47:00.000Z"
+   },
+   {
+    "title": "Lakshmi Yojana: 66k of 7.5L applicants receiving benefits",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/lakshmi-yojana-66k-of-7-5l-applicants-receiving-benefits/articleshow/137047912.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:46:00.000Z"
+   },
+   {
+    "title": "MCD installs multi-lane toll facility at nine points",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/mcd-installs-multi-lane-toll-facility-at-nine-points/articleshow/137047925.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:46:00.000Z"
+   },
+   {
+    "title": "Delhi riots case: Court acquits six, says eyewitness ‘lying through his teeth’",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-riots-case-court-acquits-six-says-eyewitness-lying-through-his-teeth/articleshow/137047923.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:46:00.000Z"
+   },
    {
     "title": "One arrested for firing outside GK-II gym",
     "summary": "",
@@ -2868,13 +2917,6 @@
     "date": "2026-12-25T15:07:34.000Z"
    },
    {
-    "title": "Under PM e-bus Sewa, one platform to track 10,000 e-buses across 100-plus cities",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/under-pm-e-bus-sewa-one-platform-to-track-10000-e-buses-across-100-plus-cities/articleshow/137043864.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:03:44.000Z"
-   },
-   {
     "title": "Parliamentary panel seeks clarity on National Museum demolition",
     "summary": "Rajya Sabha Committee on Government Assurances monitors whether Ministries fulfil the promises and assurances made during House debates, questions, and discussions",
     "link": "https://www.thehindu.com/news/cities/Delhi/parliamentary-panel-seeks-clarity-on-national-museum-demolition/article71856612.ece",
@@ -2915,13 +2957,6 @@
     "link": "https://www.thehindu.com/news/cities/Delhi/17-year-old-boy-found-shot-dead-inside-rented-thar-in-east-delhis-madhu-vihar/article71856009.ece",
     "source": "The Hindu",
     "date": "2026-12-25T09:42:18.000Z"
-   },
-   {
-    "title": "Delhi's pollution tracking network raises questions as monitors report identical readings for days, near-zero PM2.5 levels and sharp hourly fluctuations, CREA study finds",
-    "summary": "Delhi faced pollution as a CREA analysis identified anomalies across 59 monitoring stations in Delhi. The study used CPCB data from 59 continuous ambient air quality monitoring stations across Delhi. Researchers…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/delhis-pollution-tracking-network-raises-questions-as-monitors-report-identical-readings-for-days-near-zero-pm2-5-levels-and-sharp-hourly-fluctuations-crea-study-finds/articleshow/137037055.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T09:33:34.000Z"
    },
    {
     "title": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
@@ -2973,41 +3008,6 @@
     "date": "2026-12-25T02:22:20.000Z"
    },
    {
-    "title": "DTC buses in two crashes, metro feeder hits bike; 5 hurt",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/dtc-buses-in-two-crashes-metro-feeder-hits-bike-5-hurt/articleshow/137025957.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:29:00.000Z"
-   },
-   {
-    "title": "DTC crash: Court orders preservation of bus, police station CCTV footage; driver in judicial custody for 14 days",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/dtc-crash-court-orders-preservation-of-bus-police-station-cctv-footage-driver-in-judicial-custody-for-14-days/articleshow/137025531.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T22:55:00.000Z"
-   },
-   {
-    "title": "Fresh CCTV footage shows moments before fatal Sangam Vihar bus crash",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/fresh-cctv-footage-shows-moments-before-fatal-sangam-vihar-bus-crash/articleshow/137025512.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T22:54:00.000Z"
-   },
-   {
-    "title": "26-yr-old killed, 4 injured as car hits trailer truck in Jagatpuri",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/26-yr-old-killed-4-injured-as-car-hits-trailer-truck-in-jagatpuri/articleshow/137025517.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T22:54:00.000Z"
-   },
-   {
-    "title": "Delhi HC judge who was superseded twice hits out at ‘opacity, arbitrariness’ of collegium system",
-    "summary": "Justice Kathpalia delivered a critique of the collegium system, saying he reached the High Court despite its decisions. He said the collegium superseded him twice without offering an explanation. Recalling a 2019…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/judge-who-was-superseded-twice-hits-out-at-opacity-arbitrariness-of-collegium-system/articleshow/137025522.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T22:54:00.000Z"
-   },
-   {
     "title": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
     "summary": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
     "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
@@ -3037,6 +3037,20 @@
    }
   ],
   "city-mumbai": [
+   {
+    "title": "Bombay High Court full bench on Christmas Day allows 29-year-old woman to terminate her 21-week pregnancy, overturns Aurangabad bench refusal",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/bombay-high-court-full-bench-on-christmas-day-allows-29-year-old-woman-to-terminate-her-21-week-pregnancy-overturns-aurangabad-bench-refusal/articleshow/137043759.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T21:09:00.000Z"
+   },
+   {
+    "title": "Conservation research in northern Western Ghats uneven, key threats like fires and infra-driven habitat loss underexplored: Study",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/conservation-research-in-northern-western-ghats-uneven-key-threats-like-fires-and-infra-driven-habitat-loss-underexplored-study/articleshow/137047975.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T21:08:00.000Z"
+   },
    {
     "title": "Mumbai road rage: Motorist assaults BEST bus driver with fire extinguisher, injuring him",
     "summary": "",
@@ -3164,25 +3178,11 @@
     "date": "2026-12-24T22:37:00.000Z"
    },
    {
-    "title": "Mumbai airport’s T1 to be redeveloped in phases, says CM Devendra Fadnavis; portion of existing terminal to be operational throughout",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-airports-t1-to-be-redeveloped-in-phases-says-cm-devendra-fadnavis-portion-of-existing-terminal-to-be-operational-throughout/articleshow/137018739.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T22:36:00.000Z"
-   },
-   {
     "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
     "summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
     "link": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
     "source": "The Hindu",
     "date": "2026-12-24T21:22:37.000Z"
-   },
-   {
-    "title": "Seven-year-old girl injured in stray dog attack at BARC colony in Tarapur",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/seven-year-old-girl-injured-in-stray-dog-attack-at-barc-colony-in-tarapur/articleshow/137023576.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T18:06:00.000Z"
    },
    {
     "title": "Bombay HC warns BMC over waste handling, mentions Tukaram Mundhe's deputation",
@@ -4567,6 +4567,54 @@
     "brief": "Canada issued a travel advisory warning its citizens and OCI cardholders against joining anti-government protests in India. The advisory states that participation may be treated as a visa violation and could lead to deportation."
    },
    {
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-25T21:15:05.000Z",
+    "category": "international"
+   },
+   {
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-25T21:15:05.000Z",
+    "category": "scitech"
+   },
+   {
+    "title": "After Gukesh's title heartbreak, Indian stars eye redemption at World Rapid and Blitz",
+    "summary": "With a formidable presence in both sections, India will have plenty to play for, with Arjun Erigaisi, R. Praggnanandhaa, D. Harika and Koneru Humpy among the leading medal hopefuls, while R. Vaishali will also be keen…",
+    "link": "https://www.thehindu.com/sport/after-gukeshs-title-heartbreak-indian-stars-eye-redemption-at-world-rapid-and-blitz/article71857448.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T21:10:05.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Relegation-haunted Man United seek festive cheer",
+    "summary": "Manchester United boss Mauricio Pochettino will be eyeing reinforcements next month as he contemplates a daunting fixture list that includes games against Brighton, Newcastle, Aston Villa and Liverpool.",
+    "link": "https://www.thehindu.com/sport/football/relegation-haunted-man-united-seek-festive-cheer/article71857449.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T21:04:03.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "India, Nepal committed to taking ties to new heights: Modi",
+    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T20:46:47.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Christmas crashout: Texas Republican leader Bo French says he prays for people like Harmeet K Dhillon to be removed from the US",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/christmas-crashout-texas-republican-leader-bo-french-says-he-prays-for-people-like-harmeet-k-dhillon-to-be-removed-from-the-us/articleshow/137048980.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T20:41:14.000Z",
+    "category": "international"
+   },
+   {
     "title": "Drunk Mehmood once offered Rajiv Gandhi a film, handed him Rs 5,000",
     "summary": "Anwar Ali’s recognition changed a chance encounter: Mehmood had mistaken Gandhi for a newcomer and offered him Rs 5,000 for a role, then withdrew it after learning who he was, foreseeing international fame. Later, Ali…",
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/drunk-mehmood-once-offered-rajiv-gandhi-a-film-handed-him-rs-5000-as-signing-amount-he-was-only-known-as-indira-gandhis-son-that-time-was-amitabh-bachchans-close-friend/articleshow/137048876.cms",
@@ -4575,35 +4623,11 @@
     "category": "entertainment"
    },
    {
-    "title": "Scottish landlady ordered to pay tenant £1,500 over unprotected £750 deposit",
-    "summary": "Lorna Dunlop was ordered to pay £1,500 after failing to protect Inede’s £750 deposit under their January 2024 agreement. She claimed resident-landlord status, but evidence showed she lived mainly in Oxfordshire and…",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-landlady-said-she-lived-in-the-house-where-she-rented-out-a-room-so-she-did-not-need-to-protect-his-750-deposit-a-tribunal-found-she-visited-about-once-a-month-and-ordered-her-to-pay-him-1500/articleshow/137039145.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:30:00.000Z",
-    "category": "international"
-   },
-   {
-    "title": "Convicts aboard a ship to Australia wrote home in 1803; their letters were lost for 220 years",
-    "summary": "A German historian has rediscovered 98 letters written in 1803 by convicts and crew aboard HMS Calcutta, which was travelling to establish a settlement at Port Phillip in Australia. The correspondence never reached its…",
-    "link": "https://timesofindia.indiatimes.com/world/australia/convicts-and-crew-on-a-ship-bound-for-australia-wrote-home-in-1803-but-the-letters-never-arrived-a-historian-found-them-unopened-210-years-later-and-one-of-the-98-has-deliberately-been-left-sealed/articleshow/137033573.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:25:00.000Z",
-    "category": "international"
-   },
-   {
     "title": "NEET-PG merit-based entry on table amid 20k vacancies",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/neet-pg-merit-based-entry-on-table-amid-20k-vacancies/articleshow/137048911.cms",
     "source": "Times of India",
     "date": "2026-12-25T20:13:32.000Z",
-    "category": "national"
-   },
-   {
-    "title": "NTA introduces lifetime registration for its exams",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/nta-introduces-lifetime-registration-for-its-exams/articleshow/137048881.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:08:35.000Z",
     "category": "national"
    },
    {
@@ -4615,36 +4639,12 @@
     "category": "entertainment"
    },
    {
-    "title": "One win down, Centurion challenge awaits: England face South Africa in Boxing Day Test",
-    "summary": "England have also suffered another setback with Asa Tribe ruled out of the series.",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/news/one-win-down-centurion-challenge-awaits-england-face-south-africa-in-boxing-day-test/articleshow/137047439.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T18:08:31.000Z",
-    "category": "sports"
-   },
-   {
     "title": "Cabinet approves revamped model bilateral investment treaty to boost foreign investment",
     "summary": "The revamped BIT will replace an older version approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015",
     "link": "https://www.thehindu.com/business/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment/article71857377.ece",
     "source": "The Hindu",
     "date": "2026-12-25T17:36:19.000Z",
     "category": "business"
-   },
-   {
-    "title": "Adaptability the key in Shivang’s progress",
-    "summary": "",
-    "link": "https://www.thehindu.com/sport/adaptability-the-key-in-shivangs-progress/article71857351.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T17:30:52.000Z",
-    "category": "sports"
-   },
-   {
-    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-25T17:30:13.000Z",
-    "category": "scitech"
    },
    {
     "title": "Oil Industry seeks removal of windfall tax on fuel exports",

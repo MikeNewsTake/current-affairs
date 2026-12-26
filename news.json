@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:51:28.531Z",
+ "updated": "2026-12-26T19:43:05.707Z",
  "categories": {
   "national": [
    {
@@ -15,6 +15,13 @@
     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-united-on-all-irrigation-projects-including-mekedatu-bommai/article71859815.ece",
     "source": "The Hindu",
     "date": "2026-12-26T18:43:38.000Z"
+   },
+   {
+    "title": "HT Interview | Congress poll promises will have legal backing, AAP's Punjab rule to be probed: Pargat Singh",
+    "summary": "Pargat Singh, 61, outlined his party’s vision for Punjab and took aim at both the ruling Aam Aadmi Party and Shiromani Akali Dal-BJP alliance. Read excerpts",
+    "link": "https://www.hindustantimes.com/india-news/ht-interview-congress-poll-guarantees-will-be-legally-binding-says-pargat-singh-101798309800993.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-26T18:39:17.000Z"
    },
    {
     "title": "From murders to gang threats: The crimes that shook India in 2026",
@@ -203,13 +210,6 @@
     "date": "2026-12-26T16:03:11.000Z"
    },
    {
-    "title": "Four soldiers trapped in flash floods safely rescued by helicopter in J-K's Poonch",
-    "summary": "Following the incident, they said Army and Police teams launched a rescue operation to evacuate the trapped personnel.",
-    "link": "https://www.hindustantimes.com/india-news/four-soldiers-trapped-in-flash-floods-safely-rescued-by-helicopter-in-j-ks-poonch-101798300250828.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-26T15:53:55.000Z"
-   },
-   {
     "title": "‘Rahul fulfilling Mahatma Gandhi’s dream of finishing Congress’: Shivraj Chouhan takes dig at LoP over ‘gaddar’ remark",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/rahul-fulfilling-mahatma-gandhis-dream-of-finishing-congress-shivraj-chouhan-takes-dig-at-lop-over-gaddar-remark/articleshow/137062611.cms",
@@ -319,6 +319,48 @@
   ],
   "international": [
    {
+    "title": "Ricardo Larrondo Mendoza: Seattle father, daughter win legal battle after ICE airport arrest; judge bars Trump administration from redetaining Mexican man",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/ricardo-larrondo-mendoza-seattle-father-daughter-win-legal-battle-after-ice-airport-arrest-judge-bars-trump-administration-from-redetaining-mexican-man/articleshow/137070289.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:30:58.000Z"
+   },
+   {
+    "title": "Australian builder loses claim to A$170,480 found in demolition waste, court rules",
+    "summary": "After an excavator operator uncovered A$170,480 in a sports bag at Canberra’s ACT Recycling facility on 1 October 2024, builder Dominic Spencer Loader said he had left the cash in his former Curtin home before it was…",
+    "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-recycling-workers-excavator-tore-open-a-bag-containing-a170480-in-cash-a-builder-said-he-had-forgotten-it-before-his-house-was-demolished-but-a-judge-ordered-the-money-paid-to-the-recycling-firm/articleshow/137056285.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:29:00.000Z"
+   },
+   {
+    "title": "Missing Dallas woman, 67, reunited with Army veteran daughter on Christmas Eve",
+    "summary": "During a coat giveaway, police found Annie Allen and recognized a missing-person report filed in Dallas. Her daughter, Naomi, had spent 18 months searching while living near Fort Bragg, North Carolina. Officers arranged…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-67-year-old-woman-reported-missing-in-dallas-18-months-ago-was-spotted-by-houston-officers-at-a-coat-giveaway-and-days-later-she-was-reunited-with-her-army-veteran-daughter-in-north-carolina-on-christmas-eve/articleshow/137054791.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:27:00.000Z"
+   },
+   {
+    "title": "Canadian woman's $5 million inheritance will for aunt, 92, overturned by court",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/canada/canadian-woman-helped-her-92-year-old-aunt-prepare-a-new-will-that-gave-her-and-her-siblings-nearly-5-million-appeals-court-overturns-it/articleshow/137017249.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:25:00.000Z"
+   },
+   {
+    "title": "Loki the Trophy Hunter: Thomas Dambo unveils salvaged-material troll; turns scrap into public art",
+    "summary": "During Miami Art Week 2026, Thomas Dambo unveiled Loki at Wynwood Walls as part of its Work in Progress programme. Built from reclaimed wood and discarded objects, including vehicle and street-infrastructure parts, the…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-danish-artist-turned-reclaimed-wood-a-rubbish-container-old-licence-plates-and-a-crushed-pickup-truck-into-a-giant-troll-sculpture-in-miami-visitors-can-now-see-the-unusual-installation-at-wynwood-walls/articleshow/137036445.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:25:00.000Z"
+   },
+   {
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-26T19:03:59.000Z"
+   },
+   {
     "title": "Indian student, 20, dies in Australia beach tragedy; parents took loans to fund his studies, now struggling to bring body home",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-student-20-dies-in-australia-beach-tragedy-parents-took-loans-to-fund-his-studies-now-struggling-to-bring-body-home/articleshow/137069664.cms",
@@ -370,13 +412,7 @@
     "summary": "The body of the Richmond Hill High School student, who had been studying to become a Hindu priest, was discovered in the water near the Cross Bay Bridge on May 1, 2025.",
     "link": "https://www.ndtv.com/world-news/teen-hindu-priest-found-dead-in-new-york-city-after-inappropriate-relationship-with-teacher-emerges-12516196#publisher=newsstand",
     "source": "NDTV",
-    "date": "2026-12-26T17:52:39.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/us/nyc-teacher-had-inappropriate-relationship-with-17-year-old-hindu-priest-trainee-in-queens-kumar-naraine-who-was-found-dead-on-may-1-2025-days-after-he-went-missing-report/articleshow/137063978.cms"
-     }
-    ]
+    "date": "2026-12-26T17:52:39.000Z"
    },
    {
     "title": "Pennsylvania family donates $250,000 to erase student debt for 47 hospital workers",
@@ -393,19 +429,6 @@
     "date": "2026-12-26T17:28:57.000Z"
    },
    {
-    "title": "US braces for fresh storms as nor'easter threatens East Coast after days of severe weather",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/us-braces-for-fresh-storms-as-noreaster-threatens-east-coast-after-days-of-severe-weather/articleshow/137067405.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T17:20:49.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece"
-     }
-    ]
-   },
-   {
     "title": "Why are tensions high between the US and Cuba right now?",
     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
     "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
@@ -420,39 +443,11 @@
     "date": "2026-12-26T17:04:58.000Z"
    },
    {
-    "title": "Scottish tenant farmer loses battle to stay on farm after 'inclusive' made lease one day too long",
-    "summary": "A Scottish court ruled that an unregistered farm tenancy did not bind the land’s new owners. By counting its inclusive end date, the lease lasted twenty years and one day, requiring registration. The tenancy began in…",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-farm-tenants-lease-was-meant-to-run-until-2034-but-one-word-made-it-a-day-longer-than-20-years-so-it-needed-registering-it-never-was-and-judges-have-ruled-that-the-new-owners-can-remove-her-from-the-land/articleshow/137067060.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T16:52:12.000Z"
-   },
-   {
-    "title": "Baby born mid-air on flight to Paris gets free airline tickets for 25 years; plane flew with 361 passengers, landed with 362",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/rest-of-world/baby-born-mid-air-on-flight-to-paris-gets-free-airline-tickets-for-25-years-plane-flew-with-361-passengers-landed-with-362/articleshow/137067078.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T16:45:39.000Z"
-   },
-   {
-    "title": "South Korean scientists 3D-print spheres that collect seven times more water from fog; new design could offer a way to tackle water scarcity",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/science/discovery/scientists-in-south-korea-3d-printed-spheres-and-cylinders-with-areas-that-attract-and-repel-water-when-they-placed-them-in-simulated-fog-the-curved-designs-collected-roughly-seven-times-as-much-water-as-a-flat-one/articleshow/137034408.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T16:45:35.000Z"
-   },
-   {
     "title": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
     "summary": "Tehran called for \"restraint\" on both sides after the apparent threat, which also extended to Prime Minister Ali al-Zaidi's financial interests and associates, and came as Iraq's U.S.-aligned government embarked on what…",
     "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
     "source": "The Hindu",
     "date": "2026-12-26T16:45:26.000Z"
-   },
-   {
-    "title": "Scottish homeowner loses appeal over £192,411 renovation contracts after court upholds cancellation",
-    "summary": "Scotland’s Sheriff Appeal Court dismissed Noble’s appeal, concluding that he and his wife had agreed to cancel four renovation contracts with Thistle Windows and Conservatories. The court upheld a 15% cancellation fee…",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-scottish-couple-told-a-home-renovation-firm-at-a-meeting-that-they-no-longer-wanted-work-worth-192411-the-husband-later-argued-that-this-was-not-a-valid-cancellation-but-appeals-judges-have-ruled-against-him/articleshow/137066800.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T16:29:21.000Z"
    },
    {
     "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
@@ -579,13 +574,6 @@
     ]
    },
    {
-    "title": "Japan's defence minister admits failures over soldier's death",
-    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-26T05:10:00.000Z"
-   },
-   {
     "title": "Pak shuts Al Jazeera's Islamabad office amid coverage row, channel condemns action",
     "summary": "",
     "link": "https://www.indiatoday.in/world/story/pakistan-shuts-al-jazeera-islamabad-bureau-reko-diq-terror-attack-coverage-row-channel-responds-3068967-2026-12-26?utm_source=rss",
@@ -682,6 +670,34 @@
    }
   ],
   "sports": [
+   {
+    "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+    "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T19:35:10.000Z"
+   },
+   {
+    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+    "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T19:34:43.000Z"
+   },
+   {
+    "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+    "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T19:22:15.000Z"
+   },
+   {
+    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+    "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T18:55:02.000Z"
+   },
    {
     "title": "Shafali Verma makes history, joins elite India club with 1000 T20I runs in 2026",
     "summary": "",
@@ -793,32 +809,11 @@
     "date": "2026-12-26T16:28:27.000Z"
    },
    {
-    "title": "Bavuma battles before England dismiss South Africa for 247",
-    "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-26T16:04:16.000Z"
-   },
-   {
-    "title": "Lulamba becomes joint-youngest King George winner",
-    "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-    "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-26T15:59:30.000Z"
-   },
-   {
     "title": "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style",
     "summary": "The home side is targeting a clean sweep while Sri Lanka hopes to salvage pride; skipper Shreyas will be desperate to come good and silence the critics",
     "link": "https://www.thehindu.com/sport/cricket/india-vs-sri-lanka-third-t20i-men-in-blue-look-to-end-the-year-in-style/article71859754.ece",
     "source": "The Hindu",
     "date": "2026-12-26T15:58:00.000Z"
-   },
-   {
-    "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-    "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-26T15:56:53.000Z"
    },
    {
     "title": "A Christmas gift! Leeds' comical own goal hands Aston Villa a win in EPL – Watch",
@@ -908,13 +903,6 @@
     "link": "https://www.indiatoday.in/sports/cricket/story/piyush-chawla-gautam-gambhir-ms-dhoni-best-captain-3069159-2026-12-26?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-26T13:32:11.000Z"
-   },
-   {
-    "title": "Chohan taken to hospital after collision with team-mate",
-    "summary": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-26T13:12:51.000Z"
    },
    {
     "title": "'Step up and give the kids a chance': Gillespie wants Smith to shoulder No.3 in Tests",
@@ -1897,6 +1885,13 @@
   ],
   "editorials": [
    {
+    "title": "Everyday discipline shows results",
+    "summary": "A small change in routine can transform productivity and perspective",
+    "link": "https://www.thehindu.com/opinion/open-page/everyday-discipline-shows-results/article71849896.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T17:57:29.000Z"
+   },
+   {
     "title": "The taste that never fades",
     "summary": "The yummy bites on the way back from school",
     "link": "https://www.thehindu.com/opinion/open-page/the-taste-that-never-fades/article71849930.ece",
@@ -2168,13 +2163,6 @@
     "link": "https://www.thehindu.com/opinion/lead/a-democratic-state-needs-a-democratic-police/article71846083.ece",
     "source": "The Hindu",
     "date": "2026-12-23T09:19:18.000Z"
-   },
-   {
-    "title": "All in a name: on the CBFC and the film Makkal Kavalan",
-    "summary": "The CBFC’s muting of the name “Ambethkar” in Makkal Kavalan had no basis in law",
-    "link": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece",
-    "source": "The Hindu",
-    "date": "2026-12-23T09:18:05.000Z"
    }
   ],
   "scitech": [
@@ -2391,6 +2379,13 @@
   ],
   "govt": [
    {
+    "title": "LokOS: A Digital Backbone for Rural Livelihoods - Press Information Bureau",
+    "summary": "LokOS: A Digital Backbone for Rural Livelihoods Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXckdfMzBJb2gwdzhZWXEzaEczUktsYnNHVmQ0eDBLdTF2QWwxSmQxZXh1M1hXVFVkU1duNXp2RE5KM2Z2T1dsc2Y0T2JGQTdUQlBMN19NLWlTOWYzd3BIM3E0SUZWTFBjQlkxYmh2Q0lkX3VsczJPNjNR?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-26T16:05:00.000Z"
+   },
+   {
     "title": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household - Press Information Bureau",
     "summary": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RcExESGw2N21LeWFMZzlXSVdZekRTZlYtMFhyR0llV2pTS3J0Z3ZaTEQwZWRHam8wb2dhVjQ1NW1kU05rc1FvNlI2UFN5UE9ZWDMtbFJlbVBob2haZVNQV2ZMZC1OYlhIRTlDZE5Uejg0VDhIZ0NzQTZR?oc=5",
@@ -2412,16 +2407,23 @@
     "date": "2026-12-26T16:05:00.000Z"
    },
    {
+    "title": "Doloo Greenfield Airport, Silchar - Press Information Bureau",
+    "summary": "Doloo Greenfield Airport, Silchar Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1USGtjZlBNVFo4bUdxX1Vuek8zQTJoTHBwWGh0dGJIM2VSS1ZxZlF3dERLOFQtUWJyTW1QcWtGQTBENXNfbW9xZkRWWXgwZGJ2TFIxZUxDb2NndENzcWJYRWZ1T2hVeEhsaEFhRnp2RWwycG5TQndGdTR3?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-26T16:05:00.000Z"
+   },
+   {
+    "title": "eSARAS: Expanding Markets, Empowering Rural Women - Press Information Bureau",
+    "summary": "eSARAS: Expanding Markets, Empowering Rural Women Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBeW83SWsyVXRIM2JPTFlVWHBiMnZHNHJGNVZSWFA2MkxndnJIRDFmTUtNSnFuV2xkYnhBOEk2d3Rta3hsWl81a3QzRl9aYWl4THExRkphTkRMaHlJdU4xVmVOR3NsWmMzOWhnZlYyck1BLUJMVldPczhR?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-26T16:05:00.000Z"
+   },
+   {
     "title": "2026 UNWRAPPED - Press Information Bureau",
     "summary": "2026 UNWRAPPED Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhdDVsZE1zVmNmek5RWTNnWjZOak0zeHdwVDRXeHhnRGVUTVlPV2xFQ2hzaEh2YUJlZnJqMG5KN1pzNnlmUEZDQVFGa0hjVmpaWFNYdkY2bjdpYXlPUnluQXdiSjlWcHNpWmlLSw?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-26T15:10:00.000Z"
-   },
-   {
-    "title": "National Programme for Veer Baal Diwas 2026 Held at Bharat Mandapam, New Delhi - Press Information Bureau",
-    "summary": "National Programme for Veer Baal Diwas 2026 Held at Bharat Mandapam, New Delhi Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vSGlnYkpjWTFoMFdRLWtXa2ZnMTZRekFIVmMwaUtfUDZrT1BwNm5UbC04MFVNRlNZbXNoQ1JHZzFXRDRHQUt2SFQ3V25iOUJqVGxuVFVqMUp0MExaUEN0a2VQNWgtQVUzTnc?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T15:10:00.000Z"
    },
@@ -2503,18 +2505,18 @@
     "date": "2026-12-26T06:57:00.000Z"
    },
    {
+    "title": "30 Years of PESA - Press Information Bureau",
+    "summary": "30 Years of PESA Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdlRSV2F5UzFxa1RKMEJkMHhLVHdhcGZQTFV3ckhMdWZhQ2xlcU9kSnNkbmxDeDB3U3pYN09QbTdIaGZrN2FYdEl2dF9WTVFvSG03bTMzM1d3Qm0xZExTdG83V2lTZnRwYVFIWkpuaTFNT1ZkN2hzYWNIcmw0dE9NREJRdnQzSkpNN2ItZnl5SGl6U1FYRFRid0pFeHBReGlfVTBON3BB?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-26T06:51:55.000Z"
+   },
+   {
     "title": "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean Energy Transition: Year-End Review 2026 of Ministry of Petroleum and Natural Gas - Press Information Bureau",
     "summary": "India Strengthens Energy Security, Expands Domestic Exploration and Accelerates Clean Energy Transition: Year-End Review 2026 of Ministry of Petroleum and Natural Gas Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VRnV0RkdhbVM5ZDY4QWNlaUlmTHBUNHN0X0paQ1pwb1BIZ2JzMlZ6Sk9HWjZHX3JCSmhOcGcyX1d5d19JeEVEcXZkR2RnTEtXREstRTM0dXhWUDF1VHg3cmJHRnhvY3dDVkVn?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T06:26:00.000Z"
-   },
-   {
-    "title": "30 Years of PESA - Press Information Bureau",
-    "summary": "30 Years of PESA Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XY1ZRRk9OVDVzcHE3dzk5R01XRHhraHFNc0pVT0Z1R2pQbDVzdmtkdWJ6Qk9yQmJRcjFxM3dNZW1ibGFsTDhLaTBOeEJzNUVma25WSEN6bkd2bU5rb0x1TTNiamtLcWRKVFZj?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-26T06:17:00.000Z"
    },
    {
     "title": "Inauguration of Dynamic Hydrostatic Pressure Testing Facility for Valves and Taps, NTH Chennai - Press Information Bureau",
@@ -2622,13 +2624,6 @@
     "date": "2026-12-25T11:43:00.000Z"
    },
    {
-    "title": "Vice-President calls upon youth to become creators of successful enterprises at Global Accelerators & Vision Summit (GAVS) in Bengaluru - Press Information Bureau",
-    "summary": "Vice-President calls upon youth to become creators of successful enterprises at Global Accelerators & Vision Summit (GAVS) in Bengaluru Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9veDlnV2FwVktEcUNsUUh6NV9ad1JUem42cVhKOXJ2X3d6YWY5TUIxeTJzRTM1LURNTjhKQ1FlMzZLZm9KaU9CUVhPc2NaWjRSc0Jya2xtdzA5NnRFbjBlM3JzYU5zTzdjb01N?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-25T10:30:00.000Z"
-   },
-   {
     "title": "Prime Minister shares a case study highlighting how India built one of the world’s most extensive digital governance systems - Press Information Bureau",
     "summary": "Prime Minister shares a case study highlighting how India built one of the world’s most extensive digital governance systems Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5M3VhRGlqNTRjRVU2d3V5UVBGT0xmbkdoc3U4VFo5clRsRktPZjk4YlJrM3dXYmU5VHRLUl96SXhKZWVGdE9uRWJYN0NXZUtUNVVBaTdYVVV1c2JGT3JWaEJiaUwtYWMySk9j?oc=5",
@@ -2662,13 +2657,6 @@
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nM0RZMjJtWjAza3ZMMmN4WlUtcG05R1drcDVLbXNYLU1sajAwZk9iM3JwcXZhTXhiZDF4eG9YWm9ZSFIzWWx2WXN3UHIxRUpWOV9Hby1iclVqUGFvdWNhbXNCaW9jUWFH?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-25T05:45:00.000Z"
-   },
-   {
-    "title": "PIB Backgrounder - Press Information Bureau",
-    "summary": "PIB Backgrounder Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnZDBqMWltRnNpNHFpRWIxYVo3dDBYYkp1ZG5kU0U4eE9SWHFrREJ4dmJsX2NXN2U0MVA5SlVhMERndk91OXRmZ3lFMFBZRTRJSEU1NUxsSlJXUzFvcjNvU0pGNlFSTmZabFEwMnZPVnhickZ5dDNLTw?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-25T04:20:00.000Z"
    }
   ],
   "tourism": [
@@ -2724,6 +2712,97 @@
     "source": "Times of India",
     "date": "2026-12-26T09:14:54.000Z",
     "event": true
+   },
+   {
+    "title": "Five Tillu Tajpuriya gang members held in Alipur firing case",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/five-tillu-tajpuriya-gang-members-held-in-alipur-firing-case/articleshow/137068516.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:10:00.000Z"
+   },
+   {
+    "title": "Crane overturns at metro site, labourer dies; operator held",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/crane-overturns-at-metro-site-labourer-dies-operator-held/articleshow/137068524.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:10:00.000Z"
+   },
+   {
+    "title": "Air Quality Improves Slightly, IMD Forecasts Rain",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/air-quality-improves-slightly-imd-forecasts-rain/articleshow/137068527.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:10:00.000Z"
+   },
+   {
+    "title": "Rs 1.8-crore clock tower project misses multiple deadlines, NDMC now targets March completion",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/rs-1-8-crore-clock-tower-project-misses-multiple-deadlines-ndmc-now-targets-march-completion/articleshow/137068541.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:10:00.000Z"
+   },
+   {
+    "title": "Encroach on proposed roads, face demolition: DDA",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/encroach-on-proposed-roads-face-demolition-dda/articleshow/137068519.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:10:00.000Z"
+   },
+   {
+    "title": "Man arrested for duping pensioner of Rs 5 lakh",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/man-arrested-for-duping-pensioner-of-rs-5-lakh/articleshow/137068508.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:09:00.000Z"
+   },
+   {
+    "title": "Private bus rams two-wheelers near Kalkaji Mandir, four injured",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/private-bus-rams-two-wheelers-near-kalkaji-mandir-four-injured/articleshow/137068511.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:09:00.000Z"
+   },
+   {
+    "title": "DTC bus driver pretends to find victim injured after fatal crash, held",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/dtc-bus-driver-pretends-to-find-victim-injured-after-fatal-crash-held/articleshow/137068513.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:09:00.000Z"
+   },
+   {
+    "title": "Gym firing: Grudge against owner led to attack, four held",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/gym-firing-grudge-against-owner-led-to-attack-four-held/articleshow/137068370.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:50:00.000Z"
+   },
+   {
+    "title": "373 knives, 296 mobile phones, narcotics seized from Delhi jails in 5 yrs: CAG",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/373-knives-296-mobile-phones-narcotics-seized-from-delhi-jails-in-5-yrs-cag/articleshow/137068378.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:50:00.000Z"
+   },
+   {
+    "title": "Lawrence Bishnoi gang claims responsibility for firing outside eatery in Jama Masjid area",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/lawrence-bishnoi-gang-claims-responsibility-for-firing-outside-eatery-in-jama-masjid-area/articleshow/137068354.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:50:00.000Z"
+   },
+   {
+    "title": "Unfit vehicles, flawed GPS & deleted challans: CAG audit flags transport enforcement mess",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/unfit-vehicles-flawed-gps-deleted-challans-cag-audit-flags-transport-enforcement-mess/articleshow/137068345.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:49:00.000Z"
+   },
+   {
+    "title": "Delhi govt to give Rs 2.4L annual grant to centres for elderly",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-govt-to-give-rs-2-4l-annual-grant-to-centres-for-elderly/articleshow/137068342.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:49:00.000Z"
    },
    {
     "title": "Content creator alleges assault in Connaught Place",
@@ -2801,97 +2880,6 @@
     "link": "https://timesofindia.indiatimes.com/city/delhi/at-27-2c-delhi-sees-warmest-dec-day-in-12-years-rain-likely/articleshow/137053491.cms",
     "source": "Times of India",
     "date": "2026-12-26T04:30:23.000Z"
-   },
-   {
-    "title": "JEE Main 2027 aspirants have until December 28 to withdraw from the January session and get 80% of their application fee back. NTA hopes early withdrawals will free up exam-centre seats for candidates assigned other cities",
-    "summary": "JEE Main candidates may withdraw from the January 2027 session by December 28 and receive 80% of their application fees. The National Testing Agency has opened a five-day withdrawal window for 14.2 lakh registered…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/jee-main-2027-aspirants-have-until-december-28-to-withdraw-from-the-january-session-and-get-80-of-their-application-fee-back-nta-hopes-early-withdrawals-will-free-up-exam-centre-seats-for-candidates-assigned-other-cities/articleshow/137053355.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T04:25:27.000Z"
-   },
-   {
-    "title": "Delhi content creator Harsh Yadav 'thrashed' in Connaught Place; shares video of head injuries",
-    "summary": "Harsh Yadav said a group assaulted him in Connaught Place, sharing footage of head injuries. A video, later removed, purportedly showed Yadav on the ground as several people struck him. Police said they took cognisance…",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-content-creator-thrashed-in-connaught-place-shares-video-of-head-injuries/articleshow/137052539.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T03:55:05.000Z"
-   },
-   {
-    "title": "Under bridge, new civic buzz: ITO flyover space set for Rs 16cr makeover",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/under-bridge-new-civic-buzz-ito-flyover-space-set-for-rs-16cr-makeover/articleshow/137047939.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:48:00.000Z"
-   },
-   {
-    "title": "As schools shut for winter, 238 teams to look for kids left out of classrooms",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/as-schools-shut-for-winter-238-teams-to-look-for-kids-left-out-of-classrooms/articleshow/137047935.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:47:00.000Z"
-   },
-   {
-    "title": "Elevated road to be part of ₹360cr Delhi Cantt station revamp",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/elevated-road-to-be-part-of-360cr-delhi-cantt-station-revamp/articleshow/137047932.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:47:00.000Z"
-   },
-   {
-    "title": "No proof of concealed illness, LIC told to pay widow Rs 5L",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/no-proof-of-concealed-illness-lic-told-to-pay-widow-rs-5l/articleshow/137047937.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:47:00.000Z"
-   },
-   {
-    "title": "Lakshmi Yojana: 66k of 7.5L applicants receiving benefits",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/lakshmi-yojana-66k-of-7-5l-applicants-receiving-benefits/articleshow/137047912.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:46:00.000Z"
-   },
-   {
-    "title": "MCD installs multi-lane toll facility at nine points",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/mcd-installs-multi-lane-toll-facility-at-nine-points/articleshow/137047925.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:46:00.000Z"
-   },
-   {
-    "title": "Delhi riots case: Court acquits six, says eyewitness ‘lying through his teeth’",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/delhi-riots-case-court-acquits-six-says-eyewitness-lying-through-his-teeth/articleshow/137047923.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:46:00.000Z"
-   },
-   {
-    "title": "One arrested for firing outside GK-II gym",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/one-arrested-for-firing-outside-gk-ii-gym/articleshow/137047237.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T19:04:00.000Z"
-   },
-   {
-    "title": "Four minors held for stabbing gardener in robbery bid",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/four-minors-held-for-stabbing-gardener-in-robbery-bid/articleshow/137047194.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T19:03:00.000Z"
-   },
-   {
-    "title": "235 of 345 streetlights on Barapullah Phase III non-functional, system to be restored in 15 days: Verma",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/235-of-345-streetlights-on-barapullah-phase-iii-non-functional-system-to-be-restored-in-15-days-verma/articleshow/137047191.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T19:03:00.000Z"
-   },
-   {
-    "title": "Sports complexes’ sanctity must be preserved, events should not obstruct sports activities: HC",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/sports-complexes-sanctity-must-be-preserved-events-should-not-obstruct-sports-activities-hc/articleshow/137047181.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T19:02:00.000Z"
    },
    {
     "title": "17-year-old’s body with gun shot wound, broken spine, found in an open ground in East Delhi",
@@ -3178,12 +3166,11 @@
   ],
   "city-bengaluru": [
    {
-    "title": "Bengaluru Shanthinagar’s 17-day Festival of Humanity to open tomorrow",
+    "title": "Karanth Layout STPs miss deadline, Bangalore Development Authority extends it to Aug 2027",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-shanthinagars-17-day-festival-of-humanity-to-open-tomorrow/articleshow/137047030.cms",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/karanth-layout-stps-miss-deadline-bangalore-development-authority-extends-it-to-aug-2027/articleshow/137068533.cms",
     "source": "Times of India",
-    "date": "2026-12-25T18:56:00.000Z",
-    "event": true
+    "date": "2026-12-26T19:10:00.000Z"
    },
    {
     "title": "Age must not come in the way of an actor's craft: Sonia",
@@ -3422,13 +3409,6 @@
     "link": "https://www.thehindu.com/news/national/karnataka/20300-police-personnel-2201-cctv-cameras-for-bengaluru-new-year-metro-services-extended-till-3-am/article71855727.ece",
     "source": "The Hindu",
     "date": "2026-12-25T07:02:18.000Z"
-   },
-   {
-    "title": "Home Minister directs police to frame SOP for operation of condiment shops",
-    "summary": "Priyank Kharge issues directions after representatives of Karnataka State Labour Council raise concerns over the problems faced by owners of nearly 68,000 condiment shops and other small businesses, including bakeries…",
-    "link": "https://www.thehindu.com/news/cities/bangalore/home-minister-directs-police-to-frame-sop-for-operation-of-condiment-shops/article71853919.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T19:01:48.000Z"
    }
   ],
   "city-chennai": [
@@ -3724,6 +3704,48 @@
     "event": true
    },
    {
+    "title": "AQI ‘poor’ around heart of city; docs say temp inversion makes morning outing risky",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/aqi-poor-around-heart-of-city-docs-say-temp-inversion-makes-morning-outing-risky/articleshow/137068502.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:09:00.000Z"
+   },
+   {
+    "title": "60 L gallons of water in mine, rescue may take 10-12 days to resume",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/60-l-gallons-of-water-in-mine-rescue-may-take-10-12-days-to-resume/articleshow/137068506.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:09:00.000Z"
+   },
+   {
+    "title": "KMC to identify more no-vending zone across city",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/kmc-to-identify-more-no-vending-zone-across-city/articleshow/137068493.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:53:00.000Z"
+   },
+   {
+    "title": "With first tiger in mini zoo, New Town set to welcome ’27 with a roar",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/with-first-tiger-in-mini-zoo-new-town-set-to-welcome-27-with-a-roar/articleshow/137068476.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:52:00.000Z"
+   },
+   {
+    "title": "Bengal village erupts in protest over driver’s encounter killing, mother seeks probe",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/village-erupts-in-protest-over-drivers-encounter-death/articleshow/137069286.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:51:38.000Z"
+   },
+   {
+    "title": "Pink Line construction to start in March end",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/pink-line-construction-to-start-in-march-end/articleshow/137068394.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:51:00.000Z"
+   },
+   {
     "title": "Restos open early despite late closure to manage crowd surge",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/kolkata/restos-open-early-despite-late-closure-to-manage-crowd-surge/articleshow/137068218.cms",
@@ -3834,48 +3856,6 @@
     "link": "https://timesofindia.indiatimes.com/city/kolkata/woman-found-dead-in-lake-town-cousin-held/articleshow/137048439.cms",
     "source": "Times of India",
     "date": "2026-12-25T23:22:00.000Z"
-   },
-   {
-    "title": "First in recent times, no drink-drive case on Christmas Eve in Kolkata",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/first-in-recent-times-no-drink-drive-case-on-christmas-eve-in-kolkata/articleshow/137048383.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T22:48:00.000Z"
-   },
-   {
-    "title": "Christmas: Scotch peg price dip adds to Kolkata tipplers’ cheers",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/christmas-scotch-peg-price-dip-adds-to-kolkata-tipplers-cheers/articleshow/137048295.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T22:28:00.000Z"
-   },
-   {
-    "title": "Manas jumbos learn to breach fences, village volunteers step in to keep conflict at bay",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/manas-jumbos-learn-to-breach-fences-village-volunteers-step-in-to-keep-conflict-at-bay/articleshow/137047798.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T22:11:00.000Z"
-   },
-   {
-    "title": "He buried his 14-year-old son in a coffin he made himself; 12 years later, 52 coffins reopen Asansol carpenter’s wounds",
-    "summary": "Lazar S Das made 52 coffins after the Chinakuri mine blast, including 36 for victims. Sixteen coffins remain opposite the morgue at Asansol District Hospital following the blast in Chinakuri. Das has withdrawn from…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/chinakuri-mine-blast-man-behind-52-coffins-heart-broken-mum/articleshow/137047738.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:23:00.000Z"
-   },
-   {
-    "title": "Chinakuri mine blast: Pump breakdown prolongs agony for kin",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/chinakuri-mine-blast-pump-breakdown-prolongs-agony-for-kin/articleshow/137047724.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:08:00.000Z"
-   },
-   {
-    "title": "Chinakuri mine blast: All recovered bodies identified, handed over",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/chinakuri-mine-blast-all-recovered-bodies-identified-handed-over/articleshow/137047719.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T20:07:00.000Z"
    },
    {
     "title": "Dewatering begins at Chinakuri mine, 36 recovered bodies handed over",
@@ -4084,6 +4064,20 @@
    }
   ],
   "city-hyderabad": [
+   {
+    "title": "Firefighters rescue cat stranded on building rooftop in Yousufguda",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/firefighters-rescue-cat-stranded-on-building-rooftop-in-yousufguda/articleshow/137068568.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:26:00.000Z"
+   },
+   {
+    "title": "Four Sabarimala pilgrims critically injured in Kerala minibus accident recover",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/four-sabarimala-pilgrims-critically-injured-in-kerala-minibus-accident-recover/articleshow/137068488.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T18:53:00.000Z"
+   },
    {
     "title": "Flagpole at Khammam temple set ablaze by unidentified persons",
     "summary": "",
@@ -4344,20 +4338,6 @@
     "date": "2026-12-25T18:41:00.000Z"
    },
    {
-    "title": "ABVP membership swells to 83 lakh, re-elects Tiwari as national president",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/abvp-membership-swells-to-83-lakh-re-elects-tiwari-as-national-president/articleshow/137046945.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T18:40:00.000Z"
-   },
-   {
-    "title": "Telangana records 29% rise in NDPS cases; drugs worth Rs 170 crore seized",
-    "summary": "Hash Oil, Alprazolam Seizures Surge As Cocaine Seizures Drop In T",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-records-29-rise-in-ndps-cases-drugs-worth-rs-170-crore-seized/articleshow/137046949.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T18:40:00.000Z"
-   },
-   {
     "title": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece",
@@ -4582,7 +4562,40 @@
       "link": "https://www.hindustantimes.com/india-news/they-chose-coal-mafia-over-workers-lives-rahul-gandhi-as-7-workers-killed-in-meghalaya-rat-hole-mine-101798280568842.html"
      }
     ],
-    "top": true
+    "top": true,
+    "brief": "At least ten workers from Assam were killed following a suspected explosion at an illegal rat-hole coal mine in Meghalaya. Several other workers remain feared trapped as authorities and political figures respond to the incident."
+   },
+   {
+    "title": "Parry hat-trick inspires Ospreys win against Scarlets",
+    "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T19:35:10.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+    "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T19:34:43.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Ricardo Larrondo Mendoza: Seattle father, daughter win legal battle after ICE airport arrest; judge bars Trump administration from redetaining Mexican man",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/ricardo-larrondo-mendoza-seattle-father-daughter-win-legal-battle-after-ice-airport-arrest-judge-bars-trump-administration-from-redetaining-mexican-man/articleshow/137070289.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:30:58.000Z",
+    "category": "international"
+   },
+   {
+    "title": "Australian builder loses claim to A$170,480 found in demolition waste, court rules",
+    "summary": "After an excavator operator uncovered A$170,480 in a sports bag at Canberra’s ACT Recycling facility on 1 October 2024, builder Dominic Spencer Loader said he had left the cash in his former Curtin home before it was…",
+    "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-recycling-workers-excavator-tore-open-a-bag-containing-a170480-in-cash-a-builder-said-he-had-forgotten-it-before-his-house-was-demolished-but-a-judge-ordered-the-money-paid-to-the-recycling-firm/articleshow/137056285.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T19:29:00.000Z",
+    "category": "international"
    },
    {
     "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
@@ -4601,50 +4614,12 @@
     "category": "national"
    },
    {
-    "title": "Indian student, 20, dies in Australia beach tragedy; parents took loans to fund his studies, now struggling to bring body home",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/rest-of-world/indian-student-20-dies-in-australia-beach-tragedy-parents-took-loans-to-fund-his-studies-now-struggling-to-bring-body-home/articleshow/137069664.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T18:39:36.000Z",
-    "category": "international"
-   },
-   {
-    "title": "Mexico Seizes 1,200 kg Of Cocaine Floating In Bundles In Pacific Waters",
-    "summary": "The government of President Claudia Sheinbaum has stepped up drug seizures and arrests amid pressure from US President Donald Trump, who wants Mexico to crack down on drug smuggling into his country.",
-    "link": "https://www.ndtv.com/world-news/mexico-seizes-1-200-kg-of-cocaine-floating-in-bundles-in-pacific-waters-12516297#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-26T18:27:48.000Z",
-    "category": "international"
-   },
-   {
-    "title": "Shafali Verma makes history, joins elite India club with 1000 T20I runs in 2026",
-    "summary": "",
-    "link": "https://www.indiatoday.in/sports/cricket/story/shafali-verma-1000-womens-t20i-runs-india-ecord-south-africa-suryakumar-yadav-3069247-2026-12-26?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-26T18:26:41.000Z",
-    "category": "sports"
-   },
-   {
     "title": "Salman leaves fans gushing as she steps out in vest and denims ahead of 61st birthday",
     "summary": "With his 61st birthday approaching, Salman Khan’s Mumbai appearance has sparked fresh excitement around Monster. The actor was seen on Saturday in a sleeveless vest and denim jeans, while fans online focused on his…",
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-leave-fans-gushing-as-he-steps-out-in-a-white-vest-with-blue-denims-ahead-of-61st-birthday-electrifying-this-man-is-defying-time-itself/articleshow/137069060.cms",
     "source": "Times of India",
     "date": "2026-12-26T18:12:34.000Z",
     "category": "entertainment"
-   },
-   {
-    "title": "Bavuma hits 84 but England bowlers on top in second Test",
-    "summary": "England were eight for no wicket at the close",
-    "link": "https://www.thehindu.com/sport/cricket/bavuma-hits-84-but-england-bowlers-on-top-in-second-test/article71860163.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:06:28.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/sports/cricket/story/england-vs-south-africa-bavuma-centurion-test-day-one-3069213-2026-12-26?utm_source=rss"
-     }
-    ],
-    "category": "sports"
    },
    {
     "title": "Marathi actor Atish Harel of 'Devmanus: Madhla Adhyay' fame passes away",
@@ -4663,17 +4638,17 @@
     "category": "business"
    },
    {
-    "title": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household - Press Information Bureau",
-    "summary": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RcExESGw2N21LeWFMZzlXSVdZekRTZlYtMFhyR0llV2pTS3J0Z3ZaTEQwZWRHam8wb2dhVjQ1NW1kU05rc1FvNlI2UFN5UE9ZWDMtbFJlbVBob2haZVNQV2ZMZC1OYlhIRTlDZE5Uejg0VDhIZ0NzQTZR?oc=5",
+    "title": "LokOS: A Digital Backbone for Rural Livelihoods - Press Information Bureau",
+    "summary": "LokOS: A Digital Backbone for Rural Livelihoods Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBXckdfMzBJb2gwdzhZWXEzaEczUktsYnNHVmQ0eDBLdTF2QWwxSmQxZXh1M1hXVFVkU1duNXp2RE5KM2Z2T1dsc2Y0T2JGQTdUQlBMN19NLWlTOWYzd3BIM3E0SUZWTFBjQlkxYmh2Q0lkX3VsczJPNjNR?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T16:05:00.000Z",
     "category": "govt"
    },
    {
-    "title": "India’s Electronics Exports Gain Momentum - Press Information Bureau",
-    "summary": "India’s Electronics Exports Gain Momentum Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jVk1xMTFjbjNVcXRTZEpRQjU1bUNZaG5MaU1nNlV1ZkN3czRXSExKRUU5eWdNMWp4cnRydWJPZ0p0YTA0SENYaFJ2RXJnUm5OWkRPWlhiWkNIbzFycEVwcUZ2cENUOHI2Y01fMklIV1RMSHJlWGc?oc=5",
+    "title": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household - Press Information Bureau",
+    "summary": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RcExESGw2N21LeWFMZzlXSVdZekRTZlYtMFhyR0llV2pTS3J0Z3ZaTEQwZWRHam8wb2dhVjQ1NW1kU05rc1FvNlI2UFN5UE9ZWDMtbFJlbVBob2haZVNQV2ZMZC1OYlhIRTlDZE5Uejg0VDhIZ0NzQTZR?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T16:05:00.000Z",
     "category": "govt"

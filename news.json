@@ -1,13 +1,61 @@
 {
- "updated": "2026-12-26T20:43:20.723Z",
+ "updated": "2026-12-26T21:13:09.369Z",
  "categories": {
   "national": [
+   {
+    "title": "Avalanches, landslides ravage J&K, 4 tourists among 9 dead",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/avalanches-landslides-ravage-jk-4-tourists-among-9-dead/articleshow/137070916.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:53:00.000Z"
+   },
+   {
+    "title": "Man, daughter drown in Wayanad river",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T20:51:06.000Z"
+   },
+   {
+    "title": "Rare newspaper archives to go online by Ugadi",
+    "summary": "C. Raghavachari Media Academy signs MoU with Manasu Foundation to provide free access to digitised collection",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T20:01:00.000Z"
+   },
+   {
+    "title": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
+    "summary": "Filmmaker Adoor Gopalakrishnan inaugurated the day-long celebrations named ‘Madhuparvam’",
+    "link": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T19:54:10.000Z"
+   },
    {
     "title": "Delhi HC backs NHAI ban on Roadway Solutions over ‘false’ work certificate",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/delhi-hc-backs-nhai-ban-on-roadway-solutions-over-false-work-certificate/articleshow/137070600.cms",
     "source": "Times of India",
     "date": "2026-12-26T19:54:01.000Z"
+   },
+   {
+    "title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
+    "summary": "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures",
+    "link": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T19:07:14.000Z",
+    "also": [
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/rajasthan-govt-websites-hit-by-suspected-ransomware-threat-cmo-state-assembly-sites-inaccessible-101798266851440.html"
+     }
+    ]
+   },
+   {
+    "title": "TVK’s new office-bearers list features deceased leader and an office-bearer from rival party",
+    "summary": "The party names former DMK MLA C. Shanmugam, who had passed away, and AMMK functionary R. Sundarraj as joint organisers. It issues revised list after other parties point out the errors",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T19:06:19.000Z"
    },
    {
     "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
@@ -45,13 +93,6 @@
     "date": "2026-12-26T18:25:45.000Z"
    },
    {
-    "title": "SRKREC team bags four awards at national Go-Kart Championship",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srkrec-team-bags-four-awards-at-national-go-kart-championship/article71859850.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:22:51.000Z"
-   },
-   {
     "title": "It's official! Pappu Yadav, Misa Bharti, 7 Opposition MPs backed Delimitation Bill",
     "summary": "",
     "link": "https://www.indiatoday.in/india/story/pappu-yadav-misa-bharti-womens-reservation-delimitation-bill-nine-opposition-mps-voted-in-favour-lok-sabha-record-3069245-2026-12-26?utm_source=rss",
@@ -59,39 +100,11 @@
     "date": "2026-12-26T18:22:45.000Z"
    },
    {
-    "title": "Customs seize gold worth ₹65.59 lakh from two passengers at Thiruvananthapuram airport",
-    "summary": "The officers recovered a gold-covered amalgam and a pouch containing gold paste inside a tissue roll in separate incidents",
-    "link": "https://www.thehindu.com/news/national/kerala/customs-seize-gold-worth-6559-lakh-from-two-passengers-at-thiruvananthapuram-airport/article71860175.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:20:54.000Z"
-   },
-   {
-    "title": "Ranga Reddy district wins gold at State Senior Baseball Championship",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/ranga-reddy-district-wins-gold-at-state-senior-baseball-championship/article71859373.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:17:33.000Z"
-   },
-   {
     "title": "From cyber fraud to loan write-offs, Akhilesh's 12 questions to Centre on banking",
     "summary": "",
     "link": "https://www.indiatoday.in/india/story/akhilesh-yadav-12-banking-questions-cyberattacks-charges-lending-ptag-3069222-2026-12-26?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-26T18:15:56.000Z"
-   },
-   {
-    "title": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
-    "summary": "Calling for continuous monitoring of darshan, accommodation, drinking water, sanitation and other facilities, the Chief Minister stresses the need to provide prompt darshan for ordinary devotees",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:10:29.000Z"
-   },
-   {
-    "title": "14-member gang arrested, 400 kg ganja seized in Polavaram district",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:06:56.000Z"
    },
    {
     "title": "Rs 25 lakh for SRK's head: Right-wing outfit announces bounty over King scene row",
@@ -254,13 +267,6 @@
     ]
    },
    {
-    "title": "Umar Khalid surrenders at Tihar Jail after four-day interim bail in Delhi riots case",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/umar-khalid-surrenders-at-tihar-jail-after-four-day-interim-bail-in-delhi-riots-case/articleshow/137058394.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T12:09:24.000Z"
-   },
-   {
     "title": "A year in the long struggle against caste",
     "summary": "From the UGC controversy and discrimination on university campuses to violence against intercaste couples and grassroots resistance in Maharashtra, 2026 laid bare the persistence of caste hierarchies and the many ways…",
     "link": "https://frontline.thehindu.com/packages/dalit-rights-caste-resistance-india-2026/article71844175.ece",
@@ -319,6 +325,27 @@
   ],
   "international": [
    {
+    "title": "Ohio court upholds $6,000 award over transferable 10-year roof warranty",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/an-ohio-homeowner-bought-a-house-with-a-roofers-10-year-labour-warranty-but-the-company-refused-to-repair-the-leaking-roof-an-appeals-court-ruled-the-warranty-was-transferable-and-upheld-a-6000-award/articleshow/136922029.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T21:00:00.000Z"
+   },
+   {
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-26T20:45:16.000Z"
+   },
+   {
+    "title": "Babe Ruth's cap kept for 42 years by baseball player sells for $261,943 at auction",
+    "summary": "In 1934, semiprofessional player Samuel Schaadt received a Yankees uniform worn by Lou Gehrig and a cap belonging to Babe Ruth. He returned the uniform after the season but kept the cap while teaching chemistry in…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-semi-pro-baseball-player-was-lent-babe-ruths-cap-and-lou-gehrigs-uniform-in-1934-he-returned-the-uniform-but-kept-the-cap-until-he-died-in-1976-and-it-has-now-sold-at-auction-for-261943/articleshow/137037575.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:29:00.000Z"
+   },
+   {
     "title": "American ginseng leaves shrank 35% over 195 years of root harvesting",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/science/nature/scientists-measured-1000-preserved-american-ginseng-plants-collected-between-1820-and-2015-leaf-size-declined-by-35-and-centuries-of-medicinal-root-harvesting-may-be-behind-the-change/articleshow/136949219.cms",
@@ -361,20 +388,6 @@
     "date": "2026-12-26T19:27:00.000Z"
    },
    {
-    "title": "Canadian woman's $5 million inheritance will for aunt, 92, overturned by court",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/canada/canadian-woman-helped-her-92-year-old-aunt-prepare-a-new-will-that-gave-her-and-her-siblings-nearly-5-million-appeals-court-overturns-it/articleshow/137017249.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T19:25:00.000Z"
-   },
-   {
-    "title": "Loki the Trophy Hunter: Thomas Dambo unveils salvaged-material troll; turns scrap into public art",
-    "summary": "During Miami Art Week 2026, Thomas Dambo unveiled Loki at Wynwood Walls as part of its Work in Progress programme. Built from reclaimed wood and discarded objects, including vehicle and street-infrastructure parts, the…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-danish-artist-turned-reclaimed-wood-a-rubbish-container-old-licence-plates-and-a-crushed-pickup-truck-into-a-giant-troll-sculpture-in-miami-visitors-can-now-see-the-unusual-installation-at-wynwood-walls/articleshow/137036445.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T19:25:00.000Z"
-   },
-   {
     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
     "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -415,6 +428,13 @@
     ]
    },
    {
+    "title": "Brazil’s Lula to return to Davos after 20 years, push for multilateralism",
+    "summary": "Speaking during a live broadcast, Mr. Lula said he had planned to attend the forum in 2010 but ‌was unable to do so because of health issues. He last attended in 2007",
+    "link": "https://www.thehindu.com/news/international/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism/article71860184.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T18:20:13.000Z"
+   },
+   {
     "title": "2 Women Killed By Missile Debris In Saudi Arabia Amid Houthi Attacks",
     "summary": "The Saudi Civil Defense said the dead were an Egyptian and a Syrian national. It said civilian facilities in Riyadh were damaged and 24 other people were hurt, including eight Saudis and the rest from Yemen, Syria…",
     "link": "https://www.ndtv.com/world-news/2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi-attacks-12516279#publisher=newsstand",
@@ -426,13 +446,6 @@
       "link": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece"
      }
     ]
-   },
-   {
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-26T18:18:43.000Z"
    },
    {
     "title": "Indian-Origin Teen Found Dead In New York After \"Relationship\" With Teacher Emerges",
@@ -507,13 +520,6 @@
     "link": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
     "source": "The Hindu",
     "date": "2026-12-26T15:40:25.000Z"
-   },
-   {
-    "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
-    "summary": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
-    "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T15:32:40.000Z"
    },
    {
     "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -689,7 +695,7 @@
   ],
   "sports": [
    {
-    "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
+    "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
     "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
     "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
@@ -2379,20 +2385,6 @@
     "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-24T21:34:42.000Z"
-   },
-   {
-    "title": "BBC Inside Science",
-    "summary": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino",
-    "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T21:00:00.000Z"
-   },
-   {
-    "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-24T20:54:43.000Z"
    }
   ],
   "govt": [
@@ -2407,6 +2399,13 @@
     "title": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household - Press Information Bureau",
     "summary": "Financial Inclusion in India: Banking Every Citizen, Empowering Every Household Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RcExESGw2N21LeWFMZzlXSVdZekRTZlYtMFhyR0llV2pTS3J0Z3ZaTEQwZWRHam8wb2dhVjQ1NW1kU05rc1FvNlI2UFN5UE9ZWDMtbFJlbVBob2haZVNQV2ZMZC1OYlhIRTlDZE5Uejg0VDhIZ0NzQTZR?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-26T16:05:00.000Z"
+   },
+   {
+    "title": "The New CAFE Norms (2027–2032) - Press Information Bureau",
+    "summary": "The New CAFE Norms (2027–2032) Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vc1dhZ1dzRS1tc21RUjVVdV9zZXBSaEtwbXZ0bm1rbklpVUJueDlXZUwycFVVMmlmSi1VYWRIRFZmVGd3WmJRMGY3a3F5ZE5UMkd1bjF0ajBjeERUdktR?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T16:05:00.000Z"
    },
@@ -2570,13 +2569,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WWC1FZ3lBZm5Vb182WEpWRG93UktfMWhjZ08zU1ByeTlJV3h1YWhQTTk3bjRUaUtVODdlVDF3QmJfY1pmSDdXcjNLRU9sQnhXSlpTSTA4alJNSTlUSUR2T2FCU01mRE5uS2hn?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T04:11:00.000Z"
-   },
-   {
-    "title": "The New CAFE Norms (2027–2032) - Press Information Bureau",
-    "summary": "The New CAFE Norms (2027–2032) Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOE5VRGZlMTEzSWVqMjNxZXBma0RYTVRjd2hyR1REOTRvWHY2VC1JaTJfcGoxaDF0UUpFRjdCLWdGaUgzc1NONDE2ek9xQXpKUkVYZjdjek1tSm5qLVlCeGNyaHJQcTRKU0lCSGFCOFdFWXp0U3Q2dU1lX29hWVpmM2x0MTA3M1E?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-25T21:40:27.000Z"
    },
    {
     "title": "Revitalising India's Cultural Heritage - Press Information Bureau",
@@ -3720,6 +3712,27 @@
     "event": true
    },
    {
+    "title": "Ensure fair probe, PIL urges Cal HC",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/ensure-fair-probe-pil-urges-cal-hc/articleshow/137069331.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:57:00.000Z"
+   },
+   {
+    "title": "No mechanical failure in killer truck: Probe report",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/no-mechanical-failure-in-killer-truck-probe-report/articleshow/137069338.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:57:00.000Z"
+   },
+   {
+    "title": "Wanted justice, not an encounter, says deceased schoolkid’s father",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/wanted-justice-not-an-encounter-says-deceased-schoolkids-father/articleshow/137069289.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:56:00.000Z"
+   },
+   {
     "title": "Eastern Coalfields Resumes Puja at Chinakuri Mine Kali Temple After Blast",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/kolkata/eastern-coalfields-resumes-puja-at-chinakuri-mine-kali-temple-after-blast/articleshow/137068651.cms",
@@ -3727,16 +3740,16 @@
     "date": "2026-12-26T19:27:00.000Z"
    },
    {
-    "title": "60 L gallons of water in mine, rescue may take 10-12 days to resume",
+    "title": "AQI ‘poor’ around heart of city; docs say temp inversion makes morning outing risky",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/60-l-gallons-of-water-in-mine-rescue-may-take-10-12-days-to-resume/articleshow/137068506.cms",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/aqi-poor-around-heart-of-city-docs-say-temp-inversion-makes-morning-outing-risky/articleshow/137068502.cms",
     "source": "Times of India",
     "date": "2026-12-26T19:09:00.000Z"
    },
    {
-    "title": "AQI ‘poor’ around heart of city; docs say temp inversion makes morning outing risky",
+    "title": "60 L gallons of water in mine, rescue may take 10-12 days to resume",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/aqi-poor-around-heart-of-city-docs-say-temp-inversion-makes-morning-outing-risky/articleshow/137068502.cms",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/60-l-gallons-of-water-in-mine-rescue-may-take-10-12-days-to-resume/articleshow/137068506.cms",
     "source": "Times of India",
     "date": "2026-12-26T19:09:00.000Z"
    },
@@ -3853,27 +3866,6 @@
     "date": "2026-12-25T23:47:00.000Z"
    },
    {
-    "title": "S Kol wedding theft: Woman held in Bhopal",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/s-kol-wedding-theft-woman-held-in-bhopal/articleshow/137048515.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T23:44:00.000Z"
-   },
-   {
-    "title": "Mare dies 3 days after accident",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/mare-dies-3-days-after-accident/articleshow/137048500.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T23:42:00.000Z"
-   },
-   {
-    "title": "Final CRS check of Orange Line on Dec 29-30",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/final-crs-check-of-orange-line-on-dec-29-30/articleshow/137048477.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T23:25:00.000Z"
-   },
-   {
     "title": "Dewatering begins at Chinakuri mine, 36 recovered bodies handed over",
     "summary": "Identities of 36 bodies of workers recovered from the mine have been confirmed through DNA profiling, and their mortal remains handed over to their respective families, says District Magistrate",
     "link": "https://www.thehindu.com/news/national/west-bengal/dewatering-begins-at-chinakuri-mine-36-recovered-bodies-handed-over/article71857007.ece",
@@ -3928,13 +3920,6 @@
     "link": "https://www.thehindu.com/news/cities/kolkata/sealdah-division-of-eastern-railway-gets-new-drm/article71853257.ece",
     "source": "The Hindu",
     "date": "2026-12-25T04:00:27.000Z"
-   },
-   {
-    "title": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
-    "source": "The Hindu",
-    "date": "2026-12-24T20:58:53.000Z"
    }
   ],
   "city-pune": [
@@ -4080,6 +4065,20 @@
    }
   ],
   "city-hyderabad": [
+   {
+    "title": "Revanth lays stone for ₹200 cr road project in Kondagattu",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/revanth-lays-stone-for-200-cr-road-project-in-kondagattu/articleshow/137069243.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:54:00.000Z"
+   },
+   {
+    "title": "Telangana Congress accelerates process to identify candidates for MLC, working president appointments",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-congress-accelerates-process-to-identify-candidates-for-mlc-working-president-appointments/articleshow/137069246.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:54:00.000Z"
+   },
    {
     "title": "Winter brings a wave of seasonal fever cases across Telangana",
     "summary": "",
@@ -4319,25 +4318,11 @@
     "date": "2026-12-26T11:00:27.000Z"
    },
    {
-    "title": "A mangosteen peel extract shows promise against dengue as researchers identify four compounds with antiviral potential in lab tests, with alpha-mangostin showing a six-log reduction in viral levels; here's what to know",
-    "summary": "Researchers at CSIR-IICT in Hyderabad and NIV in Pune identified mangosteen peel compounds with activity against dengue virus serotype-2. Of 36 compounds screened, 16 showed activity, while alpha-mangostin…",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/a-mangosteen-peel-extract-shows-promise-against-dengue-as-researchers-identify-four-compounds-with-antiviral-potential-in-lab-tests-with-alpha-mangostin-showing-a-six-log-reduction-in-viral-levels-heres-what-to-know/articleshow/137058423.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T09:32:50.000Z"
-   },
-   {
     "title": "Annual report 2026: Yadadri Bhuvanagiri records 14% drop in crime",
     "summary": "Crimes against women increased 9%, POCSO cases rise 46%; cybercrime complaints fall, but reported financial losses surge to ₹9.30 crore",
     "link": "https://www.thehindu.com/news/national/telangana/annual-report-2026-yadadri-bhuvanagiri-records-14-drop-in-crime/article71852934.ece",
     "source": "The Hindu",
     "date": "2026-12-26T09:21:17.000Z"
-   },
-   {
-    "title": "A city running on borrowed water: Hyderabad stares at 200 dry days in 2027",
-    "summary": "Hyderabad faced water shortages in 2026 as depleted groundwater and reservoirs strained the city's supply. Rainfall fell 34 percent below expectations, while groundwater levels declined and most Hyderabad assessment…",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/a-city-running-on-borrowed-water-hyderabad-stares-at-200-dry-days-in-2027/articleshow/137055290.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T06:40:55.000Z"
    },
    {
     "title": "Telangana SIR analysis reveals Muslims flagged more under ASDD category in 94 constituencies outside Hyderabad",
@@ -4586,15 +4571,39 @@
     "brief": "At least ten workers from Assam were killed following a suspected explosion at an illegal rat-hole coal mine in Meghalaya. Several other workers remain feared trapped as authorities and political figures respond to the incident."
    },
    {
-    "title": "American ginseng leaves shrank 35% over 195 years of root harvesting",
+    "title": "Ohio court upholds $6,000 award over transferable 10-year roof warranty",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/science/nature/scientists-measured-1000-preserved-american-ginseng-plants-collected-between-1820-and-2015-leaf-size-declined-by-35-and-centuries-of-medicinal-root-harvesting-may-be-behind-the-change/articleshow/136949219.cms",
+    "link": "https://timesofindia.indiatimes.com/world/us/an-ohio-homeowner-bought-a-house-with-a-roofers-10-year-labour-warranty-but-the-company-refused-to-repair-the-leaking-roof-an-appeals-court-ruled-the-warranty-was-transferable-and-upheld-a-6000-award/articleshow/136922029.cms",
     "source": "Times of India",
-    "date": "2026-12-26T20:25:00.000Z",
+    "date": "2026-12-26T21:00:00.000Z",
     "category": "international"
    },
    {
-    "title": "The referee 'panicked' - Iraola criticical over Hull equaliser",
+    "title": "Avalanches, landslides ravage J&K, 4 tourists among 9 dead",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/avalanches-landslides-ravage-jk-4-tourists-among-9-dead/articleshow/137070916.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T20:53:00.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Man, daughter drown in Wayanad river",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T20:51:06.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-26T20:45:16.000Z",
+    "category": "international"
+   },
+   {
+    "title": "The referee 'panicked' - Iraola critical over Hull equaliser",
     "summary": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after play was stopped when the Liverpool defender was fouled - with Hull then equalising as the visitors were down to 10 men.",
     "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
@@ -4610,36 +4619,12 @@
     "category": "sports"
    },
    {
-    "title": "Ontario restaurant shut after viral photo shows barefoot man sitting on kitchen counter; company orders deep cleaning",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/rest-of-world/ontario-restaurant-shut-after-viral-photo-shows-barefoot-man-sitting-on-kitchen-counter-company-orders-deep-cleaning/articleshow/137070685.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T20:13:39.000Z",
-    "category": "international"
-   },
-   {
     "title": "Tiku Talsania recalls Rishi Kapoor's wild casino night: 'He fell asleep on the table'",
     "summary": "Tiku Talsania recalled Rishi Kapoor's enjoyment of food, drinks and life while filming Raju Chacha. Talsania said Kapoor invited colleagues into his car during filming, where they shared drinks together. He recalled…",
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/tiku-talsania-recalls-rishi-kapoors-wild-casino-night-he-fell-asleep-on-the-table-won-and-bought-watches-for-every-member-of-the-unit/articleshow/137069579.cms",
     "source": "Times of India",
     "date": "2026-12-26T20:00:01.000Z",
     "category": "entertainment"
-   },
-   {
-    "title": "Delhi HC backs NHAI ban on Roadway Solutions over ‘false’ work certificate",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/delhi-hc-backs-nhai-ban-on-roadway-solutions-over-false-work-certificate/articleshow/137070600.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T19:54:01.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T18:43:55.000Z",
-    "category": "national"
    },
    {
     "title": "Salman leaves fans gushing as she steps out in vest and denims ahead of 61st birthday",

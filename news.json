@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-25T23:44:51.888Z",
+ "updated": "2026-12-26T00:14:52.947Z",
  "categories": {
   "national": [
+   {
+    "title": "Congress takes organisation beyond block level in Haryana for the first time",
+    "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+    "link": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T00:11:02.000Z"
+   },
    {
     "title": "Sheikh Hasina set to return on Dec 28, Bangladesh on high alert",
     "summary": "",
@@ -123,13 +130,6 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
     "source": "The Hindu",
     "date": "2026-12-25T19:17:03.000Z"
-   },
-   {
-    "title": "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
-    "summary": "The officials are travelling to the Vidhana Soudha and Vikasa Soudha seeking favours without informing their headquarters or availing leaves, thus affecting governance; CM warns of disciplinary action against them",
-    "link": "https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T19:12:20.000Z"
    },
    {
     "title": "Married persons cannot enter live-in relationships without divorce: Allahabad HC",
@@ -311,6 +311,26 @@
   ],
   "international": [
    {
+    "title": "Iran-backed Iraq militia claims attack on US base in Kuwait",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-26T00:10:25.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
+     }
+    ]
+   },
+   {
+    "title": "New Jersey woman ordered to sell townhouse bought with $180,000 of mother's money",
+    "summary": "Carolyn Lee’s will left 80 percent of her estate to Lynne and 20 percent to her granddaughters. In 2020, Lynne used $180,000 from her mother’s account to buy a townhouse titled in her name, though Carolyn never lived…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:30:00.000Z"
+   },
+   {
     "title": "Indian-origin entrepreneur builds money transfer app with 150,000 customers in Canada",
     "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a…",
     "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
@@ -351,6 +371,19 @@
     "date": "2026-12-25T23:15:00.000Z"
    },
    {
+    "title": "Russian Missiles Target Kyiv After Christmas Truce Ends",
+    "summary": "At least two explosions were heard on either side of midnight (2200 GMT) in the Ukrainian capital, about an hour after the 48-hour truce had finished.",
+    "link": "https://www.ndtv.com/world-news/russian-missiles-target-kyiv-after-christmas-truce-ends-12513514#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-25T22:55:28.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece"
+     }
+    ]
+   },
+   {
     "title": "Texas man gets custody of children, home after wife moves to India; appeals court overturns decree",
     "summary": "A Texas appeals court has overturned a divorce decree that gave a man custody of his four children and the family home after his wife was not properly served with court papers in India. The woman had taken the children…",
     "link": "https://timesofindia.indiatimes.com/world/us/a-texas-woman-took-her-four-children-to-india-in-2021-to-be-with-her-sick-mother-and-her-husband-filed-for-divorce-he-was-awarded-the-house-and-custody-but-judges-have-now-ruled-the-decree-void/articleshow/137005483.cms",
@@ -385,13 +418,6 @@
     "date": "2026-12-25T21:44:19.000Z"
    },
    {
-    "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
-    "summary": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
-    "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T21:30:16.000Z"
-   },
-   {
     "title": "Ohio approves share of $4.3 million settlement for wrongfully imprisoned woman",
     "summary": "After Nancy Smith’s convictions were vacated in 2022, prosecutors dismissed charges following nearly fifteen years in prison. On December 21, 2026, Lorain City Council approved an approximately $4.3 million settlement…",
     "link": "https://timesofindia.indiatimes.com/world/us/an-ohio-woman-spent-about-15-years-in-prison-following-a-1994-conviction-and-was-exonerated-in-2022-more-than-three-decades-after-her-case-began-a-city-council-has-approved-its-share-of-a-4-3-million-settlement/articleshow/137002383.cms",
@@ -404,13 +430,6 @@
     "link": "https://timesofindia.indiatimes.com/world/uk/indian-origin-entrepreneur-paavan-popat-helped-create-britains-first-purpose-built-asian-vegetarian-care-home-in-harrow-complete-with-a-temple-king-charles-iii-has-now-presented-him-with-an-obe/articleshow/137033319.cms",
     "source": "Times of India",
     "date": "2026-12-25T21:25:00.000Z"
-   },
-   {
-    "title": "Arizona dog vanishes after parade crash; volunteers finally bring her home",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/arizona-familys-dog-went-missing-after-a-christmas-parade-crash-volunteers-launched-an-extensive-search-setting-up-cameras-and-food-traps-before-finally-capturing-her-and-reuniting-her-with-owners/articleshow/137033502.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T21:20:00.000Z"
    },
    {
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
@@ -565,6 +584,23 @@
     "date": "2026-12-25T14:55:53.000Z"
    },
    {
+    "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+    "summary": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
+    "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
+    "source": "The Hindu",
+    "date": "2026-12-25T14:34:11.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619#publisher=newsstand"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/sheikh-hasinas-return-to-bangladesh-pushed-to-december-28-expected-to-cross-by-land-says-awami-league-3068839-2026-12-25?utm_source=rss"
+     }
+    ]
+   },
+   {
     "title": "China warns of global economic chaos over US chip law",
     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -577,13 +613,6 @@
     "link": "https://www.indiatoday.in/world/story/indonesia-speedboat-crash-woman-killed-banana-boat-collision-zakat-beach-3068838-2026-12-25?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-25T13:15:12.000Z"
-   },
-   {
-    "title": "Hands off my Europe: How a Christmas song has become a culture-war anthem",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/viral-hands-off-my-christmas-song-europe-antisemitism-protests-3068815-2026-12-25?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-25T12:32:42.000Z"
    },
    {
     "title": "India's Canada Envoy Says Sorry After Bin Laden Comparison Remark Angers Sikh",
@@ -604,13 +633,6 @@
     "link": "https://www.ndtv.com/world-news/italys-exit-tax-puts-its-tax-haven-for-super-rich-ambitions-to-test-12511929#publisher=newsstand",
     "source": "NDTV",
     "date": "2026-12-25T10:23:44.000Z"
-   },
-   {
-    "title": "Indian-Origin CEO Charged In $5.9 Million H-1B Visa, Loan Fraud",
-    "summary": "Between 2011 and April 2017, Namrata Patnaik oversaw and directed around 85 fake H-1B visa applications for foreign workers sponsored by PerfectVIPs and laundered the proceeds of the visa fraud.",
-    "link": "https://www.ndtv.com/world-news/indian-origin-ceo-charged-in-5-9-million-h-1b-visa-loan-fraud-namrata-patnaik-perfectvips-visa-fraud-12511790#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-25T09:41:34.000Z"
    },
    {
     "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -2446,13 +2468,6 @@
     "date": "2026-12-25T21:00:30.000Z"
    },
    {
-    "title": "Photo Album | PIB - Press Information Bureau",
-    "summary": "Photo Album | PIB Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52WTJBWEVjNlF1YXl1WEF5ZlI4TzBFYkdVdTVqbFEtUFdIYWZKNml5eURKUXV0Yk1nTk5FbTkzWDFta2pXS3BOXzAzakswT1NsQjlfczE4bENGd0VvOExLckFqOFl0UWZnRlBkcm9obFA0cUE?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-25T17:21:29.000Z"
-   },
-   {
     "title": "Photo Album - Press Information Bureau",
     "summary": "Photo Album Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DS2ItSmZ0MjFLYmRhLTBKY1FVYXdUODNYUjZERVhKRmhfV0loQ3VRZ0MzXzIzV0pLRmp3X0pFYkZkM1h6clR4QlJiOG9KVXoxaGF6TmotRG1MZV9GaWFjeHgtWFpPVGg0dHA1X0t5RG55Q2c?oc=5",
@@ -2542,6 +2557,13 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yVGF2c2VxX0luNjJxX0JaZDBuR1Vtb0JITjYwNUZKRjBVMlByX2dvOC1VdmNURTA2cXJWMURwdHFGcnp4azlNQkQ1aXBwazYtMlR0dkJUMjM2WWs2bWhkTTdhc1V1TUNqM1BzQ2ZkWTZmZDhmUzBR?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-24T21:19:49.000Z"
+   },
+   {
+    "title": "Photo Album | PIB - Press Information Bureau",
+    "summary": "Photo Album | PIB Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10YVdmMFJ1V24yanp0VVQteGVqWlQ4WUU4eDAzRUhUdTMwLU5Ycno5VTFjVE1ramlza1dmQldyOENZNk1Qd3NWb2gweVRWZDhJY2lXMkhvXzQ2ejhtbVNSdHFMNDNGZ0lCSVlQYlljTTNuX1Bh?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-24T18:12:00.000Z"
    },
    {
     "title": "Asian Games 2026 - Press Information Bureau",
@@ -3465,6 +3487,13 @@
   ],
   "city-chennai": [
    {
+    "title": "Reconsider blanket ban on special classes during holidays: private schools",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/reconsider-blanket-ban-on-special-classes-during-holidays-private-schools/articleshow/137048488.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:41:00.000Z"
+   },
+   {
     "title": "TN’s Gulf of Mannar tops coastal, marine protected area assessment",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/chennai/tns-gulf-of-mannar-tops-coastal-marine-protected-area-assessment/articleshow/137048448.cms",
@@ -3682,13 +3711,6 @@
     "date": "2026-12-24T21:06:00.000Z"
    },
    {
-    "title": "TN cabinet approves scrapping of Parandur greendfield airport project, says Aadhav Arjuna",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/tn-cabinet-approves-scrapping-of-parandur-greendfield-airport-project-says-aadhav-arjuna/articleshow/137025044.cms",
-    "source": "Times of India",
-    "date": "2026-12-24T21:06:00.000Z"
-   },
-   {
     "title": "Chennai Corporation’s road relaying rules fail to address roads already higher than homes",
     "summary": "“These [road relaying] conditions already exist, but nobody implements them. Merely issuing a circular is not enough. The Quality Control Wing must conduct compulsory surprise inspections, record them on video and…",
     "link": "https://www.thehindu.com/news/cities/chennai/chennai-corporations-road-relaying-rules-fail-to-address-roads-already-higher-than-homes/article71853720.ece",
@@ -3746,6 +3768,27 @@
    }
   ],
   "city-kolkata": [
+   {
+    "title": "Cops attacked in Tangra, phone snatched",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/cops-attacked-in-tangra-phone-snatched/articleshow/137048561.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:47:00.000Z"
+   },
+   {
+    "title": "S Kol wedding theft: Woman held in Bhopal",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/s-kol-wedding-theft-woman-held-in-bhopal/articleshow/137048515.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:44:00.000Z"
+   },
+   {
+    "title": "Mare dies 3 days after accident",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/mare-dies-3-days-after-accident/articleshow/137048500.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:42:00.000Z"
+   },
    {
     "title": "Final CRS check of Orange Line on Dec 29-30",
     "summary": "",
@@ -3873,27 +3916,6 @@
     "date": "2026-12-25T15:45:20.000Z"
    },
    {
-    "title": "‘He was a murderer’: Suvendu bats for ‘encounter’, says police action was within law",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/he-was-a-murderer-suvendu-bats-for-encounter-says-police-action-was-within-law/articleshow/137044575.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:41:42.000Z"
-   },
-   {
-    "title": "One more case of police losing guns prompts ‘laxity’ cry",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/one-more-case-of-police-losing-guns-prompts-laxity-cry/articleshow/137044402.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:32:56.000Z"
-   },
-   {
-    "title": "Reversing truck runs over three-year-old girl, injures mother in Durgapur",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/reversing-truck-runs-over-three-year-old-girl-injures-mother-in-durgapur/articleshow/137043790.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:00:01.000Z"
-   },
-   {
     "title": "Bengal mine blast: All 36 bodies recovered from Chinakuri mine identified, handed over to families",
     "summary": "While at least 20 workers are still feared trapped, confusion persists over the actual number of workers present inside the mine during the explosion, with discrepancies emerging between the lists provided by the mine…",
     "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
@@ -3951,6 +3973,48 @@
    }
   ],
   "city-pune": [
+   {
+    "title": "Maharashtra likely to welcome New Year without sharp winter chill, minimum temperatures in Pune city likely to rise towards end of December",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/maharashtra-likely-to-welcome-new-year-without-sharp-winter-chill-minimum-temperatures-in-pune-city-likely-to-rise-towards-end-of-december/articleshow/137048605.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T00:07:00.000Z"
+   },
+   {
+    "title": "Pune corporators agitate over incomplete DP roads, seek time-bound plans for completion",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/pune-corporators-agitate-over-incomplete-dp-roads-seek-time-bound-plans-for-completion/articleshow/137048565.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:47:00.000Z"
+   },
+   {
+    "title": "Nepalese student jumps to death; live-in partner held",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/nepalese-student-jumps-to-death-live-in-partner-held/articleshow/137048549.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:46:00.000Z"
+   },
+   {
+    "title": "Bedridden man dies of starvation, acquaintance faces negligence case",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/bedridden-man-dies-of-starvation-acquaintance-faces-negligence-case/articleshow/137048535.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:45:00.000Z"
+   },
+   {
+    "title": "Scanned, stored & seldom deleted: Floating Aadhaar, PAN & bank data offers rich pickings for fraudsters",
+    "summary": "Photocopy Shops, Facilitation Centres & Loan Agencies Hoard Sensitive KYC Info With No Clear Safeguards, Fuelling Diverted Benefits, Fake Accounts & Frozen Savings",
+    "link": "https://timesofindia.indiatimes.com/city/pune/scanned-stored-seldom-deleted-floating-aadhaar-pan-bank-data-offers-rich-pickings-for-fraudsters/articleshow/137048508.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:44:00.000Z"
+   },
+   {
+    "title": "Pimpri Chinchwad mayor seeks property tax amnesty scheme from Jan 2027 to bridge revenue gap",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/pimpri-chinchwad-mayor-seeks-property-tax-amnesty-scheme-from-jan-2027-to-bridge-revenue-gap/articleshow/137048497.cms",
+    "source": "Times of India",
+    "date": "2026-12-25T23:42:00.000Z"
+   },
    {
     "title": "Three months after appointment, many newly recruited shikshan sevaks still await salaries",
     "summary": "",
@@ -4048,48 +4112,6 @@
     "link": "https://timesofindia.indiatimes.com/city/pune/mercedes-benz-india-joins-hands-with-pmc-for-e-waste-management-through-e-revive-pune/articleshow/137026672.cms",
     "source": "Times of India",
     "date": "2026-12-25T08:25:27.000Z"
-   },
-   {
-    "title": "Pune set for subdued New Year celebrations as big-ticket parties take a back seat",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/pune-set-for-subdued-new-year-celebrations-as-big-ticket-parties-take-a-back-seat/articleshow/137026551.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:29:00.000Z"
-   },
-   {
-    "title": "Three Lonavla civic employees held for taking Rs60,000 bribe from eatery owner to withdraw anti-encroachment notice",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/three-lonavla-civic-employees-held-for-taking-rs60000-bribe-from-eatery-owner-to-withdraw-anti-encroachment-notice/articleshow/137026686.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:28:00.000Z"
-   },
-   {
-    "title": "Autorickshaw driver in Moshi thrashes scooter rider after his foot accidentally touches three-wheeler",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/autorickshaw-driver-in-moshi-thrashes-scooter-rider-after-his-foot-accidentally-touches-three-wheeler/articleshow/137026692.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:28:00.000Z"
-   },
-   {
-    "title": "Missing Pune civil engineer found dead under debris at Punawale construction site",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/missing-pune-civil-engineer-found-dead-under-debris-at-punawale-construction-site/articleshow/137026534.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:28:00.000Z"
-   },
-   {
-    "title": "A rose by any other name: The Christmas cookie mould that travelled the world",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/a-rose-by-any-other-name-the-christmas-cookie-mould-that-travelled-the-world/articleshow/137026529.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:28:00.000Z"
-   },
-   {
-    "title": "Two women workers killed, five injured as compound wall collapses near Alandi",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/two-women-workers-killed-five-injured-as-compound-wall-collapses-near-alandi/articleshow/137026694.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T00:28:00.000Z"
    }
   ],
   "city-hyderabad": [
@@ -4587,34 +4609,34 @@
     "brief": "Australia made four changes for the Boxing Day Test against New Zealand. Pat Cummins returned as captain and fast bowler Josh Hazlewood rejoined the team."
    },
    {
-    "title": "Indian-origin entrepreneur builds money transfer app with 150,000 customers in Canada",
-    "summary": "Beacon began as a guide for immigrants and has expanded into a payments app with 150,000 customers. Users can open Canadian accounts and send money to India via UPI IDs. After Phase I, Beacon announced plans to seek a…",
-    "link": "https://timesofindia.indiatimes.com/world/canada/an-indian-origin-man-in-toronto-struggled-to-pay-his-familys-bills-in-india-aditya-mhatre-co-founded-an-app-that-now-has-nearly-150000-customers-and-has-taken-its-first-step-towards-becoming-a-canadian-bank/articleshow/137038364.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T23:25:00.000Z",
-    "category": "international"
+    "title": "Congress takes organisation beyond block level in Haryana for the first time",
+    "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+    "link": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T00:11:02.000Z",
+    "category": "national"
    },
    {
-    "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-25T23:21:36.000Z",
+    "title": "Iran-backed Iraq militia claims attack on US base in Kuwait",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-26T00:10:25.000Z",
     "also": [
      {
       "source": "The Hindu",
-      "link": "https://www.thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece"
+      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
      }
     ],
     "category": "international"
    },
    {
-    "title": "J&K influencer held for fake blasphemy clip",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/jk-influencer-held-for-fake-blasphemy-clip/articleshow/137050752.cms",
+    "title": "New Jersey woman ordered to sell townhouse bought with $180,000 of mother's money",
+    "summary": "Carolyn Lee’s will left 80 percent of her estate to Lynne and 20 percent to her granddaughters. In 2020, Lynne used $180,000 from her mother’s account to buy a townhouse titled in her name, though Carolyn never lived…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms",
     "source": "Times of India",
-    "date": "2026-12-25T22:14:26.000Z",
-    "category": "national"
+    "date": "2026-12-25T23:30:00.000Z",
+    "category": "international"
    },
    {
     "title": "National women’s hockey championship: Odisha and Punjab in title clash",
@@ -4681,14 +4703,6 @@
     "category": "business"
    },
    {
-    "title": "Photo Album | PIB - Press Information Bureau",
-    "summary": "Photo Album | PIB Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52WTJBWEVjNlF1YXl1WEF5ZlI4TzBFYkdVdTVqbFEtUFdIYWZKNml5eURKUXV0Yk1nTk5FbTkzWDFta2pXS3BOXzAzakswT1NsQjlfczE4bENGd0VvOExLckFqOFl0UWZnRlBkcm9obFA0cUE?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-25T17:21:29.000Z",
-    "category": "govt"
-   },
-   {
     "title": "Ebola cases in rebel-held Congo exceed official figures, documents show",
     "summary": "Local authorities ‌in ⁠areas held by Rwanda-backed rebels have ⁠recorded 44 Ebola cases and 24 deaths while national figures record only 11 cases ​and 7 deaths ‌in those areas",
     "link": "https://www.thehindu.com/news/international/ebola-cases-in-rebel-held-congo-exceed-official-figures-documents-show/article71857270.ece",
@@ -4711,6 +4725,14 @@
     "source": "India Today",
     "date": "2026-12-25T12:28:12.000Z",
     "category": "scitech"
+   },
+   {
+    "title": "Photo Album - Press Information Bureau",
+    "summary": "Photo Album Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DS2ItSmZ0MjFLYmRhLTBKY1FVYXdUODNYUjZERVhKRmhfV0loQ3VRZ0MzXzIzV0pLRmp3X0pFYkZkM1h6clR4QlJiOG9KVXoxaGF6TmotRG1MZV9GaWFjeHgtWFpPVGg0dHA1X0t5RG55Q2c?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-25T11:56:00.000Z",
+    "category": "govt"
    }
   ]
  },

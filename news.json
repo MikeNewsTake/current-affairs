@@ -1,7 +1,34 @@
 {
- "updated": "2026-12-27T21:14:19.865Z",
+ "updated": "2026-12-27T21:44:10.644Z",
  "categories": {
   "national": [
+   {
+    "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+    "summary": "Kavitha criticised Chief Minister A. Revanth Reddy for not announcing any funds for the temple’s development during his visit",
+    "link": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T21:39:28.000Z"
+   },
+   {
+    "title": "BJP says it will defy Minister’s directive on Vande Mataram",
+    "summary": "“We will sing Vande Mataram in its entirety. Let’s see how many people will Mr. Tangadagi be able to arrest for violation,” Chief Whip of the Opposition in Legislative Council N. Ravi Kumar said",
+    "link": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T21:35:38.000Z",
+    "also": [
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/karnataka-minister-warns-of-legal-action-for-singing-vande-mataram-beyond-2-stanzas-amid-row-101798355539171.html"
+     }
+    ]
+   },
+   {
+    "title": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
+    "summary": "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes",
+    "link": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T21:13:08.000Z"
+   },
    {
     "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
     "summary": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
@@ -66,19 +93,6 @@
     "date": "2026-12-27T20:02:11.000Z"
    },
    {
-    "title": "TDB president K. Jayakumar dies following collapse at Sabarimala",
-    "summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
-    "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
-    "source": "The Hindu",
-    "date": "2026-12-27T19:30:46.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/india/tdb-president-k-jayakumar-dies-after-collapsing-on-sabarimala-trek/articleshow/137090602.cms"
-     }
-    ]
-   },
-   {
     "title": "‘Legally untenable’: HC sets aside order allowing jailed MP Amritpal to attend Parliament",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/legally-untenable-hc-sets-aside-order-allowing-jailed-mp-amritpal-to-attend-parliament/articleshow/137090761.cms",
@@ -99,13 +113,6 @@
     "date": "2026-12-27T18:52:20.000Z"
    },
    {
-    "title": "Girl dies after falling into uncovered well in Kasaragod",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
-    "source": "The Hindu",
-    "date": "2026-12-27T18:49:35.000Z"
-   },
-   {
     "title": "Snowfall death toll rises to 12 in J&K, several missing",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/snowfall-death-toll-rises-to-12-in-jk-several-missing/articleshow/137090063.cms",
@@ -118,13 +125,6 @@
     "link": "https://timesofindia.indiatimes.com/india/hasinas-bangladesh-return-row-normalisation-of-ties-with-dhaka-a-priority-for-delhi/articleshow/137089942.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:36:02.000Z"
-   },
-   {
-    "title": "T.N. govt. orders changes to Muthalvar Padaippagam after row over ‘TVK colours’",
-    "summary": "A senior GCC official says the government had made it clear that public buildings should not have colours associated with any political party; the issue was earlier raised at the GCC Council meeting",
-    "link": "https://www.thehindu.com/news/cities/chennai/tn-govt-orders-changes-to-muthalvar-padaippagam-after-row-over-tvk-colours/article71862285.ece",
-    "source": "The Hindu",
-    "date": "2026-12-27T18:35:45.000Z"
    },
    {
     "title": "11 dead as snow and rain batter J&K, 22 flights and 16 trains cancelled",
@@ -341,6 +341,20 @@
   ],
   "international": [
    {
+    "title": "West Virginia man must keep paying ex-wife's mortgage after diagnosis; appeals court upholds order",
+    "summary": "A West Virginia appeals court upheld James Swafford’s obligation to keep paying his former wife’s mortgage. After a diagnosis led him to take leave, he sought to revise their arrangement. But the court said their…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-agreed-to-pay-the-mortgage-on-his-former-wifes-home-when-their-23-year-marriage-ended-in-2022-a-medical-diagnosis-led-him-to-seek-relief-but-appeals-judges-have-upheld-his-obligation/articleshow/137075749.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:28:00.000Z"
+   },
+   {
+    "title": "Two Appeals Challenge Home Approval: Board faces challenges to ruling; completion remains uncertain",
+    "summary": "A Saskatoon couple’s 4,140-square-foot home remains at the centre of a zoning dispute after appeals challenged a variance allowing it to exceed neighbourhood height limits. Eleven city inspections during construction…",
+    "link": "https://timesofindia.indiatimes.com/world/canada/a-saskatchewan-couple-paid-c2-2-million-for-a-house-then-learned-it-was-more-than-a-metre-too-tall-the-city-had-inspected-it-11-times-without-flagging-it-and-two-new-appeals-could-still-cost-them-the-building/articleshow/137070851.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:27:00.000Z"
+   },
+   {
     "title": "Serbia's student-led movement declares victory in presidential election",
     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
@@ -397,10 +411,6 @@
     "date": "2026-12-27T19:24:39.000Z",
     "also": [
      {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms"
-     },
-     {
       "source": "The Hindu",
       "link": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece"
      },
@@ -443,20 +453,6 @@
     "link": "https://www.ndtv.com/world-news/air-raid-drills-rocket-launchers-how-cuba-is-preparing-for-us-invasion-12519135#publisher=newsstand",
     "source": "NDTV",
     "date": "2026-12-27T18:55:29.000Z"
-   },
-   {
-    "title": "Vivek Ramaswamy is still more successful and much wealthier: Laura Loomer shuts down trolls for criticizing Ohio politician for his Varanasi visit, says some of the richest people in the world live in India",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/vivek-ramaswamy-is-still-more-successful-and-much-wealthier-laura-loomer-shuts-down-trolls-for-criticizing-ohio-politician-for-his-varanasi-visit-says-some-of-the-richest-people-in-the-world-live-in-india/articleshow/137090241.cms",
-    "source": "Times of India",
-    "date": "2026-12-27T18:51:14.000Z"
-   },
-   {
-    "title": "Massachusetts man demanded $1.1m after $1 deal as family tried to sell three parcels for $620,000",
-    "summary": "A Massachusetts Appeals Court has ordered Machinski to transfer a parcel his parents had agreed to sell. In 1999, Allen transferred three parcels for one dollar, while Machinski kept legal title to one. The Smiths…",
-    "link": "https://timesofindia.indiatimes.com/world/us/in-1999-a-massachusetts-neighbour-transferred-three-parcels-to-a-womans-son-for-1-when-she-and-her-husband-tried-to-sell-them-for-620000-in-2020-he-demanded-1-1-million-and-judges-have-upheld-orders-to-enforce-the-sale/articleshow/137075146.cms",
-    "source": "Times of India",
-    "date": "2026-12-27T18:28:00.000Z"
    },
    {
     "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -693,6 +689,68 @@
   ],
   "sports": [
    {
+    "title": "Disasi header earns Palace deserved draw against Arsenal",
+    "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:32:28.000Z"
+   },
+   {
+    "title": "Rashford scores stunner as Man Utd beat Forest",
+    "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:32:23.000Z"
+   },
+   {
+    "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+    "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:32:14.000Z"
+   },
+   {
+    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+    "summary": "Joao Pedro marked his Chelsea return after two months out with a goal - did Morgan Rogers give him a Fantasy Premier League boost beforehand?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:32:06.000Z"
+   },
+   {
+    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+    "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:30:29.000Z"
+   },
+   {
+    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+    "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:30:23.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/sports/football/story/manchester-united-relegation-zone-win-premier-league-3069726-2026-12-28?utm_source=rss"
+     }
+    ]
+   },
+   {
+    "title": "Kaul edges out Shubhankar by one shot to clinch TATA Open",
+    "summary": "",
+    "link": "https://www.thehindu.com/sport/other-sports/kaul-edges-out-shubhankar-by-one-shot-to-clinch-tata-open/article71862577.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T21:26:14.000Z"
+   },
+   {
+    "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+    "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:11:37.000Z"
+   },
+   {
     "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
     "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
@@ -714,34 +772,6 @@
     "date": "2026-12-27T20:48:13.000Z"
    },
    {
-    "title": "Tigers ransack Bath to storm back to top of Prem",
-    "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T20:27:08.000Z"
-   },
-   {
-    "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-    "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T20:11:58.000Z"
-   },
-   {
-    "title": "Ulster beat Connacht in festive derby to extend run",
-    "summary": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T19:35:56.000Z"
-   },
-   {
-    "title": "Pochettino 'so happy' with win over Forest",
-    "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T19:14:52.000Z"
-   },
-   {
     "title": "Praggnanandhaa, Erigaisi share World Rapid lead with Carlsen; Humpy storms into joint second",
     "summary": "In the women's section, Koneru Humpy produced a perfect day to move into joint second place",
     "link": "https://www.thehindu.com/sport/other-sports/praggnanandhaa-erigaisi-share-world-rapid-lead-with-carlsen-humpy-storms-into-joint-second/article71862942.ece",
@@ -755,19 +785,6 @@
      {
       "source": "Times of India",
       "link": "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-arjun-erigaisi-praggnanandhaa-share-lead-koneru-humpy-makes-remarkable-comeback/articleshow/137086492.cms"
-     }
-    ]
-   },
-   {
-    "title": "Xmas miracle: Man Utd finish 2026 out of relegation zone with win over Forest",
-    "summary": "",
-    "link": "https://www.indiatoday.in/sports/football/story/manchester-united-relegation-zone-win-premier-league-3069726-2026-12-28?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-27T18:35:22.000Z",
-    "also": [
-     {
-      "source": "BBC Sport",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -806,18 +823,17 @@
     "date": "2026-12-27T18:08:14.000Z"
    },
    {
-    "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-    "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T18:07:23.000Z"
-   },
-   {
-    "title": "Exeter seal dramatic win over Saracens in Prem",
-    "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T17:58:20.000Z"
+    "title": "Punjab end long wait for senior women’s national hockey crown",
+    "summary": "It was a remarkable turnaround for Punjab, who had spent much of the opening half defending against an Odisha side that created several clear opportunities.",
+    "link": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/punjab-end-long-wait-for-senior-womens-national-hockey-crown/articleshow/137089117.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T17:58:24.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/sport/hockey/punjab-clinches-national-womens-hockey-title/article71862511.ece"
+     }
+    ]
    },
    {
     "title": "New Zealand 109-3 with third Test against Australia on knife edge",
@@ -825,13 +841,6 @@
     "link": "https://www.thehindu.com/sport/cricket/new-zealand-109-3-with-third-test-against-australia-on-knife-edge/article71862851.ece",
     "source": "The Hindu",
     "date": "2026-12-27T17:58:06.000Z"
-   },
-   {
-    "title": "South Africa apology after Markram's bat hits fan",
-    "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T17:50:43.000Z"
    },
    {
     "title": "Sooryavanshi's record blitz, India's bowling grit help hosts sweep Sri Lanka 3-0",
@@ -876,19 +885,6 @@
     "link": "https://www.thehindu.com/sport/cricket/nikin-makes-up-pay-with-a-measured-ton/article71862754.ece",
     "source": "The Hindu",
     "date": "2026-12-27T16:34:39.000Z"
-   },
-   {
-    "title": "Punjab clinches National women’s hockey title",
-    "summary": "Rajwinder scores the winner against a wasteful Odisha in the final",
-    "link": "https://www.thehindu.com/sport/hockey/punjab-clinches-national-womens-hockey-title/article71862511.ece",
-    "source": "The Hindu",
-    "date": "2026-12-27T16:33:00.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/sports/hockey/top-stories/punjab-end-long-wait-for-senior-womens-national-hockey-crown/articleshow/137089117.cms"
-     }
-    ]
    },
    {
     "title": "Virat Kohli fans fiasco: Snooker great recalls MS Dhoni's grace when mobbed by fans",
@@ -1022,14 +1018,21 @@
     "date": "2026-12-27T10:03:04.000Z"
    },
    {
-    "title": "A journey of grit, growth and glory: Matthew Breetzke's SA20 story",
-    "summary": "Breetzke eventually joined Sunrisers Eastern Cape for R6.1 million at the Season 4 auction. The move was particularly special as it brought him back to his Eastern Cape roots and reunited him with familiar teammates…",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/sa20/a-journey-of-grit-growth-and-glory-matthew-breetzkes-sa20-story/articleshow/137078345.cms",
-    "source": "Times of India",
-    "date": "2026-12-27T08:57:59.000Z"
+    "title": "How Isha Gramotsavam is proving that a ball can change the world",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/other-sports/story/isha-gramotsavam-how-sport-breaking-social-barriers-rural-india-3069438-2026-12-27?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-27T09:46:51.000Z"
    }
   ],
   "business": [
+   {
+    "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+    "summary": "The incident had no ​impact ‌on the bank’s operations ‌or business ​continuity",
+    "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T19:18:23.000Z"
+   },
    {
     "title": "Kirana overtakes phones in online retail purchases; quick commerce sales hit $20bn",
     "summary": "",
@@ -1317,6 +1320,13 @@
   ],
   "entertainment": [
    {
+    "title": "Tiakola concert stampede kills 21, injures 31",
+    "summary": "A stampede outside Yaounde’s Ngoa-Ekelle Military Stadium before Tiakola’s concert killed 21, with 31 injured. Authorities said the injured were safe, while emergency teams assisted victims and officials investigated…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/music/news/stampede-ahead-of-french-rapper-tiakolas-concert-kills-at-least-21-people/articleshow/137091211.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:05:54.000Z"
+   },
+   {
     "title": "Exclusive| Director Apoorva Lakhia on the failure of Maatrubhumi: It’s a lesson one learns to live with",
     "summary": "Director Apoorva Lakhia accepts responsibility for Maatrubhumi: May War Rest in Peace falling short at the box office",
     "link": "https://www.hindustantimes.com/htcity/cinema/director-apoorva-lakhia-on-the-failure-of-maatrubhumi-it-s-a-lesson-one-learns-to-live-with-101798397491129.html",
@@ -1511,13 +1521,6 @@
     "date": "2026-12-27T07:56:06.000Z"
    },
    {
-    "title": "Vishal Dadlani confirms he won't return as Indian Idol judge for season 17, asks aspiring singers to stop sending audition videos",
-    "summary": "Vishal Dadlani said he will not judge Indian Idol 17 and has asked fans to send audition videos directly to the show’s producers.",
-    "link": "https://www.hindustantimes.com/entertainment/music/vishal-dadlani-confirms-he-wont-return-as-indian-idol-judge-for-season-17-asks-aspiring-singers-to-stop-sending-audition-videos-101798351702484.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-27T06:57:59.000Z"
-   },
-   {
     "title": "2026 is the year reality lost its credibility, says filmmaker Bahaish Kapoor",
     "summary": "Digital creator Bahaish Kapoor takes on the absurdities of our times, illustrating how reality has outdone satire this year",
     "link": "https://www.thehindu.com/entertainment/art/bahaish-kapoor-2026-reality-lost-credibility-absurdism-memes/article71844827.ece",
@@ -1644,6 +1647,13 @@
    }
   ],
   "health": [
+   {
+    "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+    "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+    "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-27T21:37:11.000Z"
+   },
    {
     "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
     "summary": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
@@ -2309,6 +2319,20 @@
     "date": "2026-12-27T19:31:37.000Z"
    },
    {
+    "title": "Photo Album - Press Information Bureau",
+    "summary": "Photo Album Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HNjYtVHUtRXJyRFhXS1BobnU2VHhuc1dxSHp4b196TEJXZ0NXSjFrR3UwUlQ1WERHWkxnYkVGT2o4cVR0WDQyODdwOTlub1FhekZKdllZWTNIcnZSZ1l3cU5qdHgwSTBBVmtkNnYyS1NicUE?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-27T15:57:24.000Z"
+   },
+   {
+    "title": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility - Press Information Bureau",
+    "summary": "India's First Hydrogen-Powered Train: Advancing Green Rail Mobility Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56U0M4dDNrNXpsMWg1U0d6Q1BrcWJEcC05YkVXTmdqUWpQNGhhZUhIR2ZHTzBHY1k5OVFqVXdvdjFveVZsR3pJM1FXTHN2b1ZHdHJ5dXRwZU5Dbk1fY3NKajJPYkh2WDBmal9mSWNYcEJaSFdXWk93ZGVsLVpaUQ?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-27T15:55:40.000Z"
+   },
+   {
     "title": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi - Press Information Bureau",
     "summary": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PRllMZGItZ01Oa0tvZG5FTFpIQ1E1eFJ4OTZGSUxnOV90OGM1VDd1SnlkWGI5LUd6aGFYUGhJWURLSEl6U3FPM1IzQ1lrdGR6aUk4U2dvQnNTaU1uaXIySW1nOEliZkFRWnRR?oc=5",
@@ -2337,25 +2361,11 @@
     "date": "2026-12-27T12:47:10.000Z"
    },
    {
-    "title": "Photo Album - Press Information Bureau",
-    "summary": "Photo Album Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IdERqY0dHVnliV0hCNDB6R21QS0ptMmp3R0VaYUNyRHQzVW1pRzQxOGdOUW04aW0zSTBRUlJqOUJPVm9tZHotWlQ1NE5QRDJiUEdrZDYwVXNfWUx1WWR4QjdFZlNxQTc2SlJHSk9VQXFvMkk?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-27T12:09:33.000Z"
-   },
-   {
     "title": "India's Historic Achievement of Lifting Nearly 50 Crore People Out of Poverty is a Result of the Visionary Leadership of Hon'ble Prime Minister Shri Narendra Modi - Shri Rajiv Ranjan Singh, Union Minister of Fisheries, Animal Husbandry and Dairying - Press Information Bureau",
     "summary": "India's Historic Achievement of Lifting Nearly 50 Crore People Out of Poverty is a Result of the Visionary Leadership of Hon'ble Prime Minister Shri Narendra Modi - Shri Rajiv Ranjan Singh, Union Minister of Fisheries…",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1MV9Xa2pHcnNDUmZVeG5Wb3hRVVhWUVNMdjFyTTZnXzJTV1pTX3pDNjZUUjBaRkhiaHhfUXlxS1hDSzJDOVVpV0U4V2htQU82R19wNHZ6azNaWmZkTDNTSUwxeUJtRGU2YVFPQ1JBdDJjSnhNbV9VNXA5YTM?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-27T11:19:00.000Z"
-   },
-   {
-    "title": "Maintaining Drugs Standards - Press Information Bureau",
-    "summary": "Maintaining Drugs Standards Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYS3Z2MXNZV2FnUUJ1UTFVUEtjX3FxcHhQTmVYekxyRGNvay1MdUg0N18xNlE0cXZBeTY5Tk0xNDhValJPSUxtbGI2WmhVdE92VC05aUpwTEhPdzdkeWJoLW9VOHowMTZmcC1VWVQxek40cG9rU2RV?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-27T11:06:18.000Z"
    },
    {
     "title": "Trichy Customs Preventive Commissionerate Seizes 10 kg of Cocaine in Tuticorin; One Arrested - Press Information Bureau",
@@ -2433,13 +2443,6 @@
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aQmpMWHIycE5Xc3ZlejlfMkQ4cm5kWHlvOUFqeWZKblV6SmtlX1pKZk40dk9VN2FtQU9JaWZ2RElQZEdXSGU2QUNtRjNWX0txVUwzOGtVX2hsQW9tYkNHb29kemEzNUFHUGZj?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-27T04:11:00.000Z"
-   },
-   {
-    "title": "National Policy for Heritage Public-Private Partnerships - Press Information Bureau",
-    "summary": "National Policy for Heritage Public-Private Partnerships Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wVzRkVEtuT0dBWVlVQXNXWGQ1aV9KUTdJM1NfV3Q2NGNxYnVMYWdLcXNEQ0Z4VFFvd3NHSDdndnJBbHVlSHdQeFRQcHR2THQwdEZSOG5kbTFESWxGODhBUG9lSjc?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-27T01:43:53.000Z"
    },
    {
     "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal - Press Information Bureau",
@@ -2580,6 +2583,13 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12UFBHR1ZpWVlUQ3d3T2xCam5rbThsNkhhcEhscTdmdjJPSnNKVWJrOGw1WHlkZVBILTFnYlliLUxTZGMzaElDSUlOTTgtMVNNdHcxd0FkM2NrV0RBVXQ5eXZxOERoRDVzNWZDMV9RVEFEWE5CajlEZmh3?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-26T13:54:00.000Z"
+   },
+   {
+    "title": "Ministry of Youth Affairs & Sports organises Uttarakhand MY Bharat Youth Volunteers Convention in Dehradun - Press Information Bureau",
+    "summary": "Ministry of Youth Affairs & Sports organises Uttarakhand MY Bharat Youth Volunteers Convention in Dehradun Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYV1FBeWRsUjhVdHFEeE5KSEZST0hXT25yYlIwUklOZVgzbUVpaTZ4S0d1YU9RRnR0ZjYzcldxT1VsblY2d1dUdG1BRXlZM0NxNVBHbEFhXzFrazN3aWJMRlY3WUtMTHFKWmRr?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-26T13:54:00.000Z"
    }
   ],
   "tourism": [
@@ -2663,16 +2673,16 @@
     "date": "2026-12-27T19:05:00.000Z"
    },
    {
-    "title": "DDA must focus on citizen experience: LG",
+    "title": "Nursery applications close today, first list out Jan 20",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/dda-must-focus-on-citizen-experience-lg/articleshow/137088389.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/nursery-applications-close-today-first-list-out-jan-20/articleshow/137088396.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:49:00.000Z"
    },
    {
-    "title": "Nursery applications close today, first list out Jan 20",
+    "title": "DDA must focus on citizen experience: LG",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/nursery-applications-close-today-first-list-out-jan-20/articleshow/137088396.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/dda-must-focus-on-citizen-experience-lg/articleshow/137088389.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:49:00.000Z"
    },
@@ -2691,16 +2701,16 @@
     "date": "2026-12-27T18:46:00.000Z"
    },
    {
-    "title": "255 held in 48-hour narcotics crackdown",
+    "title": "When memory fades in midlife: AIIMS flags rapid decline in early-onset dementia",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/255-held-in-48-hour-narcotics-crackdown/articleshow/137088237.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/when-memory-fades-in-midlife-aiims-flags-rapid-decline-in-early-onset-dementia/articleshow/137088249.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:42:00.000Z"
    },
    {
-    "title": "When memory fades in midlife: AIIMS flags rapid decline in early-onset dementia",
+    "title": "255 held in 48-hour narcotics crackdown",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/when-memory-fades-in-midlife-aiims-flags-rapid-decline-in-early-onset-dementia/articleshow/137088249.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/255-held-in-48-hour-narcotics-crackdown/articleshow/137088237.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:42:00.000Z"
    },
@@ -2719,16 +2729,16 @@
     "date": "2026-12-27T18:41:00.000Z"
    },
    {
-    "title": "He never argued, friends remember Rahul, family’s sole breadwinner",
+    "title": "X-mas road rage: Fresh footage shows 3 cars chasing victim’s SUV",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/he-never-argued-friends-remember-rahul-familys-sole-breadwinner/articleshow/137088198.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/x-mas-road-rage-fresh-footage-shows-3-cars-chasing-victims-suv/articleshow/137088187.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:24:00.000Z"
    },
    {
-    "title": "X-mas road rage: Fresh footage shows 3 cars chasing victim’s SUV",
+    "title": "He never argued, friends remember Rahul, family’s sole breadwinner",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/x-mas-road-rage-fresh-footage-shows-3-cars-chasing-victims-suv/articleshow/137088187.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/he-never-argued-friends-remember-rahul-familys-sole-breadwinner/articleshow/137088198.cms",
     "source": "Times of India",
     "date": "2026-12-27T18:24:00.000Z"
    },
@@ -2917,16 +2927,16 @@
     "date": "2026-12-27T20:38:00.000Z"
    },
    {
-    "title": "Mumbai Police Arrest pvt bodyguard for Threatening Cab Driver With Revolver in road rage case after the incident went viral on FB",
+    "title": "Mumbai Stray Dog Attacked in Jari Mari, Loses Eye; Police Probe Ongoing",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-police-arrest-pvt-bodyguard-for-threatening-cab-driver-with-revolver-in-road-rage-case-after-the-incident-went-viral-on-fb/articleshow/137089400.cms",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-stray-dog-attacked-in-jari-mari-loses-eye-police-probe-ongoing/articleshow/137089391.cms",
     "source": "Times of India",
     "date": "2026-12-27T20:22:00.000Z"
    },
    {
-    "title": "Mumbai Stray Dog Attacked in Jari Mari, Loses Eye; Police Probe Ongoing",
+    "title": "Mumbai Police Arrest pvt bodyguard for Threatening Cab Driver With Revolver in road rage case after the incident went viral on FB",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-stray-dog-attacked-in-jari-mari-loses-eye-police-probe-ongoing/articleshow/137089391.cms",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-police-arrest-pvt-bodyguard-for-threatening-cab-driver-with-revolver-in-road-rage-case-after-the-incident-went-viral-on-fb/articleshow/137089400.cms",
     "source": "Times of India",
     "date": "2026-12-27T20:22:00.000Z"
    },
@@ -3328,16 +3338,16 @@
     "date": "2026-12-27T20:39:00.000Z"
    },
    {
-    "title": "GCC floats ₹46.6cr tenders to redevelop footpaths in Perambur",
+    "title": "Vedanthangal turns no-go zone this holiday as poor monsoon has driven away birds",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/gcc-floats-46-6cr-tenders-to-redevelop-footpaths-in-perambur/articleshow/137088480.cms",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/vedanthangal-turns-no-go-zone-this-holiday-as-poor-monsoon-has-driven-away-birds/articleshow/137088437.cms",
     "source": "Times of India",
     "date": "2026-12-27T19:06:00.000Z"
    },
    {
-    "title": "Vedanthangal turns no-go zone this holiday as poor monsoon has driven away birds",
+    "title": "GCC floats ₹46.6cr tenders to redevelop footpaths in Perambur",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/vedanthangal-turns-no-go-zone-this-holiday-as-poor-monsoon-has-driven-away-birds/articleshow/137088437.cms",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/gcc-floats-46-6cr-tenders-to-redevelop-footpaths-in-perambur/articleshow/137088480.cms",
     "source": "Times of India",
     "date": "2026-12-27T19:06:00.000Z"
    },
@@ -3454,16 +3464,16 @@
     "date": "2026-12-27T00:23:00.000Z"
    },
    {
-    "title": "Anbumani slams Ennore–Puducherry sea link as ‘ecological disaster’",
-    "summary": "Seeks ₹1 lakh Crore For Irrigation Instead",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/anbumani-slams-ennorepuducherry-sea-link-as-ecological-disaster/articleshow/137070047.cms",
+    "title": "NGO Arappor Iyakkam flags lack of chlorine in water supplied to TNUHDB tenements",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/ngo-arappor-iyakkam-flags-lack-of-chlorine-in-water-supplied-to-tnuhdb-tenements/articleshow/137070043.cms",
     "source": "Times of India",
     "date": "2026-12-27T00:21:00.000Z"
    },
    {
-    "title": "NGO Arappor Iyakkam flags lack of chlorine in water supplied to TNUHDB tenements",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/ngo-arappor-iyakkam-flags-lack-of-chlorine-in-water-supplied-to-tnuhdb-tenements/articleshow/137070043.cms",
+    "title": "Anbumani slams Ennore–Puducherry sea link as ‘ecological disaster’",
+    "summary": "Seeks ₹1 lakh Crore For Irrigation Instead",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/anbumani-slams-ennorepuducherry-sea-link-as-ecological-disaster/articleshow/137070047.cms",
     "source": "Times of India",
     "date": "2026-12-27T00:21:00.000Z"
    },
@@ -3752,9 +3762,9 @@
     "date": "2026-12-26T23:08:00.000Z"
    },
    {
-    "title": "Facelift for VIP Road ahead of Jan global summits in Kol",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/facelift-for-vip-road-ahead-of-jan-global-summits-in-kol/articleshow/137069479.cms",
+    "title": "INDIAN FOOTBALL’S STATE OF PLAY",
+    "summary": "Both Japan And India Launched Their Top Leagues In The ‘90s, But Their Trajectories Have Gone In Completely Different Directions. Against The Backdrop Of Three Indian Youth Teams’ Recent Visit To Japan, TOI Tries To…",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/indian-footballs-state-of-play/articleshow/137069474.cms",
     "source": "Times of India",
     "date": "2026-12-26T21:34:00.000Z"
    },
@@ -3924,6 +3934,20 @@
   ],
   "city-hyderabad": [
    {
+    "title": "Forest teams remove 5kg snares in Nallamala",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/forest-teams-remove-5kg-snares-in-nallamala/articleshow/137089628.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:17:00.000Z"
+   },
+   {
+    "title": "ABVP’s active role in drug-free India goal vital, says Bandi Sanjay",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/abvps-active-role-in-drug-free-india-goal-vital-says-bandi-sanjay/articleshow/137089532.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:14:00.000Z"
+   },
+   {
     "title": "Medico arrested for alleged misuse of female students’ photos",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/hyderabad/medico-arrested-for-alleged-misuse-of-female-students-photos/articleshow/137089167.cms",
@@ -3952,16 +3976,16 @@
     "date": "2026-12-27T18:22:00.000Z"
    },
    {
-    "title": "Speeding car loses control, rams into shop in Warangal",
+    "title": "In letter to Kerala CM, Kishan urges safety measures for Ayyappa devotees",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/speeding-car-loses-control-rams-into-shop-in-warangal/articleshow/137087497.cms",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/in-letter-to-kerala-cm-kishan-urges-safety-measures-for-ayyappa-devotees/articleshow/137087506.cms",
     "source": "Times of India",
     "date": "2026-12-27T17:18:00.000Z"
    },
    {
-    "title": "In letter to Kerala CM, Kishan urges safety measures for Ayyappa devotees",
+    "title": "Speeding car loses control, rams into shop in Warangal",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/in-letter-to-kerala-cm-kishan-urges-safety-measures-for-ayyappa-devotees/articleshow/137087506.cms",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/speeding-car-loses-control-rams-into-shop-in-warangal/articleshow/137087497.cms",
     "source": "Times of India",
     "date": "2026-12-27T17:18:00.000Z"
    },
@@ -4125,20 +4149,6 @@
     "link": "https://timesofindia.indiatimes.com/city/hyderabad/banker-sanctioned-84-gold-loans-to-family-sans-collateral-held/articleshow/137070013.cms",
     "source": "Times of India",
     "date": "2026-12-27T00:04:00.000Z"
-   },
-   {
-    "title": "Year-end pilgrim rush grips Tirumala for second day, wait hits 48 hours",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/year-end-pilgrim-rush-grips-tirumala-for-second-day-wait-hits-48-hours/articleshow/137069968.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T23:46:00.000Z"
-   },
-   {
-    "title": "EAGLE swoops on Rs 139 crore assets linked to drug trade in Telangana",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/eagle-swoops-on-rs-139-crore-assets-linked-to-drug-trade-in-telangana/articleshow/137069762.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T22:50:00.000Z"
    },
    {
     "title": "Ranga Reddy district wins gold at State Senior Baseball Championship",
@@ -4307,31 +4317,6 @@
     "brief": "Former Bangladesh Prime Minister Sheikh Hasina plans to end her exile in India and return home by December 26. Her potential return has sparked political tension, deadly clashes, and discussions regarding her extradition and bilateral relations."
    },
    {
-    "title": "Israel launches new strikes in Bekaa Valley after killing Hezbollah military chief",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/israel-strikes-lebanon-after-killing-hezbollah-commander-mohammed-ali-sharaf-3069735-2026-12-28?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-27T19:24:39.000Z",
-    "category": "international",
-    "papers": 4,
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/israel-launches-fresh-strikes-on-lebanon-after-killing-hezbollah-military-commander/articleshow/137086044.cms"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece"
-     },
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/israel-kills-hezbollah-chief-of-staff-in-strike-near-beirut-12517182#publisher=newsstand"
-     }
-    ],
-    "top": true,
-    "brief": "Israel launched new military strikes in eastern Lebanon and near Beirut. The attacks followed the killing of Hezbollah military chief Bilal Abu Issa."
-   },
-   {
     "title": "Salman Khan turns 61, cuts cake with fans hours after unveiling fierce new avatar in 'Monster' - Watch",
     "summary": "Fans got a birthday surprise as Salman Khan marked 61 on Sunday with a glimpse of Monster. At a security-managed fan meeting, he cut cake with director Vamshi Paidipally and producer Dil Raju. He reportedly skipped the…",
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-turns-61-cuts-cake-with-fans-hours-after-unveiling-fierce-new-avatar-in-monster-watch/articleshow/137080533.cms",
@@ -4355,6 +4340,27 @@
     ],
     "top": true,
     "brief": "Actor Salman Khan stars in a new action film titled Monster, directed by Vamshi Paidipally and co -starring Nayanthara. The movie features a blood-soaked first look and is scheduled for a theatrical release on May 27, 2027."
+   },
+   {
+    "title": "Israel launches new strikes in Bekaa Valley after killing Hezbollah military chief",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/israel-strikes-lebanon-after-killing-hezbollah-commander-mohammed-ali-sharaf-3069735-2026-12-28?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-27T19:24:39.000Z",
+    "category": "international",
+    "papers": 3,
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/israel-launches-wave-of-strikes-on-eastern-lebanon-in-escalating-attacks-on-hezbollah/article71862594.ece"
+     },
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/israel-kills-hezbollah-chief-of-staff-in-strike-near-beirut-12517182#publisher=newsstand"
+     }
+    ],
+    "top": true,
+    "brief": "Israel launched new military strikes in eastern Lebanon and near Beirut. The attacks followed the killing of Hezbollah military chief Bilal Abu Issa."
    },
    {
     "title": "Praggnanandhaa, Erigaisi share World Rapid lead with Carlsen; Humpy storms into joint second",
@@ -4420,12 +4426,66 @@
     "brief": "During the Boxing Day Test at Centurion Park, Gus Atkinson scored 75 runs from 85 balls while batting at number eight. His innings helped England reach a total of 267 and take a 20-run lead against South Africa."
    },
    {
-    "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-    "summary": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
+    "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+    "summary": "Kavitha criticised Chief Minister A. Revanth Reddy for not announcing any funds for the temple’s development during his visit",
+    "link": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
     "source": "The Hindu",
-    "date": "2026-12-27T21:09:29.000Z",
+    "date": "2026-12-27T21:39:28.000Z",
     "category": "national"
+   },
+   {
+    "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+    "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+    "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-27T21:37:11.000Z",
+    "category": "health"
+   },
+   {
+    "title": "BJP says it will defy Minister’s directive on Vande Mataram",
+    "summary": "“We will sing Vande Mataram in its entirety. Let’s see how many people will Mr. Tangadagi be able to arrest for violation,” Chief Whip of the Opposition in Legislative Council N. Ravi Kumar said",
+    "link": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T21:35:38.000Z",
+    "also": [
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/karnataka-minister-warns-of-legal-action-for-singing-vande-mataram-beyond-2-stanzas-amid-row-101798355539171.html"
+     }
+    ],
+    "category": "national"
+   },
+   {
+    "title": "Disasi header earns Palace deserved draw against Arsenal",
+    "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:32:28.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "Rashford scores stunner as Man Utd beat Forest",
+    "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-27T21:32:23.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "West Virginia man must keep paying ex-wife's mortgage after diagnosis; appeals court upholds order",
+    "summary": "A West Virginia appeals court upheld James Swafford’s obligation to keep paying his former wife’s mortgage. After a diagnosis led him to take leave, he sought to revise their arrangement. But the court said their…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-west-virginia-man-agreed-to-pay-the-mortgage-on-his-former-wifes-home-when-their-23-year-marriage-ended-in-2022-a-medical-diagnosis-led-him-to-seek-relief-but-appeals-judges-have-upheld-his-obligation/articleshow/137075749.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:28:00.000Z",
+    "category": "international"
+   },
+   {
+    "title": "Two Appeals Challenge Home Approval: Board faces challenges to ruling; completion remains uncertain",
+    "summary": "A Saskatoon couple’s 4,140-square-foot home remains at the centre of a zoning dispute after appeals challenged a variance allowing it to exceed neighbourhood height limits. Eleven city inspections during construction…",
+    "link": "https://timesofindia.indiatimes.com/world/canada/a-saskatchewan-couple-paid-c2-2-million-for-a-house-then-learned-it-was-more-than-a-metre-too-tall-the-city-had-inspected-it-11-times-without-flagging-it-and-two-new-appeals-could-still-cost-them-the-building/articleshow/137070851.cms",
+    "source": "Times of India",
+    "date": "2026-12-27T21:27:00.000Z",
+    "category": "international"
    },
    {
     "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
@@ -4436,44 +4496,12 @@
     "category": "health"
    },
    {
-    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-    "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T21:09:17.000Z",
-    "category": "sports"
-   },
-   {
-    "title": "Serbia's student-led movement declares victory in presidential election",
-    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-27T21:08:48.000Z",
-    "category": "international"
-   },
-   {
-    "title": "Schindler hits nine-darter to progress to last 16",
-    "summary": "Martin Schindler hit the first nine-darter at the PDC World Darts Championship for two years on his way to a thrilling win over Krzysztof Ratajski.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-27T21:08:28.000Z",
-    "category": "sports"
-   },
-   {
-    "title": "K. Jayakumar wore many hats with elan",
-    "summary": "Jayakumar was familiar to the people of Keralam not just as a senior bureaucrat, but also as a gifted writer, lyricist and artist and an able institution builder",
-    "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
-    "source": "The Hindu",
-    "date": "2026-12-27T20:53:26.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Canadian landlord ordered to repay double deposit after missing 15-day deadline",
-    "summary": "A Prince Edward Island landlord missed the deadline to return or claim tenants’ deposit after accepting their June mid-month departure and half-month rent. She failed to take action within 15 days of the tenancy ending…",
-    "link": "https://timesofindia.indiatimes.com/world/canada/a-canadian-landlord-thanked-tenants-who-texted-that-they-were-leaving-early-and-took-half-a-months-rent-judges-have-upheld-a-ruling-that-this-started-a-15-day-deposit-deadline-and-missing-it-meant-paying-back-double/articleshow/137074998.cms",
+    "title": "Tiakola concert stampede kills 21, injures 31",
+    "summary": "A stampede outside Yaounde’s Ngoa-Ekelle Military Stadium before Tiakola’s concert killed 21, with 31 injured. Authorities said the injured were safe, while emergency teams assisted victims and officials investigated…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/music/news/stampede-ahead-of-french-rapper-tiakolas-concert-kills-at-least-21-people/articleshow/137091211.cms",
     "source": "Times of India",
-    "date": "2026-12-27T20:29:00.000Z",
-    "category": "international"
+    "date": "2026-12-27T21:05:54.000Z",
+    "category": "entertainment"
    },
    {
     "title": "A New Push for Construction Equipment Manufacturing - Press Information Bureau",
@@ -4482,6 +4510,14 @@
     "source": "PIB via Google News",
     "date": "2026-12-27T19:31:37.000Z",
     "category": "govt"
+   },
+   {
+    "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+    "summary": "The incident had no ​impact ‌on the bank’s operations ‌or business ​continuity",
+    "link": "https://www.thehindu.com/business/Industry/axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/article71862963.ece",
+    "source": "The Hindu",
+    "date": "2026-12-27T19:18:23.000Z",
+    "category": "business"
    },
    {
     "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -4508,14 +4544,6 @@
     "category": "business"
    },
    {
-    "title": "Exclusive| Huma Qureshi: Initially being called unconventional was wonderful, labels are restrictive",
-    "summary": "After a busy year spanning three film releases, entrepreneurship and producing, Huma Qureshi says she wants roles across the spectrum",
-    "link": "https://www.hindustantimes.com/htcity/cinema/exclusive-huma-qureshi-initially-being-called-unconventional-was-wonderful-labels-are-restrictive-101798396365631.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-27T18:49:01.000Z",
-    "category": "entertainment"
-   },
-   {
     "title": "US northeast braces for another powerful winter storm",
     "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
     "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
@@ -4524,33 +4552,11 @@
     "category": "scitech"
    },
    {
-    "title": "PM Modi calls on States to tap into opportunities from recent FTAs",
-    "summary": "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse",
-    "link": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece",
-    "source": "The Hindu",
-    "date": "2026-12-27T17:42:17.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/pm-modi-asks-states-to-frame-district-level-strategies-to-tap-fta-opportunities/articleshow/137085639.cms"
-     }
-    ],
-    "category": "business"
-   },
-   {
-    "title": "IUI vs IVF: Understanding the differences, success rates, and which fertility treatment may be right for you",
-    "summary": "From procedure and cost to success rates, know how IUI and IVF differ and which factors influence fertility treatment choices.",
-    "link": "https://www.hindustantimes.com/lifestyle/health/iui-vs-ivf-understanding-the-differences-success-rates-and-which-fertility-treatment-may-be-right-for-you-101798356312948.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-27T15:30:32.000Z",
-    "category": "health"
-   },
-   {
-    "title": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi - Press Information Bureau",
-    "summary": "PM chairs Sixth National Conference of Chief Secretaries in New Delhi Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PRllMZGItZ01Oa0tvZG5FTFpIQ1E1eFJ4OTZGSUxnOV90OGM1VDd1SnlkWGI5LUd6aGFYUGhJWURLSEl6U3FPM1IzQ1lrdGR6aUk4U2dvQnNTaU1uaXIySW1nOEliZkFRWnRR?oc=5",
+    "title": "Photo Album - Press Information Bureau",
+    "summary": "Photo Album Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HNjYtVHUtRXJyRFhXS1BobnU2VHhuc1dxSHp4b196TEJXZ0NXSjFrR3UwUlQ1WERHWkxnYkVGT2o4cVR0WDQyODdwOTlub1FhekZKdllZWTNIcnZSZ1l3cU5qdHgwSTBBVmtkNnYyS1NicUE?oc=5",
     "source": "PIB via Google News",
-    "date": "2026-12-27T14:50:00.000Z",
+    "date": "2026-12-27T15:57:24.000Z",
     "category": "govt"
    }
   ]

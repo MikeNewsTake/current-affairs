@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T23:39:42.844Z",
+ "updated": "2026-12-27T00:08:17.269Z",
  "categories": {
   "national": [
+   {
+    "title": "PM Modi pays tribute to Sahibzadas, says their courage and sacrifice will continue to inspire people",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/pm-modi-pays-tribute-to-sahibzadas-says-their-courage-and-sacrifice-will-continue-to-inspire-people/articleshow/137073095.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:55:20.000Z"
+   },
+   {
+    "title": "J&K weather chaos: Srinagar flights hit, passengers stranded, special trains run",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/story/jk-weather-havoc-srinagar-flights-hit-passengers-stranded-special-trains-deployed-3069264-2026-12-27?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-26T23:49:46.000Z"
+   },
    {
     "title": "RJD trio backed delimitation Bill, Chandra Shekhar Azad ‘stayed neutral’ & Pappu Yadav reversed vote",
     "summary": "",
@@ -195,30 +209,6 @@
     "date": "2026-12-26T17:20:18.000Z"
    },
    {
-    "title": "Winter fury in Kashmir: Omar Abdullah rushes to Srinagar by train to monitor situation",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/winter-fury-in-kashmir-omar-abdullah-rushes-to-srinagar-by-train-to-monitor-situation/articleshow/137066697.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T16:52:33.000Z"
-   },
-   {
-    "title": "10 Assam workers killed in Meghalaya rat-hole mine blast, several feared trapped",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/story/meghalaya-coal-mine-blast-kills-10-assam-workers-others-feared-trapped-3069204-2026-12-26?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-26T16:34:39.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/india/meghalaya-mine-blast-many-still-trapped-after-nine-bodies-recovered/articleshow/137065225.cms"
-     },
-     {
-      "source": "Hindustan Times",
-      "link": "https://www.hindustantimes.com/india-news/they-chose-coal-mafia-over-workers-lives-rahul-gandhi-as-7-workers-killed-in-meghalaya-rat-hole-mine-101798280568842.html"
-     }
-    ]
-   },
-   {
     "title": "1 killed as SUV chases, repeatedly rams into another car in south Delhi road-rage incident; 2 held",
     "summary": "The front-seat passenger in the Kia Sonet sustained serious head injuries and subsequently, died during treatment.",
     "link": "https://www.hindustantimes.com/india-news/1-killed-as-suv-chases-repeatedly-rams-into-another-car-in-south-delhi-road-rage-incident-2-held-101798302331051.html",
@@ -335,6 +325,52 @@
   ],
   "international": [
    {
+    "title": "Israeli military says it struck Hezbollah’s chief of staff",
+    "summary": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+    "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T23:51:25.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/israel-says-it-struck-hezbollah-chief-of-staff-in-attack-near-beirut-3069267-2026-12-27?utm_source=rss"
+     }
+    ]
+   },
+   {
+    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-26T23:50:12.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/13-police-personnel-injured-as-pro-netanyahu-protesters-clash-with-officers-in-tel-aviv-3069269-2026-12-27?utm_source=rss"
+     }
+    ]
+   },
+   {
+    "title": "Man kills woman, 3 children in Florida apartment, calls 911 to confess",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/us-news/story/florida-mass-killing-man-kills-woman-and-three-children-in-st-petersburg-apartment-3069270-2026-12-27?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-26T23:49:07.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/florida-apartment-stabbing-many-killed/article71860228.ece"
+     }
+    ]
+   },
+   {
+    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+    "summary": "A sea of shouting protesters spilt onto Tel Aviv’s main highway after police, who deployed 2,000 officers, had closed it",
+    "link": "https://www.thehindu.com/news/international/israels-latest-anti-government-protest-turns-violent-as-new-leader-warns-against-incitement/article71860346.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T23:49:06.000Z"
+   },
+   {
     "title": "Widower's $299,710 debt cut to $4,000 after daughter finds loan data on late mother's computer",
     "summary": "A Texas appeals court has reduced a widower's repayment order from $299,710.63 to $4,000 after finding that his late wife's estate could not prove most of the alleged loans. Her daughter had relied on spreadsheets found…",
     "link": "https://timesofindia.indiatimes.com/world/us/a-texas-widower-was-ordered-to-repay-299710-63-to-his-late-wifes-estate-after-her-daughter-found-a-spreadsheet-of-loans-on-her-computer-judges-have-now-upheld-only-4000-the-sum-on-a-note-he-signed/articleshow/137034979.cms",
@@ -354,19 +390,6 @@
     "link": "https://timesofindia.indiatimes.com/world/us/miamis-seabirds-lost-their-natural-nesting-grounds-and-adapted-to-gravel-rooftops-now-redevelopment-is-threatening-those-shelters-too-as-a-rescue-centre-expects-to-treat-3300-animals-this-year/articleshow/137018600.cms",
     "source": "Times of India",
     "date": "2026-12-26T23:25:00.000Z"
-   },
-   {
-    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
-    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-26T23:19:31.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/story/13-police-personnel-injured-as-pro-netanyahu-protesters-clash-with-officers-in-tel-aviv-3069269-2026-12-27?utm_source=rss"
-     }
-    ]
    },
    {
     "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
@@ -404,24 +427,24 @@
     "date": "2026-12-26T22:25:00.000Z"
    },
    {
-    "title": "Israeli military says it struck Hezbollah chief of staff near Beirut",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/israel-says-it-struck-hezbollah-chief-of-staff-in-attack-near-beirut-3069267-2026-12-27?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-26T22:04:57.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece"
-     }
-    ]
-   },
-   {
     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-26T21:38:10.000Z"
+   },
+   {
+    "title": "Iraq's Kataeb Hezbollah claims it targeted U.S. base in Kuwait",
+    "summary": "The attack was the first to be claimed by the group since April, when a ceasefire was agreed between Iran and the U.S. in the wider West Asia war but later broke down.",
+    "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T21:30:47.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss"
+     }
+    ]
    },
    {
     "title": "Two Kobe Bryant cards with matching jersey patches reunite at auction, fetch $610,000",
@@ -457,6 +480,13 @@
     "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-26T20:33:37.000Z"
+   },
+   {
+    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-26T19:03:59.000Z"
    },
    {
     "title": "Zelensky Warns Of Possible \"Massive\" Russian Strikes Before New Year",
@@ -532,20 +562,6 @@
     "link": "https://www.thehindu.com/news/international/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats/article71860041.ece",
     "source": "The Hindu",
     "date": "2026-12-26T16:45:26.000Z"
-   },
-   {
-    "title": "Israeli strikes in Gaza kill eight people, Palestinian officials say",
-    "summary": "At least 57 Palestinians have been killed in attacks since Gadi Eisenkot ​took office, among them ‌at least seven children and four women, according to Palestinian health officials",
-    "link": "https://www.thehindu.com/news/international/israeli-forces-kill-people-in-gaza-civil-defence/article71859466.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T15:40:25.000Z"
-   },
-   {
-    "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
-    "summary": "South Korea's Defence Ministry in May officially announced plans to build conventionally armed, nuclear-propelled submarines fueled by low-enriched uranium from the United States",
-    "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T15:32:40.000Z"
    },
    {
     "title": "Attacks, Arson, Blockades: Violence In Bangladesh Ahead Of Sheikh Hasina's Homecoming",
@@ -658,26 +674,6 @@
     ]
    },
    {
-    "title": "Iran-backed Iraq militia claims attack on US base in Kuwait",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/iran-backed-iraqi-militia-kataib-hezbollah-claims-attack-on-us-base-in-kuwait-3068948-2026-12-26?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-26T00:10:25.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/iraqs-kataeb-hezbollah-claims-it-targeted-us-base-in-kuwait/article71857447.ece"
-     }
-    ]
-   },
-   {
-    "title": "Indian-origin man kills wife with sledgehammer in US. Then sleeps beside body",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/indian-origin-man-charged-with-killing-wife-at-home-13-year-old-daughter-found-unharmed-3068943-2026-12-26?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-25T23:20:08.000Z"
-   },
-   {
     "title": "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
     "summary": "Awami League’s formal announcement urged the party supporters to reach Benapole Land Port to receive her and called on people from all corners of Bangladesh to raise their voices seeking her return home",
     "link": "https://www.thehindu.com/news/international/hasina-announces-december-28-return-to-bangladesh/article71856691.ece",
@@ -700,6 +696,13 @@
    }
   ],
   "sports": [
+   {
+    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+    "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T23:41:23.000Z"
+   },
    {
     "title": "'You have to think to change something' - Maresca on Donnarumma error",
     "summary": "Enzo Maresca admits he is considering Gianluigi Donnarumma's future as Manchester City's starting goalkeeper, after the Italian made another mistake which led to a goal during his side's 2-1 win over Newcastle United in…",
@@ -762,13 +765,6 @@
     "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2026-12-26T22:00:02.000Z"
-   },
-   {
-    "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-    "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-26T21:16:32.000Z"
    },
    {
     "title": "Shafali Verma stars as India kick off Champions Trophy preps with Benoni T20I win",
@@ -1627,6 +1623,13 @@
   ],
   "health": [
    {
+    "title": "It could be another bumpy year for the health service as 2027 approaches",
+    "summary": "As Northern Ireland prepares to head to the polls, what are the biggest challenges and changes facing the health service in 2027?",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-27T00:00:09.000Z"
+   },
+   {
     "title": "Wait for the sun before counting steps, doctors advise",
     "summary": "Chilly mornings and warmer afternoons are raising respiratory concerns, with pulmonologists advising early risers, particularly senior citizens and those with existing lung conditions, to take precautions",
     "link": "https://www.thehindu.com/news/national/telangana/wait-for-the-sun-before-counting-steps-doctors-advise/article71859560.ece",
@@ -1898,13 +1901,6 @@
     "link": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece",
     "source": "The Hindu",
     "date": "2026-12-25T03:41:09.000Z"
-   },
-   {
-    "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-    "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-25T00:06:55.000Z"
    }
   ],
   "editorials": [
@@ -3400,12 +3396,32 @@
   ],
   "city-chennai": [
    {
-    "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
-    "summary": "The three-day art and cultural festival scheduled to be held in Madurai from January 12 to 14, 2027 will showcase T.N.’s traditional arts and crafts and provide a vibrant platform for artisans, farmers and youth to…",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T17:47:04.000Z",
-    "event": true
+    "title": "Escaped US prisoner held near sugarcane field near Cuddalore after drone-assisted search",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/escaped-us-prisoner-held-near-sugarcane-field-near-cuddalore-after-drone-assisted-search/articleshow/137069998.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:47:00.000Z"
+   },
+   {
+    "title": "Defeat BJP-RSS ideological offensive, Raja tells cadres at party’s 102nd foundation day",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/defeat-bjp-rss-ideological-offensive-raja-tells-cadres-at-partys-102nd-foundation-day/articleshow/137069932.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:43:00.000Z"
+   },
+   {
+    "title": "NIOT plans coastal observatories to improve cyclone tracking",
+    "summary": "To measure winds, clouds and ocean conditions",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/niot-plans-coastal-observatories-to-improve-cyclone-tracking/articleshow/137069966.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:31:00.000Z"
+   },
+   {
+    "title": "Centre signs MoUs with Sri Aurobindo Ashram Trust, Sri Aurobindo Society in Puducherry under NMBA",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/centre-signs-mous-with-sri-aurobindo-ashram-trust-sri-aurobindo-society-in-puducherry-under-nmba/articleshow/137069871.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:25:00.000Z"
    },
    {
     "title": "Villagers block Chennai-Tirupati highway demanding underpass near Tiruvallur",
@@ -3422,11 +3438,39 @@
     "date": "2026-12-26T20:16:00.000Z"
    },
    {
+    "title": "Evictions may clear the way, but keeping footpaths accessible is Chennai Corporation’s real test",
+    "summary": "Officials are concerned that vendors could return without sustained enforcement and viable alternatives to protect their livelihoods; Sameeran says the Corporation is holding talks with vendors and associations and had…",
+    "link": "https://www.thehindu.com/news/cities/chennai/evictions-may-clear-the-way-but-keeping-footpaths-accessible-is-chennai-corporations-real-test/article71849340.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T19:26:51.000Z"
+   },
+   {
+    "title": "Metrowater expands odour control measures in 46 more sewage pumping stations across Chennai",
+    "summary": "The project is nearing completion at about 20 sewage pumping stations, and would be ready by February",
+    "link": "https://www.thehindu.com/news/cities/chennai/metrowater-expands-odour-control-measures-in-46-more-sewage-pumping-stations-across-chennai/article71859151.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T19:07:12.000Z"
+   },
+   {
     "title": "Ours is a Made in India Constitution: Justice Ramasubramanian",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/chennai/ours-is-a-made-in-india-constitution-justice-ramasubramanian/articleshow/137068310.cms",
     "source": "Times of India",
     "date": "2026-12-26T17:35:22.000Z"
+   },
+   {
+    "title": "Man robbed of ₹40.50 lakh near Egmore; police launches investigation",
+    "summary": "The police are examining CCTV camera footage from the area to identify the men, and establish their escape route",
+    "link": "https://www.thehindu.com/news/cities/chennai/man-robbed-of-4050-lakh-near-egmore-police-launches-investigation/article71859102.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T17:18:04.000Z"
+   },
+   {
+    "title": "Shrinking scope: why hiring has slowed down on Tamil Nadu campuses",
+    "summary": "The campus hiring is under way across colleges and universities, but the number tells a story different from the hiring boom Tamil Nadu witnessed in the last two decades. Mass recruitment has more or less vanished as…",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T17:06:46.000Z"
    },
    {
     "title": "15 roads in Tondiarpet, including Manali High Road, to be upgraded under CM Mission",
@@ -3462,20 +3506,6 @@
     "link": "https://www.thehindu.com/news/cities/chennai/rdcs-inspect-ongoing-works-in-central-south-chennai/article71859697.ece",
     "source": "The Hindu",
     "date": "2026-12-26T15:03:51.000Z"
-   },
-   {
-    "title": "Metrowater expands odour control measures in 46 more sewage pumping stations across Chennai",
-    "summary": "The project is nearing completion at about 20 sewage pumping stations, and would be ready by February",
-    "link": "https://www.thehindu.com/news/cities/chennai/metrowater-expands-odour-control-measures-in-46-more-sewage-pumping-stations-across-chennai/article71859151.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T13:42:41.000Z"
-   },
-   {
-    "title": "Man robbed of ₹40.50 lakh near Egmore; police launches investigation",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/chennai/man-robbed-of-4050-lakh-near-egmore-police-launches-investigation/article71859102.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T13:35:39.000Z"
    },
    {
     "title": "Ramakrishna Mission Vivekananda College introduces vocational music course",
@@ -3644,41 +3674,6 @@
     "link": "https://www.thehindu.com/news/cities/chennai/307-cases-booked-for-drunken-driving-in-chennai-36-vehicles-seized-for-rash-and-speeding/article71855778.ece",
     "source": "The Hindu",
     "date": "2026-12-25T18:36:46.000Z"
-   },
-   {
-    "title": "Crow deaths resurface in Adyar park for the third time this year",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/crow-deaths-resurface-in-adyar-park-for-the-third-time-this-year/articleshow/137047154.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T18:17:55.000Z"
-   },
-   {
-    "title": "First responder bike ambulances in T.N. handle over 2.50 lakh cases since 2016",
-    "summary": "On an average, the fleet handles 1,593 cases per month, according to official data",
-    "link": "https://www.thehindu.com/news/cities/chennai/first-responder-bike-ambulances-handle-over-250-lakh-cases-since-2016/article71841779.ece",
-    "source": "The Hindu",
-    "date": "2026-12-25T16:28:53.000Z"
-   },
-   {
-    "title": "Brain dead Ambur youth’s organ donation gives new lease of life to patients",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/brain-dead-ambur-youths-organ-donation-gives-new-lease-of-life-to-patients/articleshow/137044831.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:59:39.000Z"
-   },
-   {
-    "title": "Chennai man facing 50 cases arrested in Puducherry",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/chennai-man-facing-50-cases-arrested-in-puducherry/articleshow/137044101.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:14:21.000Z"
-   },
-   {
-    "title": "Former minister T R B Rajaa questions TN govt over ACME’s exit from Tuticorin green hydrogen project",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/former-minister-t-r-b-rajaa-questions-tn-govt-over-acmes-exit-from-tuticorin-green-hydrogen-project/articleshow/137043900.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T15:07:18.000Z"
    }
   ],
   "city-kolkata": [
@@ -3689,6 +3684,13 @@
     "source": "The Hindu",
     "date": "2026-12-26T03:48:27.000Z",
     "event": true
+   },
+   {
+    "title": "Man passes away after drinking session row",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/man-passes-away-after-drinking-session-row/articleshow/137069991.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:47:00.000Z"
    },
    {
     "title": "Transport takes a hit as drivers go on flash strike",
@@ -3838,13 +3840,6 @@
     "date": "2026-12-26T10:47:18.000Z"
    },
    {
-    "title": "She wants to become a surrogate for her younger sister, but is 4 years over the age limit; now, she has approached Calcutta high court",
-    "summary": "A 39-year-old woman approached the Calcutta High Court seeking permission to become her sister’s surrogate. Her younger sister and brother-in-law could not conceive naturally or through IVF because of history. After…",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/she-wants-to-become-a-surrogate-for-her-younger-sister-but-is-4-years-over-the-age-limit-now-she-has-approached-calcutta-high-court/articleshow/137056803.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T08:06:30.000Z"
-   },
-   {
     "title": "Dewatering begins at Chinakuri mine, 36 recovered bodies handed over",
     "summary": "Identities of 36 bodies of workers recovered from the mine have been confirmed through DNA profiling, and their mortal remains handed over to their respective families, says District Magistrate",
     "link": "https://www.thehindu.com/news/national/west-bengal/dewatering-begins-at-chinakuri-mine-36-recovered-bodies-handed-over/article71857007.ece",
@@ -3902,6 +3897,20 @@
    }
   ],
   "city-pune": [
+   {
+    "title": "Vijay Stambh at Koregaon Bhima gets first-ever scientific facelift ahead of Jan 1 annual congregation",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/vijay-stambh-at-koregaon-bhima-gets-first-ever-scientific-facelift-ahead-of-jan-1-annual-congregation/articleshow/137069936.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:44:00.000Z"
+   },
+   {
+    "title": "Man suffers bullet injuries in firing at Kalyaninagar pub’s parking",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/man-suffers-bullet-injuries-in-firing-at-kalyaninagar-pubs-parking/articleshow/137069940.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:44:00.000Z"
+   },
    {
     "title": "Nearly 49,000 wills registered in Maharashtra in 9 months; Mumbai, Pune lead tally",
     "summary": "",
@@ -4027,23 +4036,16 @@
     "link": "https://timesofindia.indiatimes.com/city/pune/villagers-in-rural-pune-begin-to-build-small-check-dams-hold-on-to-hope-as-drought-fears-loom-over-daund/articleshow/137048315.cms",
     "source": "Times of India",
     "date": "2026-12-25T22:44:00.000Z"
-   },
-   {
-    "title": "Pune mayor appeals to city residents to install aerators on taps at home to reduce water wastage",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/pune-mayor-appeals-to-city-residents-to-install-aerators-on-taps-at-home-to-reduce-water-wastage/articleshow/137048304.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T22:29:00.000Z"
-   },
-   {
-    "title": "Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT",
-    "summary": "Tribunal Hearing PIL Over Rising Pollution Concerns In Waterbody",
-    "link": "https://timesofindia.indiatimes.com/city/pune/excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-be-completed-in-7-days-pmc-tells-ngt/articleshow/137048297.cms",
-    "source": "Times of India",
-    "date": "2026-12-25T22:28:00.000Z"
    }
   ],
   "city-hyderabad": [
+   {
+    "title": "Year-end pilgrim rush grips Tirumala for second day, wait hits 48 hours",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/year-end-pilgrim-rush-grips-tirumala-for-second-day-wait-hits-48-hours/articleshow/137069968.cms",
+    "source": "Times of India",
+    "date": "2026-12-26T23:46:00.000Z"
+   },
    {
     "title": "EAGLE swoops on Rs 139 crore assets linked to drug trade in Telangana",
     "summary": "",
@@ -4190,13 +4192,6 @@
     "link": "https://www.thehindu.com/news/national/telangana/meeseva-records-over-269-crore-transactions-in-state-in-2026/article71859448.ece",
     "source": "The Hindu",
     "date": "2026-12-26T18:05:21.000Z"
-   },
-   {
-    "title": "Jagga Reddy condemns ‘insult’ of Rahul Gandhi by BJP",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/jagga-reddy-condemns-insult-of-rahul-gandhi-by-bjp/articleshow/137067782.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T17:45:00.000Z"
    },
    {
     "title": "Students from across India take part in ABVP procession in Hyderabad",
@@ -4546,20 +4541,64 @@
     "brief": "Finland recently shot down a suspected missile and is now investigating a fresh airspace breach by a Russian plane near Porvoo. The Finnish defence ministry takes these suspected territorial violations very seriously."
    },
    {
-    "title": "Widower's $299,710 debt cut to $4,000 after daughter finds loan data on late mother's computer",
-    "summary": "A Texas appeals court has reduced a widower's repayment order from $299,710.63 to $4,000 after finding that his late wife's estate could not prove most of the alleged loans. Her daughter had relied on spreadsheets found…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-texas-widower-was-ordered-to-repay-299710-63-to-his-late-wifes-estate-after-her-daughter-found-a-spreadsheet-of-loans-on-her-computer-judges-have-now-upheld-only-4000-the-sum-on-a-note-he-signed/articleshow/137034979.cms",
+    "title": "It could be another bumpy year for the health service as 2027 approaches",
+    "summary": "As Northern Ireland prepares to head to the polls, what are the biggest challenges and changes facing the health service in 2027?",
+    "link": "https://www.bbc.co.uk/news/articles/ckj05llp957ro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-27T00:00:09.000Z",
+    "category": "health"
+   },
+   {
+    "title": "PM Modi pays tribute to Sahibzadas, says their courage and sacrifice will continue to inspire people",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/pm-modi-pays-tribute-to-sahibzadas-says-their-courage-and-sacrifice-will-continue-to-inspire-people/articleshow/137073095.cms",
     "source": "Times of India",
-    "date": "2026-12-26T23:29:00.000Z",
+    "date": "2026-12-26T23:55:20.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Israeli military says it struck Hezbollah’s chief of staff",
+    "summary": "The strike in the ‌Mount Lebanon ​area was the closest ⁠to the capital since Israel ‌and Hezbollah agreed to a U.S.-brokered ceasefire in June",
+    "link": "https://www.thehindu.com/news/international/israeli-military-says-it-struck-senior-hezbollah-member/article71860237.ece",
+    "source": "The Hindu",
+    "date": "2026-12-26T23:51:25.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/israel-says-it-struck-hezbollah-chief-of-staff-in-attack-near-beirut-3069267-2026-12-27?utm_source=rss"
+     }
+    ],
     "category": "international"
    },
    {
-    "title": "California condor Milagra returns to wild after lead poisoning treatment",
-    "summary": "Milagra, a California condor rescued as an egg during avian flu, was released in Arizona. She hatched in 2023 after her mother died and was raised at a breeding centre. Her release marked the first of a condor raised…",
-    "link": "https://timesofindia.indiatimes.com/science/wildlife/meet-milagra-the-california-condor-rescued-as-an-egg-in-2023-after-her-mother-died-of-bird-flu-and-her-father-incubated-it-alone-now-three-years-old-she-has-returned-to-the-wild-after-treatment-for-lead-exposure/articleshow/137037213.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T23:27:00.000Z",
+    "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-26T23:50:12.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/13-police-personnel-injured-as-pro-netanyahu-protesters-clash-with-officers-in-tel-aviv-3069269-2026-12-27?utm_source=rss"
+     }
+    ],
     "category": "international"
+   },
+   {
+    "title": "J&K weather chaos: Srinagar flights hit, passengers stranded, special trains run",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/story/jk-weather-havoc-srinagar-flights-hit-passengers-stranded-special-trains-deployed-3069264-2026-12-27?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-26T23:49:46.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+    "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+    "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2026-12-26T23:41:23.000Z",
+    "category": "sports"
    },
    {
     "title": "Police beef up security at Salman's home for birthday- WATCH",
@@ -4578,28 +4617,6 @@
     "category": "sports"
    },
    {
-    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-    "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2026-12-26T22:37:47.000Z",
-    "category": "sports"
-   },
-   {
-    "title": "RJD trio backed delimitation Bill, Chandra Shekhar Azad ‘stayed neutral’ & Pappu Yadav reversed vote",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/rjd-trio-backed-delimitation-bill-chandra-shekhar-azad-stayed-neutral-pappu-yadav-reversed-vote/articleshow/137072787.cms",
-    "source": "Times of India",
-    "date": "2026-12-26T22:29:33.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/india/story/pappu-yadav-misa-bharti-womens-reservation-delimitation-bill-nine-opposition-mps-voted-in-favour-lok-sabha-record-3069245-2026-12-26?utm_source=rss"
-     }
-    ],
-    "category": "national"
-   },
-   {
     "title": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal - Press Information Bureau",
     "summary": "Update on Explosion at Chinakuri No. 3 Colliery in West Bengal Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc25ha0ZJb2VZdjFMRm90SzlnTjVIS21BU0pmUEtwVEdMcnFtTjlILXI4Vm5wcUNTWjJqeEdHOVY0ODBaYkY0X0g2bktsYWlBOHZPVGtQT3dya2RoalN1bmhjS19Ta2t6VzBjRF85TXZNNmJYdEV1RlJaWkN6eGQ5WmdB?oc=5",
@@ -4614,14 +4631,6 @@
     "source": "Times of India",
     "date": "2026-12-26T21:44:15.000Z",
     "category": "entertainment"
-   },
-   {
-    "title": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
-    "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
-    "source": "The Hindu",
-    "date": "2026-12-26T21:42:31.000Z",
-    "category": "national"
    },
    {
     "title": "Citizen's Corner - Press Information Bureau",
@@ -4654,14 +4663,6 @@
     "source": "BBC News",
     "date": "2026-12-26T15:12:08.000Z",
     "category": "scitech"
-   },
-   {
-    "title": "From brisk walking to strength training, which exercises are most effective for healthy weight loss",
-    "summary": "From burning calories to building muscle, here’s how different workouts can support your weight loss journey.",
-    "link": "https://www.hindustantimes.com/lifestyle/health/from-brisk-walking-to-strength-training-which-exercises-are-most-effective-for-healthy-weight-loss-101798280704979.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-26T14:26:43.000Z",
-    "category": "health"
    },
    {
     "title": "iPhone 18 Pro, iPhone 17 and MacBooks get discounts in Vijay Sales Apple Days sale",

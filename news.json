@@ -1,7 +1,14 @@
 {
- "updated": "2026-12-31T23:15:30.370Z",
+ "updated": "2026-12-31T23:47:07.016Z",
  "categories": {
   "national": [
+   {
+    "title": "With SP offering just 45 seats, talks may see Rahul Gandhi stepping in",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:17:31.000Z"
+   },
    {
     "title": "Naxal incidents reported from just 7 districts in 2026, down from 76 in 2013",
     "summary": "",
@@ -106,13 +113,6 @@
     ]
    },
    {
-    "title": "January to March to see normal rain, to be favourable for rabi crops",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/india/january-to-march-to-see-normal-rain-to-be-favourable-for-rabi-crops/articleshow/137210144.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T20:31:09.000Z"
-   },
-   {
     "title": "Situation really bad: Gurez villager who raised avalanche alert recounts horror",
     "summary": "",
     "link": "https://www.indiatoday.in/india/story/situation-really-bad-villager-who-alerted-authorities-about-gurez-avalanche-recounts-horror-3072935-2027-01-01?utm_source=rss",
@@ -214,6 +214,23 @@
     "date": "2026-12-31T15:47:02.000Z"
    },
    {
+    "title": "Deadly avalanches bury gurez valley in jammu and kashmir amid harsh winter conditions",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/video/avalanches-devastate-gurez-valley-in-jammu-and-kashmir-ytvd-3072865-2026-12-31?utm_source=rss",
+    "source": "India Today",
+    "date": "2026-12-31T15:28:25.000Z",
+    "also": [
+     {
+      "source": "Frontline",
+      "link": "https://frontline.thehindu.com/photo-essay/kashmir-record-snowfall-winter-storm-humanitarian-crisis/article71872543.ece"
+     },
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/massive-avalanche-hits-jammu-and-kashmir-gurez-rescue-and-relief-ops-cm-omar-abdullah-casualties-death-toll-101798703056797.html"
+     }
+    ]
+   },
+   {
     "title": "Gurez tragedy brings back memories of past avalanches that wreaked havoc in Himalayas",
     "summary": "The Gurez tragedy adds to a series of avalanches in the Himalayan belt. Here is a look at some of the deadliest avalanches to strike the region in recent years.",
     "link": "https://www.hindustantimes.com/india-news/gurez-tragedy-brings-back-memories-of-past-avalanches-that-wreaked-havoc-in-himalayas-101798725450692.html",
@@ -228,13 +245,6 @@
     "date": "2026-12-31T15:24:03.000Z"
    },
    {
-    "title": "Samajwadi Party and Congress face seat-sharing challenges ahead of Uttar Pradesh 2027 elections with alliance tensions rising",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/video/samajwadi-party-and-congress-face-seat-sharing-dispute-ahead-of-uttar-pradesh-2027-elections-ytvd-3072862-2026-12-31?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-31T15:17:10.000Z"
-   },
-   {
     "title": "‘Deeply saddening’: Rahul Gandhi expresses grief over Gurez avalanche deaths",
     "summary": "\"I pray for the safe and swift recovery of those who have gone missing in the avalanche,” he said.",
     "link": "https://www.hindustantimes.com/india-news/deeply-saddening-rahul-gandhi-expresses-grief-over-gurez-avalanche-deaths-101798721950215.html",
@@ -247,6 +257,13 @@
     "link": "https://www.hindustantimes.com/india-news/naidu-orders-comprehensive-probe-into-telugu-students-death-at-jnu-101798723090519.html",
     "source": "Hindustan Times",
     "date": "2026-12-31T15:13:15.000Z"
+   },
+   {
+    "title": "Bangladesh police stop march to Indian High Commission over Hasina in Dhaka",
+    "summary": "The protest came three days after former Bangladesh prime minister Sheikh Hasina and hundreds of members of her Awami League party tried to return home.",
+    "link": "https://www.hindustantimes.com/india-news/bangladesh-police-stop-march-to-indian-high-commission-over-sheikh-hasina-in-dhaka-101798728856573.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-31T15:11:44.000Z"
    },
    {
     "title": "Avalanche wipes out naldi village in jammu and kashmir, rescue efforts suspended amid heavy snowfall",
@@ -320,26 +337,91 @@
     "link": "https://frontline.thehindu.com/the-nation/pujarini-pradhan-bengal-influencer/article71830401.ece",
     "source": "Frontline",
     "date": "2026-12-31T08:46:49.000Z"
-   },
-   {
-    "title": "Jammu and Kashmir avalanche LIVE: Modi speaks to CM Abdullah, assures Centre’s support as 31 bodies recovered in Gurez",
-    "summary": "Jammu and Kashmir avalanche LIVE: PM Modi spoke with CM Omar Abdullah, lieutenant governor of J-K and lieutenant governor of Ladakh and took stock of the avalanche and weather related issues on Thursday. Earlier, the…",
-    "link": "https://www.hindustantimes.com/india-news/jammu-kashmir-gurez-avalanche-live-rescue-operations-bandipora-omar-abdullah-101798703904337.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-31T08:17:38.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/india/video/avalanches-devastate-gurez-valley-in-jammu-and-kashmir-ytvd-3072865-2026-12-31?utm_source=rss"
-     },
-     {
-      "source": "Frontline",
-      "link": "https://frontline.thehindu.com/photo-essay/kashmir-record-snowfall-winter-storm-humanitarian-crisis/article71872543.ece"
-     }
-    ]
    }
   ],
   "international": [
+   {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-31T23:45:47.000Z"
+   },
+   {
+    "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+    "summary": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on…",
+    "link": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T23:37:08.000Z"
+   },
+   {
+    "title": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+    "summary": "The conflict in the region has severely limited efforts to combat the spread of the deadly virus, as well as other humanitarian efforts",
+    "link": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T23:32:02.000Z"
+   },
+   {
+    "title": "Illinois woman wins appeal after debt buyer fails to prove $22,799 credit card debt",
+    "summary": "An Illinois appeals court has overturned a $20,018.95 jury award against a woman sued over an unpaid credit card account. The judges found that debt buyer LVNV Funding had not properly established the reliability of…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-debt-buying-company-told-an-illinois-jury-that-a-woman-owed-22799-04-on-a-credit-card-account-it-had-acquired-she-was-ordered-to-pay-20018-95-but-appeals-judges-have-now-thrown-out-the-verdict-over-its-paperwork/articleshow/137163420.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:30:00.000Z"
+   },
+   {
+    "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+    "summary": "Mr. Zeldin replaces ‌Michael ⁠Waltz, whom Mr. Trump earlier ⁠this month chose as the third White House Press Secretary of his second term",
+    "link": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T23:28:26.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/trump-announces-lee-zeldin-as-acting-us-ambassador-to-un-12536579#publisher=newsstand"
+     }
+    ]
+   },
+   {
+    "title": "Psychology says children who turn ordinary moments into elaborate stories may have an active imagination",
+    "summary": "Children often turn everyday experiences into stories, using characters and events to organise ideas and practise language. Research suggests children with imaginary companions create richer narratives, though their…",
+    "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/psychology-says-children-who-turn-ordinary-moments-into-elaborate-stories-may-have-an-active-imagination-what-does-making-up-stories-reveal-about-creativity-and-emotional-development/articleshow/137169511.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:28:00.000Z"
+   },
+   {
+    "title": "Missouri Couple Discover 23-Foot Water-Filled Well Beneath Bedroom Floor Before Baby's Arrival",
+    "summary": "Jesse and Jared Massey discovered a water-filled well beneath their bedroom while preparing space for their daughter. Jared fell when the floor collapsed, but he landed on a rotten subfloor and escaped injury. The well…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-missouri-couple-were-moving-furniture-before-their-baby-arrives-when-the-husband-fell-through-the-bedroom-floor-beneath-it-was-a-23-foot-well-full-of-water-that-they-had-slept-above-every-night/articleshow/137167342.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:26:00.000Z"
+   },
+   {
+    "title": "Macron says in his farewell New Year’s Eve address that ’history will judge’ his 10 years in power",
+    "summary": "Mr. Macron reflected on his 10 years in power, acknowledging some failures",
+    "link": "https://www.thehindu.com/news/international/macron-says-in-his-farewell-new-years-eve-address-that-history-will-judge-his-10-years-in-power/article71878014.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T23:25:00.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/in-new-year-address-emmanuel-macron-says-history-will-judge-his-tenure-12536528#publisher=newsstand"
+     }
+    ]
+   },
+   {
+    "title": "Afghan refugee turns mother’s struggles into a £1.5m language-learning startup",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/world/uk/an-afghan-refugee-girl-watched-her-qualified-engineer-mother-struggle-to-find-work-in-britain-and-turned-that-experience-into-a-language-learning-start-up-that-raised-over-1-5-million/articleshow/137192849.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:24:00.000Z"
+   },
+   {
+    "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+    "summary": "Mr. Trump urges “investigation ‌and ⁠enforcement of the Communist Control Act ⁠against persons and organizations involved with the Communist Cuban Regime”",
+    "link": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T23:20:27.000Z"
+   },
    {
     "title": "Massachusetts Firefighter Suspended Over Pothole Email Wins Free Speech Ruling in Court",
     "summary": "Boston firefighter James Riley was suspended for emailing about pavement outside his station. Judge Allison Burroughs ruled the email concerned public safety and was protected citizen speech under the First Amendment…",
@@ -370,7 +452,7 @@
    },
    {
     "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-    "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+    "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
     "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-31T22:01:34.000Z"
@@ -381,13 +463,6 @@
     "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-31T21:46:27.000Z"
-   },
-   {
-    "title": "Trump Announces Lee Zeldin As Acting US Ambassador To UN",
-    "summary": "President Donald Trump announced Thursday that Environmental Protection Agency Administrator Lee Zeldin will also serve as acting US ambassador to the United Nations, filling a post left vacant after Trump picked Mike…",
-    "link": "https://www.ndtv.com/world-news/trump-announces-lee-zeldin-as-acting-us-ambassador-to-un-12536579#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-31T21:38:38.000Z"
    },
    {
     "title": "Liberia-Flagged Ship Carrying 13 Indians Attacked In Hormuz, 2 Missing",
@@ -418,13 +493,6 @@
     "date": "2026-12-31T21:09:02.000Z"
    },
    {
-    "title": "In New Year Farewell Address, Macron Says \"History Will Judge\" His Tenure",
-    "summary": "French President Emmanuel Macron said he will hand over power to his successor in May. The French Constitution bars him from seeking a third consecutive term.",
-    "link": "https://www.ndtv.com/world-news/in-new-year-address-emmanuel-macron-says-history-will-judge-his-tenure-12536528#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2026-12-31T20:59:18.000Z"
-   },
-   {
     "title": "'I'd be repulsed': Trump denies receiving graphic war videos to spur Iran strikes",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/world/us/id-be-repulsed-trump-denies-receiving-graphic-war-videos-to-spur-iran-strikes/articleshow/137210271.cms",
@@ -439,39 +507,11 @@
     "date": "2026-12-31T20:33:45.000Z"
    },
    {
-    "title": "Wisconsin car dealer to pay $260K after employees faced retaliation for reporting racial harassment",
-    "summary": "The Wisconsin dealership will pay $260,000 after settling a federal lawsuit over allegations that it targeted employees who reported racial harassment in 2024. The agreement also requires it to monitor future…",
-    "link": "https://timesofindia.indiatimes.com/world/us/wisconsin-car-dealership-employees-told-hr-about-racial-harassment-in-2024-federal-officials-alleged-one-was-fired-and-others-quit-and-the-dealership-has-now-agreed-to-pay-260000-to-settle/articleshow/137161839.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:29:00.000Z"
-   },
-   {
-    "title": "Snakebite Warning Issued: Ambulance Victoria reports 56% rise; residents urged to avoid handling snakes",
-    "summary": "Victorian farmer Russell Miller was bitten twice by a tiger snake while trying to remove it from his chicken shed. After delaying treatment, he grew dizzy, blacked out while driving and crashed into a tree near home. A…",
-    "link": "https://timesofindia.indiatimes.com/world/australia/australian-man-was-bitten-twice-by-a-tiger-snake-in-his-chicken-shed-put-the-snake-in-his-car-to-move-it-and-blacked-out-at-the-wheel-and-rescuers-later-noticed-a-bag-from-the-crash-had-begun-to-move/articleshow/137131712.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:28:00.000Z"
-   },
-   {
-    "title": "Creator questions daily homework and tests for young children as parents debate India's education system",
-    "summary": "Parenting coach Preeti Vaishnavi challenged schools’ practice of relying on parents to supervise after-school learning. She said teachers should lead instruction, with families offering support and teaching values at…",
-    "link": "https://timesofindia.indiatimes.com/life-style/parenting/moments/if-your-childrens-school-expects-you-to-study-creator-questions-daily-homework-and-tests-for-young-children-as-parents-debate-indias-education-system-there-is-just-too-much-pressure/articleshow/137167626.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:27:00.000Z"
-   },
-   {
     "title": "Maldives President faces backlash over remarks against ‘neighbour’ seemingly aimed at India",
     "summary": "Mohamed Muizzu claimed that “one neighbour” wants everything to happen the way they wanted, either by “subjugating the country” or exerting political influence",
     "link": "https://www.thehindu.com/news/international/maldives-president-faces-backlash-over-remarks-against-neighbour-seemingly-aimed-at-india/article71877855.ece",
     "source": "The Hindu",
     "date": "2026-12-31T19:26:29.000Z"
-   },
-   {
-    "title": "Couple builds home for under $100,000 with an old grain silo as their bathroom",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/world/australia/a-couple-built-their-home-using-old-railway-beams-and-salvaged-school-trusses-with-an-old-grain-silo-serving-as-their-bathroom-the-unusual-house-cost-less-than-100000/articleshow/137170690.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:25:00.000Z"
    },
    {
     "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -486,40 +526,6 @@
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2026-12-31T17:53:40.000Z"
-   },
-   {
-    "title": "'This is no way to live': Cubans call for change after US strikes",
-    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2026-12-31T17:51:20.000Z"
-   },
-   {
-    "title": "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army",
-    "summary": "A total of 23 terrorists were neutralised by the forces in the retaliatory action during the fierce clash, it said",
-    "link": "https://www.thehindu.com/news/international/23-soldiers-killed-45-terrorists-neutralised-in-security-operations-in-pakistan-army/article71877734.ece",
-    "source": "The Hindu",
-    "date": "2026-12-31T17:43:44.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms"
-     }
-    ]
-   },
-   {
-    "title": "Xi calls on more people in Taiwan to join ’reunification’ cause in New Year message",
-    "summary": "The Chinese President’s comment came as concerns grew over the fate of Taiwan, which U.S. President Donald Trump recently suggested was part of China",
-    "link": "https://www.thehindu.com/news/international/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message/article71877677.ece",
-    "source": "The Hindu",
-    "date": "2026-12-31T17:12:47.000Z"
-   },
-   {
-    "title": "Bangladesh police halt Islamist march toward Indian mission in Dhaka",
-    "summary": "Supporters of Islami Andolan Bangladesh march to protest against India’s alleged ‘interference’ in Bangladesh’s internal affairs; protesters accuse India of sheltering Hasina",
-    "link": "https://www.thehindu.com/news/international/bangladesh-police-halt-islamist-march-toward-indian-mission-in-dhaka/article71877610.ece",
-    "source": "The Hindu",
-    "date": "2026-12-31T16:50:12.000Z"
    },
    {
     "title": "350 Million iPhones Could Be Hacked Without Single Click, Unless You Update iOS",
@@ -565,6 +571,13 @@
     "link": "https://www.ndtv.com/world-news/xi-says-historic-meeting-with-trump-putin-positive-for-global-stability-12535786#publisher=newsstand",
     "source": "NDTV",
     "date": "2026-12-31T14:55:02.000Z"
+   },
+   {
+    "title": "On New Year's Eve, Bangladesh Signals Shift In Focus Beyond Sheikh Hasina For Ties",
+    "summary": "Bangladesh's State Minister for Foreign Affairs Humaiun Kobir has said ousted prime minister Sheikh Hasina is politically dead and has become irrelevant, stressing that Bangladesh-India relations did not depend on her.",
+    "link": "https://www.ndtv.com/world-news/shes-irrelevant-bangladesh-signals-shift-in-focus-beyond-sheikh-hasina-for-bilateral-ties-on-new-years-eve-12535742#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-31T14:44:09.000Z"
    },
    {
     "title": "Trump shuts door on Chinese cars until 2042 with new bill favouring US automakers",
@@ -616,25 +629,24 @@
     "date": "2026-12-31T11:12:28.000Z"
    },
    {
-    "title": "António Guterres wraps up his 10-year tenure as UN Secretary-General",
-    "summary": "After months of deadlock over the UN Secretary-General, the Security Council recommended Catherine Pollard as caretaker head, the first interim UN leader in 65 years",
-    "link": "https://www.thehindu.com/news/international/antonio-guterres-wraps-up-his-10-year-tenure-as-un-secretary-general/article71875457.ece",
-    "source": "The Hindu",
-    "date": "2026-12-31T10:51:24.000Z"
-   },
-   {
-    "title": "U.S. widens Section 232 tariffs to include refined copper, experts say Indian exports won’t be hit",
-    "summary": "India’s copper exports to the U.S. are relatively small, and refined copper makes up less than 0.5% of that amount",
-    "link": "https://www.thehindu.com/business/Economy/us-widens-section-232-tariffs-to-include-refined-copper-experts-say-indian-exports-wont-be-hit/article71876190.ece",
-    "source": "The Hindu",
-    "date": "2026-12-31T10:35:44.000Z"
-   },
-   {
     "title": "China military makes baseless Arunachal claim, a day after Pentagon report",
     "summary": "",
     "link": "https://www.indiatoday.in/world/story/china-arunachal-pradesh-claim-pentagon-report-core-interests-india-rejection-itspc-3072569-2026-12-31?utm_source=rss",
     "source": "India Today",
     "date": "2026-12-31T10:21:16.000Z"
+   },
+   {
+    "title": "'She Make Every Effort': Sheikh Hasina's Aide After Her Failed Bangladesh Return Bid",
+    "summary": "Ali said Hasina had promised her supporters in Bangladesh that she would return home in December and her homecoming attempt demonstrated she was not a fugitive, unlike the picture her political opponents and sections of…",
+    "link": "https://www.ndtv.com/world-news/she-make-every-effort-sheikh-hasinas-aide-after-her-failed-bangladesh-return-bid-12534539#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2026-12-31T10:06:16.000Z",
+    "also": [
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/sheikh-hasina-awami-accuses-tarique-rahman-muhammad-yunus-bangladesh-darkness-new-year-3072588-2026-12-31?utm_source=rss"
+     }
+    ]
    },
    {
     "title": "In anti-India rant, Muizzu talks of neighbour wanting to harm Maldives in every way",
@@ -1289,6 +1301,13 @@
   ],
   "entertainment": [
    {
+    "title": "Ahaan Panday remembers late cousin: 'See you somewhere among the stars'",
+    "summary": "Ahaan Panday paid tribute to his cousin Ronit Kanuga, remembering him as a big brother and celebrating their shared adventures with dogs, rosary peas, dirt bikes, and laughter. He wrote that Ronit had fulfilled his…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-remembers-late-cousin-ronit-kanuga-in-moving-post-see-you-somewhere-among-the-stars/articleshow/137212766.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:13:09.000Z"
+   },
+   {
     "title": "Chris Evans on decades-long friendship with Scarlett Johansson",
     "summary": "Evans praised Johansson as fearless, saying her actions taught him about navigating the entertainment industry. They first met in 2004 while filming The Perfect Score and connected despite age difference. They later…",
     "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chris-evans-calls-scarlett-johansson-fearless-opens-up-about-decades-long-friendship/articleshow/137210496.cms",
@@ -1402,13 +1421,6 @@
       "link": "https://www.indiatoday.in/movies/regional-cinema/story/prabhas-spirit-mussoorie-shoot-triptii-dimri-october-2027-release-3072589-2026-12-31?utm_source=rss"
      }
     ]
-   },
-   {
-    "title": "Archana's 40 acre childhood holiday home in Mussoorie is now a heritage museum",
-    "summary": "During a family visit to Mussoorie, Archana Puran Singh explored her childhood home, which now serves as a museum and heritage site. She remembered summers without basic utilities, almond trees and orchards, and…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/archana-puran-singhs-40-acre-childhood-holiday-home-in-mussoorie-is-now-a-heritage-museum-actress-gets-emotional-revisiting-it/articleshow/137201966.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T13:35:24.000Z"
    },
    {
     "title": "Hina Khan slams ‘Kashmiri curse’ tag as she speaks about row over Qazi Touqeer losing Bigg Boss 20 title, calls out hypocrisy of people",
@@ -2913,6 +2925,13 @@
     "date": "2026-12-31T18:07:00.000Z"
    },
    {
+    "title": "18-year-old sets herself ablaze, husband arrested in dowry death charges",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Delhi/18-year-old-sets-herself-ablaze-husband-arrested-in-dowry-death-charges/article71877678.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T18:01:20.000Z"
+   },
+   {
     "title": "Delhi HC directs Meta to remove Instagram reel alleging maggots in ketchup",
     "summary": "The suit was filed by G.D. Foods Mfg. (India) Pvt. Ltd., which manufactures and markets food products under the TOPS brand, against Meta and the unidentified account holder",
     "link": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-directs-meta-to-remove-instagram-reel-alleging-maggots-in-ketchup/article71877227.ece",
@@ -3100,13 +3119,6 @@
     "link": "https://www.thehindu.com/news/cities/Delhi/delhi-government-conducts-scientific-survey-of-roads-using-3d-mapping-technology/article71872643.ece",
     "source": "The Hindu",
     "date": "2026-12-30T13:03:43.000Z"
-   },
-   {
-    "title": "Judges have bounden duty to ensure accuracy and accountability while using AI tools: Delhi HC",
-    "summary": "The court said that a responsible, supervised and verified use of AI — such as a ‘Judge-in-the-Loop’ approach — ought to be the norm",
-    "link": "https://www.thehindu.com/news/cities/Delhi/judges-have-bounden-duty-to-ensure-accuracy-and-accountability-while-using-ai-tools-delhi-hc/article71872573.ece",
-    "source": "The Hindu",
-    "date": "2026-12-30T12:10:02.000Z"
    }
   ],
   "city-mumbai": [
@@ -3513,6 +3525,13 @@
     "date": "2026-12-30T18:30:41.000Z"
    },
    {
+    "title": "Homeschooling in Bengaluru: On their own terms",
+    "summary": "Driven by a desire for flexible, child-led education, a growing number of families in Bengaluru are turning towards alternative models like homeschooling, unschooling, and world schooling. Shilpa Elizabeth and Rashmi…",
+    "link": "https://www.thehindu.com/news/cities/bangalore/homeschooling-in-bengaluru-on-their-own-terms/article71825671.ece",
+    "source": "The Hindu",
+    "date": "2026-12-30T17:34:07.000Z"
+   },
+   {
     "title": "In Madhvi Parekh’s work all creatures find a place on one canvas",
     "summary": "Kolkata-based Madhvi Parekh’s paintings, currently on display in Bengaluru, depict a world of equality",
     "link": "https://www.thehindu.com/entertainment/art/in-madhvi-parekhs-work-all-creatures-find-a-place-on-one-canvas/article71865590.ece",
@@ -3546,13 +3565,6 @@
     "link": "https://www.thehindu.com/news/national/karnataka/admins-of-two-facebook-pages-booked-for-abusive-video-targeting-minister-ramalinga-reddy/article71872377.ece",
     "source": "The Hindu",
     "date": "2026-12-30T14:21:11.000Z"
-   },
-   {
-    "title": "BJP lodges complaint over illegal gambling activities at club in Bengaluru; counter-complaint filed",
-    "summary": "Chief Commissioner of Police R. Hithendra cautions against vigilantism and says citizens should report illegal activities to the police rather than take the law into their own hands",
-    "link": "https://www.thehindu.com/news/national/karnataka/bjp-lodges-complaint-over-illegal-gambling-at-club-in-bengaluru-counter-complaint-filed/article71871982.ece",
-    "source": "The Hindu",
-    "date": "2026-12-30T14:11:33.000Z"
    }
   ],
   "city-chennai": [
@@ -4174,6 +4186,20 @@
     "event": true
    },
    {
+    "title": "Justice Tapabrata Chakraborty to be CJ of T HC",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/justice-tapabrata-chakraborty-to-be-cj-of-t-hc/articleshow/137209364.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:39:00.000Z"
+   },
+   {
+    "title": "LOC against KTR’s wife, 2 othersin oocyte case",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/loc-against-ktrs-wife-2-othersin-oocyte-case/articleshow/137209344.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:21:00.000Z"
+   },
+   {
     "title": "At just 0.4%, T 2nd worst in digitising land records",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/hyderabad/at-just-0-4-t-2nd-worst-in-digitising-land-records/articleshow/137209285.cms",
@@ -4342,13 +4368,6 @@
     "date": "2026-12-31T15:13:18.000Z"
    },
    {
-    "title": "Uttam sets 6-month deadline to revive 42,000 irrigation works",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/uttam-sets-6-month-deadline-to-revive-42000-irrigation-works/articleshow/137204396.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T15:11:11.000Z"
-   },
-   {
     "title": "New apartments may need provision for piped gas connections",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/new-apartments-may-need-provision-for-piped-gas-connections/article71876441.ece",
@@ -4361,13 +4380,6 @@
     "link": "https://www.thehindu.com/news/national/telangana/cm-to-launch-9000-crore-rythu-bharosa-disbursement-from-khammam-on-february-8/article71877103.ece",
     "source": "The Hindu",
     "date": "2026-12-31T14:57:43.000Z"
-   },
-   {
-    "title": "T eyes two-fold jump in farm exports to Rs 20k cr by 2030",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/t-eyes-two-fold-jump-in-farm-exports-to-rs-20k-cr-by-2030/articleshow/137203931.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T14:48:33.000Z"
    },
    {
     "title": "Women’s SHGs in Telangana receive ₹78,284 crore in loans in three years",
@@ -4656,19 +4668,43 @@
     "brief": "Shah Rukh Khan's film King crossed ₹200 crore domestically and ₹400 crore worldwide in its first week. Meanwhile, the Tamil film Irandu Vaanam surpassed ₹65 crore and received praise from several actors."
    },
    {
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2026-12-31T23:45:47.000Z",
+    "category": "international"
+   },
+   {
+    "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+    "summary": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on…",
+    "link": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T23:37:08.000Z",
+    "category": "international"
+   },
+   {
+    "title": "With SP offering just 45 seats, talks may see Rahul Gandhi stepping in",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/with-sp-offering-just-45-seats-talks-may-see-rahul-gandhi-stepping-in/articleshow/137212856.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:17:31.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Ahaan Panday remembers late cousin: 'See you somewhere among the stars'",
+    "summary": "Ahaan Panday paid tribute to his cousin Ronit Kanuga, remembering him as a big brother and celebrating their shared adventures with dogs, rosary peas, dirt bikes, and laughter. He wrote that Ronit had fulfilled his…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/ahaan-panday-remembers-late-cousin-ronit-kanuga-in-moving-post-see-you-somewhere-among-the-stars/articleshow/137212766.cms",
+    "source": "Times of India",
+    "date": "2026-12-31T23:13:09.000Z",
+    "category": "entertainment"
+   },
+   {
     "title": "Naxal incidents reported from just 7 districts in 2026, down from 76 in 2013",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/india/naxal-incidents-reported-from-just-7-districts-in-2026-down-from-76-in-2013/articleshow/137212800.cms",
     "source": "Times of India",
     "date": "2026-12-31T23:07:59.000Z",
-    "category": "national"
-   },
-   {
-    "title": "85 high-value fugitives among 314 extradited from 43 nations since 2019",
-    "summary": "India brought back 314 fugitives from 43 countries between 2019 and 2026, including over 85 high-value offenders this year. Economic offenders topped the list, followed by murder accused and terror-linked fugitives. The…",
-    "link": "https://timesofindia.indiatimes.com/india/85-high-value-fugitives-among-314-extradited-from-43-nations-since-2019/articleshow/137212762.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T22:58:05.000Z",
     "category": "national"
    },
    {
@@ -4680,35 +4716,11 @@
     "category": "business"
    },
    {
-    "title": "Massachusetts Firefighter Suspended Over Pothole Email Wins Free Speech Ruling in Court",
-    "summary": "Boston firefighter James Riley was suspended for emailing about pavement outside his station. Judge Allison Burroughs ruled the email concerned public safety and was protected citizen speech under the First Amendment…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-massachusetts-firefighter-emailed-a-city-official-to-ask-when-the-broken-pavement-outside-his-fire-station-would-be-fixed-he-was-suspended-over-the-message-and-a-judge-has-now-ruled-that-it-was-protected-free-speech/articleshow/137159711.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T22:30:00.000Z",
-    "category": "international"
-   },
-   {
-    "title": "His father worked 18-hour a day and earned a living by stiching clothes; son now earns a place at ISRO",
-    "summary": "After completing his studies at IIT Bombay, Manish Parmar was selected for ISRO's U R Rao Satellite Centre. The Ahmedabad tailor's son pursued engineering at L D College and worked for L&T in Surat before leaving to…",
-    "link": "https://timesofindia.indiatimes.com/life-style/people/his-parents-earned-a-living-stitching-clothes-and-his-father-worked-up-to-18-hours-a-day-ahmedabads-manish-parmar-quit-his-job-secured-a-gate-rank-in-the-top-100-studied-at-iit-bombay-and-has-now-been-selected-for-isro/articleshow/137192480.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T22:28:00.000Z",
-    "category": "international"
-   },
-   {
     "title": "Chris Evans on decades-long friendship with Scarlett Johansson",
     "summary": "Evans praised Johansson as fearless, saying her actions taught him about navigating the entertainment industry. They first met in 2004 while filming The Perfect Score and connected despite age difference. They later…",
     "link": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/chris-evans-calls-scarlett-johansson-fearless-opens-up-about-decades-long-friendship/articleshow/137210496.cms",
     "source": "Times of India",
     "date": "2026-12-31T22:27:25.000Z",
-    "category": "entertainment"
-   },
-   {
-    "title": "WATCH: Prabhas and Triptii Dimri turn up the heat in Spirit' pre-teaser",
-    "summary": "Sandeep Reddy Vanga released Spirit’s pre-teaser at midnight across social media to mark the New Year. Prabhas and Triptii Dimri appear in an exchange that introduces their roles and relationship onscreen. Triptii asks…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/spirit-pre-teaser-prabhas-and-triptii-dimri-turn-up-the-heat-with-romantic-midnight-glimpse-of-sandeep-reddy-vanga-directorial-watch/articleshow/137210795.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T22:04:30.000Z",
     "category": "entertainment"
    },
    {

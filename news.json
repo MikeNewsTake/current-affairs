@@ -1,7 +1,14 @@
 {
- "updated": "2027-01-01T21:43:26.283Z",
+ "updated": "2027-01-01T22:17:36.308Z",
  "categories": {
   "national": [
+   {
+    "title": "Karnataka gets new Chief Justice",
+    "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T22:02:19.000Z"
+   },
    {
     "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
     "summary": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
@@ -104,13 +111,6 @@
     "link": "https://timesofindia.indiatimes.com/india/mcc-lets-aspirants-who-quit-seats-re-enter-neet-pg-round-3/articleshow/137233420.cms",
     "source": "Times of India",
     "date": "2027-01-01T19:36:42.000Z"
-   },
-   {
-    "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T19:26:00.000Z"
    },
    {
     "title": "BJP earned 5.8 times over Cong, spent 3.3 times more in FY26",
@@ -331,11 +331,18 @@
   ],
   "international": [
    {
-    "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
-    "summary": "Flooding, evacuations and a tornado threat forced the postponement of the American football game, one of the most-watched college matches in the US.",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "date": "2027-01-01T21:40:07.000Z"
+    "date": "2027-01-01T21:48:47.000Z"
+   },
+   {
+    "title": "Louisiana man’s jail term, $500 fine over parking dispute overturned by judges",
+    "summary": "A Louisiana appeals court has overturned Landen Hewett’s contempt conviction and weekend jail sentence stemming from a townhouse parking dispute. Judges found no evidence that specific spaces were assigned to the…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-was-ordered-to-spend-three-weekends-in-jail-and-pay-500-in-a-dispute-over-two-townhouse-parking-spaces-judges-have-now-thrown-out-the-punishment-after-finding-that-no-spaces-were-officially-assigned/articleshow/137190547.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T21:32:00.000Z"
    },
    {
     "title": "Ladder Bridge Rescue: Minnesota couple saves two teens; occupants reach shore safely",
@@ -419,13 +426,6 @@
     "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-man-lent-his-late-wifes-elderly-aunt-and-uncle-134748-and-took-the-aunts-share-of-150-acres-as-security-he-later-said-they-owed-over-three-times-as-much-and-judges-have-now-ordered-a-new-trial/articleshow/137233447.cms",
     "source": "Times of India",
     "date": "2027-01-01T19:37:30.000Z"
-   },
-   {
-    "title": "English homeowner wins decking appeal after inspector applies ground-level rule to sloping garden",
-    "summary": "A Bournemouth homeowner overturned a council notice demanding the removal of decking and an outdoor kitchen. The planning inspector assessed the platform from the highest adjoining ground, rather than the slope’s lowest…",
-    "link": "https://timesofindia.indiatimes.com/world/uk/a-council-ordered-an-english-homeowner-to-demolish-garden-decking-because-one-end-stood-75-cm-off-the-ground-an-inspector-measured-from-the-highest-point-of-the-sloping-garden-instead-and-the-decking-can-now-stay/articleshow/137233408.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T19:32:27.000Z"
    },
    {
     "title": "CBI arrests three Union Bank of India officials in bribery case",
@@ -699,6 +699,13 @@
     "date": "2027-01-01T19:00:50.000Z"
    },
    {
+    "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
+    "summary": "The new tennis campaign gets under way with the mixed-teams United Cup in Perth and Sydney, headlined by American world number fours Ben Shelton and Coco Gauff",
+    "link": "https://www.thehindu.com/sport/tennis/alcaraz-rybakina-eye-more-success-as-new-tennis-season-begins-in-australia/article71881418.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T17:58:50.000Z"
+   },
+   {
     "title": "India vs Zimbabwe ODIs: Kanitkar downplays Shreyas’ ‘vulnerability’ against short-pitched deliveries",
     "summary": "The interim batting coach also lauds the massive impact that Kohli and Rohit have on the up and coming crop of batters",
     "link": "https://www.thehindu.com/sport/cricket/india-vs-zimbabwe-odis-kanitkar-downplays-shreyas-vulnerability-against-short-pitched-deliveries/article71880815.ece",
@@ -885,13 +892,6 @@
     "date": "2027-01-01T12:36:19.000Z"
    },
    {
-    "title": "Moonveil primed to deliver in the Bangalore Oaks",
-    "summary": "",
-    "link": "https://www.thehindu.com/sport/races/moonveil-primed-to-deliver-in-the-bangalore-oaks/article71880174.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T12:19:29.000Z"
-   },
-   {
     "title": "PSL could face schedule rejig as PAK's South Asian Games plan threatens clash",
     "summary": "",
     "link": "https://www.indiatoday.in/sports/cricket/story/psl-2027-schedule-rejig-south-asian-games-april-clash-pakistan-3073249-2027-01-01?utm_source=rss",
@@ -957,6 +957,27 @@
   ],
   "business": [
    {
+    "title": "RBI forex swap collections swell to $167 billion",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/rbi-forex-swap-collections-swell-to-167-billion/articleshow/137234109.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T22:03:26.000Z"
+   },
+   {
+    "title": "Trump names India-US trade deal among major achievements of 2026",
+    "summary": "",
+    "link": "https://www.indiatoday.in/business/story/trump-counts-india-trade-deal-among-key-achievements-of-his-administration-in-2026-3073598-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-01T22:00:57.000Z"
+   },
+   {
+    "title": "Small exporters hit as govt scraps duty refund",
+    "summary": "The Centre has allowed export duty refund schemes RoDTEP and RoSCTL to lapse, triggering concerns among exporters, particularly MSMEs. Around 97% of RoDTEP's 1.1 lakh beneficiaries were MSMEs, with small businesses…",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/small-exporters-hit-as-govt-scraps-duty-refund/articleshow/137234092.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T21:57:35.000Z"
+   },
+   {
     "title": "Succession battles to keep India Inc on edge",
     "summary": "India's prominent business families, including the Tatas, Kalyanis, TVS and Kapurs, face crucial succession and inheritance battles in 2027, with courts increasingly being called upon to settle disputes over ownership…",
     "link": "https://timesofindia.indiatimes.com/business/india-business/succession-battles-to-keep-india-inc-on-edge/articleshow/137233858.cms",
@@ -983,6 +1004,19 @@
     "link": "https://timesofindia.indiatimes.com/business/india-business/irdai-to-reform-policy-wording-claim-settlement-disclosures/articleshow/137233759.cms",
     "source": "Times of India",
     "date": "2027-01-01T20:48:13.000Z"
+   },
+   {
+    "title": "ATF price for domestic flights cut by Rs 19.6/litre",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/atf-price-for-domestic-flights-cut-by-rs-19-6/litre/articleshow/137233568.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T19:56:57.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece"
+     }
+    ]
    },
    {
     "title": "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
@@ -1046,6 +1080,13 @@
     "link": "https://www.thehindu.com/business/tata-mm-skoda-report-double-digit-growth-maruti-slides-on-production-loss/article71880852.ece",
     "source": "The Hindu",
     "date": "2027-01-01T14:46:22.000Z"
+   },
+   {
+    "title": "Textile industry gets relief with extension of Customs Duty exemption for cotton",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Coimbatore/textile-industry-gets-relief-with-extension-of-customs-duty-exemption-for-cotton/article71880515.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T14:33:11.000Z"
    },
    {
     "title": "RBI to issue Rs 10, 20 notes with new security features, Rs 100 with varnish coating",
@@ -1121,26 +1162,6 @@
     "date": "2027-01-01T08:13:13.000Z"
    },
    {
-    "title": "‘Real King of 2026’: Piyush Goyal hails India’s trade deals in 2026 and $859 billion exports",
-    "summary": "In December 2026, India advanced trade agreements with Canada, the United States and the European Union. Piyush Goyal described the progress as a “December trade hat-trick,” citing rising exports and stronger…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/real-king-of-2026-piyush-goyal-hails-indias-trade-deals-in-2026-and-859-billion-exports/articleshow/137218953.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T08:07:01.000Z"
-   },
-   {
-    "title": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
-    "summary": "This is the second straight monthly reduction, with rates being cut by ₹23.5 a litre on December 1, 2026.",
-    "link": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T07:46:56.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/business/india-business/atf-price-for-domestic-flights-cut-by-rs-19-6/litre/articleshow/137233568.cms"
-     }
-    ]
-   },
-   {
     "title": "Pomegranate cultivation transforms western Rajasthan: The rise of red pearls in the Luni Basin",
     "summary": "The journey of commercial pomegranate cultivation in this region began around 2010, when approximately 20 farmers initiated cultivation over nearly 25 hectares, with the first harvests reported in 2013.",
     "link": "https://economictimes.indiatimes.com/news/economy/agriculture/pomegranate-cultivation-transforms-western-rajasthan-the-rise-of-red-pearls-in-the-luni-basin/articleshow/137218530.cms",
@@ -1169,13 +1190,6 @@
     "date": "2027-01-01T06:45:37.000Z"
    },
    {
-    "title": "Zepto raises Rs 444 crore before IPO; fresh issue size to shrink",
-    "summary": "",
-    "link": "https://www.indiatoday.in/business/story/zepto-ipo-rs-444-crore-pre-ipo-placement-reduces-fresh-issue-size-3073016-2027-01-01?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T06:31:36.000Z"
-   },
-   {
     "title": "UPI transactions hit record high of ₹32.4 lakh crore in December",
     "summary": "The average daily transaction count stood at 834 million, while the average daily transaction value was ₹1,04,433 crore during the last month of 2026",
     "link": "https://www.thehindu.com/business/upi-transactions-hit-record-high-of-324-lakh-crore-in-december/article71879279.ece",
@@ -1202,32 +1216,11 @@
     ]
    },
    {
-    "title": "Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%",
-    "summary": "The rupee fell 44 paise to 93.90 against the dollar as oil prices surged amid Iran concerns. Brent crude rose more than seven per cent, raising concerns about possible disruptions through the Strait of Hormuz. Higher…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/rupee-tumbles-44-paise-to-93-90-against-dollar-on-first-trading-day-of-2027-as-crude-jumps-7/articleshow/137216315.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T05:22:51.000Z"
-   },
-   {
     "title": "India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF",
     "summary": "India's growth is expected to moderate to around seven per cent in 2027 as external pressures soften. Inflation may stay near six per cent initially, then ease to 4.5–5 per cent by December 2027. HSBC expects the…",
     "link": "https://economictimes.indiatimes.com/news/economy/finance/india-gdp-growth-may-moderate-to-7-in-2027-as-inflation-eases-to-455-by-december-hsbc-mutual-fund/articleshow/137215655.cms",
     "source": "Economic Times",
     "date": "2027-01-01T04:32:19.000Z"
-   },
-   {
-    "title": "India’s bullet train project to cost Rs 399 crore per km; cheaper than these countries",
-    "summary": "Railway Minister Ashwini Vaishnaw recently defended the expenditure on the Mumbai-Ahmedabad bullet train project in Parliament, stating that its cost works out to Rs 399 crore per km. In comparison, Indonesia's…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/indias-first-bullet-train-project-between-mumbai-ahmedabad-to-cost-rs-399-crore-per-km-less-than-indonesias-rs-444-crore-and-south-koreas-rs-413-crore-ashwini-vaishnaw-defends-the-spending-as-the-first-50-km-stretch-targets-a-2027-launch-indigenous-high-speed-train-sets/articleshow/137203244.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T04:31:00.000Z"
-   },
-   {
-    "title": "Bank holiday today: Where banks will remain closed on January 1, 2027 - check statewise list",
-    "summary": "Bank branches will shut in eight states on January 1, while banks in other regions will open as usual for New Year’s Day. Further state-specific holidays in January include Mannam Jayanthi, Makar Sankranti, Pongal, and…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/bank-holiday-today-where-banks-will-remain-closed-on-january-1-2027-check-statewise-list/articleshow/137215004.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T03:55:25.000Z"
    },
    {
     "title": "Despite steel output and PLI push this year, coking coal imports remain a key concern",
@@ -1256,6 +1249,13 @@
     "link": "https://economictimes.indiatimes.com/news/economy/infrastructure/what-did-india-actually-build-in-2026-10-big-infra-stories-of-the-year/videoshow/137192652.cms",
     "source": "Economic Times",
     "date": "2026-12-31T07:48:00.000Z"
+   },
+   {
+    "title": "Asian stocks fall, oil gains as Trump weighs Iran strikes",
+    "summary": "Stocks tracked Wall Street losses as AI shares fell again and Fed minutes reinforced expectations of further rate hikes, dampening investor appetite for risk.",
+    "link": "https://www.hindustantimes.com/business/asian-stocks-fall-oil-gains-as-trump-weighs-iran-strikes-101798700812792.html",
+    "source": "Hindustan Times",
+    "date": "2026-12-31T07:09:34.000Z"
    },
    {
     "title": "Indian markets flat on final trading day of 2026, set for first annual loss in 11 years",
@@ -1637,6 +1637,13 @@
   ],
   "health": [
    {
+    "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+    "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2027-01-01T21:49:30.000Z"
+   },
+   {
     "title": "Cardiac surgeon shares 5 ways to protect your heart amid parties and late-night dinners during New Year celebrations",
     "summary": "New Year celebrations will be in full swing over the weekend, but be mindful of your eating and drinking habits, as they may exert stress on your heart.",
     "link": "https://www.hindustantimes.com/lifestyle/health/cardiac-surgeon-shares-5-ways-to-protect-your-heart-amid-parties-and-late-night-dinners-during-new-year-celebrations-101798799705483.html",
@@ -1893,13 +1900,6 @@
     "link": "https://www.thehindu.com/news/national/kerala/when-lives-slip-through-the-cracks-in-keralams-health-care-system/article71872004.ece",
     "source": "The Hindu",
     "date": "2026-12-31T05:16:11.000Z"
-   },
-   {
-    "title": "Caution urged on spread of food- and water-borne diseases in Kochi",
-    "summary": "The Kochi Corporation has intensified its food inspection drives across the city, focusing particularly on areas where people gather in large numbers, such as Marine Drive, Fort Kochi, and Broadway",
-    "link": "https://www.thehindu.com/news/national/kerala/caution-urged-on-spread-of-food-and-water-borne-diseases-in-kochi/article71873442.ece",
-    "source": "The Hindu",
-    "date": "2026-12-31T04:57:37.000Z"
    },
    {
     "title": "Planning a January detox after December binge? Does your body need it?",
@@ -2207,11 +2207,11 @@
   ],
   "scitech": [
    {
-    "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
-    "summary": "Flooding, evacuations and a tornado threat forced the postponement of the American football game, one of the most-watched college matches in the US.",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "date": "2027-01-01T21:40:07.000Z"
+    "date": "2027-01-01T21:48:47.000Z"
    },
    {
     "title": "Storm Eric brings snow and ice for parts of the UK",
@@ -2593,13 +2593,6 @@
     "date": "2027-01-01T10:07:00.000Z"
    },
    {
-    "title": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance - pib.gov.in",
-    "summary": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VTndDckszVWt4eGM4Z1JCbzFRTXRYR0FQOVZubFBRa0FSNEZGdTJCWXlFVEt3dWVJY080LTRBcEdpRTRyRHFZY2NJd3A2UDZsMlRJUlFCU2J0dzktRHNSX0pQV3drLTd5MGZ0QWpSTHFWSVpZcHN2Umw0R3o?oc=5",
-    "source": "PIB via Google News",
-    "date": "2027-01-01T09:10:00.000Z"
-   },
-   {
     "title": "FAQ: Press Information Bureau - pib.gov.in",
     "summary": "FAQ: Press Information Bureau pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RNjZLakZ5cmFGNy1UMWdNT3dOOEdqdGZvMG0wck9WeU1jX2RjX1cyVXNzUVBpTmdiY2JyZkVuOXRuQVQwNVZjcm1UbnhQbi1ybkpGaDZtS0V3cFFOcUNsal91OHJBMlZNanBlVHBn?oc=5",
@@ -2768,6 +2761,13 @@
     "date": "2026-12-31T10:26:00.000Z"
    },
    {
+    "title": "Ten Years of Pradhan Mantri Matru Vandana Yojana - pib.gov.in",
+    "summary": "Ten Years of Pradhan Mantri Matru Vandana Yojana pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NS1sNWM2dnVNaHhpQTR2R2tYTzVyRG5hUTgtU3piamlMUXZWRTJIeFAzOThrWU45TWM5cTNEY0loU0NJVjYxc0tzT0xvMjFwZjJTUElMOUoxTmZEcVVwcFk3a0xOWjhzZTZYcVV2Y3hFY0lTYTBDcGhQa3p6dw?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-31T09:49:00.000Z"
+   },
+   {
     "title": "Ten Years of Pradhan Mantri Matru Vandana Yojana - Press Information Bureau",
     "summary": "Ten Years of Pradhan Mantri Matru Vandana Yojana Press Information Bureau",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YMnczY3pzX3dlMWcxRzNYV3owNV9zX2QtcUN1ZlREMk1fc1NpX2M0NENuZkNUemlmMFNFUVE0Mm5NcGItNEJVRVFvQWxHSDJWenpWLXJhQjJDNFhuNFBETmptWExONlB1SGRj?oc=5",
@@ -2842,16 +2842,16 @@
     "date": "2027-01-01T19:20:00.000Z"
    },
    {
-    "title": "New Year’s Eve challans double to 17,385; improper parking, riding without helmets top violation list",
+    "title": "188 licences suspended, 136 FIRs for wrong-side driving in W Delhi since Sept",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/new-years-eve-challans-double-to-17385-improper-parking-riding-without-helmets-top-violation-list/articleshow/137231661.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/188-licences-suspended-136-firs-for-wrong-side-driving-in-w-delhi-since-sept/articleshow/137231668.cms",
     "source": "Times of India",
     "date": "2027-01-01T19:19:00.000Z"
    },
    {
-    "title": "188 licences suspended, 136 FIRs for wrong-side driving in W Delhi since Sept",
+    "title": "New Year’s Eve challans double to 17,385; improper parking, riding without helmets top violation list",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/188-licences-suspended-136-firs-for-wrong-side-driving-in-w-delhi-since-sept/articleshow/137231668.cms",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/new-years-eve-challans-double-to-17385-improper-parking-riding-without-helmets-top-violation-list/articleshow/137231661.cms",
     "source": "Times of India",
     "date": "2027-01-01T19:19:00.000Z"
    },
@@ -3562,6 +3562,20 @@
   ],
   "city-chennai": [
    {
+    "title": "Pondicherry University opens 2027–28 PG admissions through CUET-PG until Jan 11",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/pondicherry-university-opens-202728-pg-admissions-through-cuet-pg-until-jan-11/articleshow/137232391.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T21:57:00.000Z"
+   },
+   {
+    "title": "Six Puzhal prison officials booked for misappropriation of Rs 8.8 lakh",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/six-puzhal-prison-officials-booked-for-misappropriation-of-rs-8-8-lakh/articleshow/137232330.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T21:39:00.000Z"
+   },
+   {
     "title": "Tamil Nadu Police Academy signs MoUs with nine institutions to modernise police training",
     "summary": "",
     "link": "https://www.thehindu.com/news/cities/chennai/tamil-nadu-police-academy-signs-mous-with-nine-institutions-to-modernise-police-training/article71876711.ece",
@@ -3826,20 +3840,6 @@
     "link": "https://timesofindia.indiatimes.com/city/chennai/special-buses-across-tn-for-new-year-weekend/articleshow/137181890.cms",
     "source": "Times of India",
     "date": "2026-12-31T00:28:00.000Z"
-   },
-   {
-    "title": "New Year’s Eve: Traffic diversions, vehicle checks across Chennai",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/new-years-eve-traffic-diversions-vehicle-checks-across-chennai/articleshow/137181873.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T00:26:00.000Z"
-   },
-   {
-    "title": "Guindy Children’s Park to reopen on New Year’s Eve after more than a month of Avian Flu-triggered closure",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/guindy-childrens-park-to-reopen-on-new-years-eve-after-more-than-a-month-of-avian-flu-triggered-closure/articleshow/137181868.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T00:25:00.000Z"
    }
   ],
   "city-kolkata": [
@@ -3898,6 +3898,13 @@
     "link": "https://timesofindia.indiatimes.com/city/kolkata/paan-gutka-stains-mar-fresh-coat-of-paint-minister-agnimitra-paul-urges-to-keep-city-clean/articleshow/137232083.cms",
     "source": "Times of India",
     "date": "2027-01-01T20:27:00.000Z"
+   },
+   {
+    "title": "Woman bites cop as husband tries to breach Eden Gardens security to reach Kohli; couple booked",
+    "summary": "The incident occurred as Indian cricketers alighted from their team bus for a practice session for the India-Zimbabwe one-day international match scheduled on January 3",
+    "link": "https://www.thehindu.com/sport/cricket/woman-bites-cop-as-husband-tries-to-breach-eden-gardens-security-to-reach-kohli-couple-booked/article71881454.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T19:29:24.000Z"
    },
    {
     "title": "2 Cal HC benches to now hear SIR appeals instead of 1",
@@ -4031,13 +4038,6 @@
     "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/article71875348.ece",
     "source": "The Hindu",
     "date": "2026-12-31T04:51:43.000Z"
-   },
-   {
-    "title": "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
-    "summary": "Earlier this month on December 18 ,the Supreme Court had urged Solicitor General Tushar Mehta to “advise” the Bharatiya Janata Party-led West Bengal government not to deny critical welfare benefits and public services…",
-    "link": "https://www.thehindu.com/news/national/west-bengal/sir-deleted-voters-must-not-be-deprived-of-welfare-benefits-mamata/article71872985.ece",
-    "source": "The Hindu",
-    "date": "2026-12-30T22:01:19.000Z"
    }
   ],
   "city-pune": [
@@ -4148,6 +4148,13 @@
     "date": "2027-01-01T00:24:00.000Z"
    },
    {
+    "title": "Investigators must expose mastermind behind tender lobby that pressured Dr Phalke, leading to his death by suicide: Shiv Sena (UBT)",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/pune/investigators-must-expose-mastermind-behind-tender-lobby-that-pressured-dr-phalke-leading-to-his-death-by-suicide-shiv-sena-ubt/articleshow/137210002.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T00:23:00.000Z"
+   },
+   {
     "title": "7km queue, six-hour wait, devotees bear brunt of VIP culture at Bhimashankar",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/pune/7km-queue-six-hour-wait-devotees-bear-brunt-of-vip-culture-at-bhimashankar/articleshow/137209765.cms",
@@ -4162,23 +4169,16 @@
     "date": "2027-01-01T00:23:00.000Z"
    },
    {
-    "title": "Investigators must expose mastermind behind tender lobby that pressured Dr Phalke, leading to his death by suicide: Shiv Sena (UBT)",
+    "title": "Man, accomplice held for pushing 16-year-old girl in front of truck in Narayanpur near Pune",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/investigators-must-expose-mastermind-behind-tender-lobby-that-pressured-dr-phalke-leading-to-his-death-by-suicide-shiv-sena-ubt/articleshow/137210002.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T00:23:00.000Z"
-   },
-   {
-    "title": "Pink Metro line from Maan to Civil Court steps up last-mile connectivity with parking, feeder buses and corporate shuttles at 16 stations",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/pink-metro-line-from-maan-to-civil-court-steps-up-last-mile-connectivity-with-parking-feeder-buses-and-corporate-shuttles-at-16-stations/articleshow/137209996.cms",
+    "link": "https://timesofindia.indiatimes.com/city/pune/man-accomplice-held-for-pushing-16-year-old-girl-in-front-of-truck-in-narayanpur-near-pune/articleshow/137209748.cms",
     "source": "Times of India",
     "date": "2027-01-01T00:22:00.000Z"
    },
    {
-    "title": "Man, accomplice held for pushing 16-year-old girl in front of truck in Narayanpur near Pune",
+    "title": "Pimpri Chinchwad Municipal Corporation may extend water supply gap to two days from existing alternate-day system as 30% cut is considered; decision likely on Jan 4",
     "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/pune/man-accomplice-held-for-pushing-16-year-old-girl-in-front-of-truck-in-narayanpur-near-pune/articleshow/137209748.cms",
+    "link": "https://timesofindia.indiatimes.com/city/pune/pimpri-chinchwad-municipal-corporation-may-extend-water-supply-gap-to-two-days-from-existing-alternate-day-system-as-30-cut-is-considered-decision-likely-on-jan-4/articleshow/137209750.cms",
     "source": "Times of India",
     "date": "2027-01-01T00:22:00.000Z"
    }
@@ -4207,6 +4207,20 @@
     "source": "The Hindu",
     "date": "2027-01-01T12:55:04.000Z",
     "event": true
+   },
+   {
+    "title": "Hyderabad police register case over deepfake video of Owaisi",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-police-register-case-over-deepfake-video-of-owaisi/articleshow/137232361.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T21:55:00.000Z"
+   },
+   {
+    "title": "GHMC official on the run, court denies bail to alleged bribe collector",
+    "summary": "Town Planning Officer Absconding Since Dec 9 ACB Trap; Court Cites Early Stage Of Probe",
+    "link": "https://timesofindia.indiatimes.com/city/hyderabad/ghmc-official-on-the-run-court-denies-bail-to-alleged-bribe-collector/articleshow/137232313.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T21:38:00.000Z"
    },
    {
     "title": "Centre sanctions 2 lakh houses for Telangana, clears Rs 1,450 cr aid",
@@ -4452,20 +4466,6 @@
     "link": "https://timesofindia.indiatimes.com/city/hyderabad/at-just-0-4-t-2nd-worst-in-digitising-land-records/articleshow/137209285.cms",
     "source": "Times of India",
     "date": "2026-12-31T23:01:00.000Z"
-   },
-   {
-    "title": "Bandi flags genetic risks, seeks probe into egg donation racket",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/bandi-flags-genetic-risks-seeks-probe-into-egg-donation-racket/articleshow/137205860.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T21:27:00.000Z"
-   },
-   {
-    "title": "T BJP not worried about Muslim votes after delimitation, rules out BRS alliance",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/hyderabad/t-bjp-not-worried-about-muslim-votes-after-delimitation-rules-out-brs-alliance/articleshow/137205650.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T21:27:00.000Z"
    }
   ],
   "city-shillong": [
@@ -4567,31 +4567,6 @@
     "brief": "Bangladesh Prime Minister Tarique Rahman sent a New Year message and gifts to Indian Prime Minister Narendra Modi, calling for a reset in bilateral relations. In response, PM Modi acknowledged their shared aspirations for peace amid recent diplomatic strains."
    },
    {
-    "title": "Iran ready for all-out war as Trump weighs fresh strikes on Tehran",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/iran-warns-of-all-out-war-as-trump-weighs-fresh-strikes-regional-tensions-escalate-3072939-2027-01-01?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T00:16:37.000Z",
-    "category": "international",
-    "papers": 4,
-    "also": [
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece"
-     },
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-jumps-as-trump-weighs-fresh-strikes-against-iran-brent-soars-7-to-90-per-barrel/articleshow/137214666.cms"
-     }
-    ],
-    "top": true,
-    "brief": "President Trump stated that no attacks against Iran are imminent, despite media reports that he was considering fresh strikes. In response, Iranian officials warned that Tehran was ready for war, causing global oil prices to jump significantly."
-   },
-   {
     "title": "RBI to issue Rs 10, 20 notes with new security features, Rs 100 with varnish coating",
     "summary": "",
     "link": "https://www.indiatoday.in/business/story/rbi-banknotes-rs-10-and-rs-20-get-security-upgrades-rs-100-protective-coating-3073345-2027-01-01?utm_source=rss",
@@ -4684,27 +4659,80 @@
     "brief": "India's gross Goods and Services Tax collections increased by 24 percent to reach 2.16 lakh crore rupees in December. Government data shows this is the third consecutive month of growth exceeding 20 percent."
    },
    {
-    "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
-    "summary": "Flooding, evacuations and a tornado threat forced the postponement of the American football game, one of the most-watched college matches in the US.",
+    "title": "ATF prices cut ₹19.68/litre; petrol, diesel and LPG remain unchanged",
+    "summary": "This is the second straight monthly reduction, with rates being cut by ₹23.5 a litre on December 1, 2026.",
+    "link": "https://www.thehindu.com/business/Economy/atf-price-cut-no-change-in-lpg-rates/article71878892.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T07:46:56.000Z",
+    "category": "business",
+    "papers": 3,
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/business/india-business/atf-price-for-domestic-flights-cut-by-rs-19-6/litre/articleshow/137233568.cms"
+     },
+     {
+      "source": "Hindustan Times",
+      "link": "https://www.hindustantimes.com/india-news/jet-fuel-prices-cut-in-second-straight-monthly-reduction-lpg-prices-international-benchmarks-101798773236609.html"
+     }
+    ],
+    "top": true,
+    "brief": "Indian news outlets reported a price cut for aviation turbine fuel, with a reduction of nearly twenty rupees per litre. This marks the second straight monthly decrease, while petrol, diesel, and LPG prices remain unchanged."
+   },
+   {
+    "title": "RBI forex swap collections swell to $167 billion",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/rbi-forex-swap-collections-swell-to-167-billion/articleshow/137234109.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T22:03:26.000Z",
+    "category": "business"
+   },
+   {
+    "title": "Karnataka gets new Chief Justice",
+    "summary": "The incumbent Chief Justice of the Karnataka High Court, Justice Vibhu Bakhru, has been transferred to the position of Chief Justice of Jharkhad",
+    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T22:02:19.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Trump names India-US trade deal among major achievements of 2026",
+    "summary": "",
+    "link": "https://www.indiatoday.in/business/story/trump-counts-india-trade-deal-among-key-achievements-of-his-administration-in-2026-3073598-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-01T22:00:57.000Z",
+    "category": "business"
+   },
+   {
+    "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+    "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "date": "2027-01-01T21:49:30.000Z",
+    "category": "health"
+   },
+   {
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "date": "2027-01-01T21:40:07.000Z",
+    "date": "2027-01-01T21:48:47.000Z",
     "category": "international"
    },
    {
-    "title": "Rose Bowl halted as tornado and heavy rain targets Los Angeles area",
-    "summary": "Flooding, evacuations and a tornado threat forced the postponement of the American football game, one of the most-watched college matches in the US.",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
     "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
-    "date": "2027-01-01T21:40:07.000Z",
+    "date": "2027-01-01T21:48:47.000Z",
     "category": "scitech"
    },
    {
-    "title": "Ladder Bridge Rescue: Minnesota couple saves two teens; occupants reach shore safely",
-    "summary": "While returning from Monticello, Minnesota couple Andrew and Gabby Ryski spotted two people stranded atop a car that had broken through Pelican Lake’s ice, about fifteen feet from shore. They used a ladder to help both…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms",
+    "title": "Louisiana man’s jail term, $500 fine over parking dispute overturned by judges",
+    "summary": "A Louisiana appeals court has overturned Landen Hewett’s contempt conviction and weekend jail sentence stemming from a townhouse parking dispute. Judges found no evidence that specific spaces were assigned to the…",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-louisiana-man-was-ordered-to-spend-three-weekends-in-jail-and-pay-500-in-a-dispute-over-two-townhouse-parking-spaces-judges-have-now-thrown-out-the-punishment-after-finding-that-no-spaces-were-officially-assigned/articleshow/137190547.cms",
     "source": "Times of India",
-    "date": "2027-01-01T21:29:00.000Z",
+    "date": "2027-01-01T21:32:00.000Z",
     "category": "international"
    },
    {
@@ -4714,30 +4742,6 @@
     "source": "The Hindu",
     "date": "2027-01-01T21:21:52.000Z",
     "category": "national"
-   },
-   {
-    "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
-    "summary": "The accused allegedly operated a Telegram channel named ‘Scam Privately’ and circulated compromised SBI customer data among cybercriminals; second arrest in the case so far",
-    "link": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T21:18:22.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Succession battles to keep India Inc on edge",
-    "summary": "India's prominent business families, including the Tatas, Kalyanis, TVS and Kapurs, face crucial succession and inheritance battles in 2027, with courts increasingly being called upon to settle disputes over ownership…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/succession-battles-to-keep-india-inc-on-edge/articleshow/137233858.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T21:14:08.000Z",
-    "category": "business"
-   },
-   {
-    "title": "Maruti hits bump in December as Tata & Mahindra accelerate",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/maruti-hits-bump-in-december-as-tata-mahindra-accelerate/articleshow/137233833.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T21:09:32.000Z",
-    "category": "business"
    },
    {
     "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
@@ -4801,14 +4805,6 @@
     "link": "https://www.hindustantimes.com/lifestyle/health/cardiac-surgeon-shares-5-ways-to-protect-your-heart-amid-parties-and-late-night-dinners-during-new-year-celebrations-101798799705483.html",
     "source": "Hindustan Times",
     "date": "2027-01-01T12:31:58.000Z",
-    "category": "health"
-   },
-   {
-    "title": "Dermatologist explains why early hair transplants may not age well: It’s not simply about restoring hair that has already been lost",
-    "summary": "In hair restoration, the best outcome is not necessarily what looks the youngest today, but what continues to look natural years later, shares Dr Chouhan.",
-    "link": "https://www.hindustantimes.com/lifestyle/health/dermatologist-explains-why-early-hair-transplants-may-not-age-well-it-s-not-simply-about-restoring-hair-that-has-already-been-lost-101798789928723.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T11:26:48.000Z",
     "category": "health"
    }
   ]

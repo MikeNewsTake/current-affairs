@@ -1,7 +1,76 @@
 {
- "updated": "2027-01-02T02:01:49.144Z",
+ "updated": "2027-01-02T02:53:51.962Z",
  "categories": {
   "national": [
+   {
+    "title": "Madhya Pradesh recorded 65 tiger deaths in 2026",
+    "summary": "Experts linked the toll partly to the state’s growing tiger population of 785, while citing disease, territorial fights and poaching among the causes.",
+    "link": "https://www.hindustantimes.com/india-news/madhya-pradesh-recorded-65-tiger-deaths-in-2026-101798856926058.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:30:31.000Z"
+   },
+   {
+    "title": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/india/air-india-issues-travel-advisory-amid-fresh-escalations-in-middle-east-warns-of-delays-cancellations/articleshow/137237473.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:30:27.000Z"
+   },
+   {
+    "title": "NCPI's Saayoni Ghosh beats BJP MP in Jute Board polls, thanks PM Modi, HM Shah",
+    "summary": "",
+    "link": "https://www.indiatoday.in/india/story/ncpi-saayoni-ghosh-jute-board-election-bjp-saumitra-khan-defeat-modi-amit-shah-bengal-politics-itspc-3073211-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-02T02:30:00.000Z"
+   },
+   {
+    "title": "Local Jammu and Kashmir villagers continue their protests",
+    "summary": "Authorities suspended searches because of bad weather, while Chief Minister Omar Abdullah cited a mobile network outage that delayed the response.",
+    "link": "https://www.hindustantimes.com/india-news/local-jammu-and-kashmir-villagers-continue-their-protests-101798856400766.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:22:14.000Z"
+   },
+   {
+    "title": "Asia’s biggest semiconductor packaging plant to be inaugurated in Assam in 2027",
+    "summary": "Asia’s biggest semiconductor packaging plant, coming up in Assam, will be inaugurated in the first half of 2027, while India is set to get its own mobile phone brand this year, Electronics and IT Minister Ashwini…",
+    "link": "https://www.hindustantimes.com/india-news/asias-biggest-semiconductor-packaging-plant-to-be-inaugurated-in-assam-in-2027-101798831778062.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:20:00.000Z"
+   },
+   {
+    "title": "Pearls Group fraud case: Nirmal Bhangoo's daughter gets two-week interim bail",
+    "summary": "Barinder Kaur, daughter of Pearls Group founder Nirmal Singh Bhangoo, was granted interim bail after court considered her son's educational, psychological needs",
+    "link": "https://www.hindustantimes.com/india-news/pearls-group-fraud-case-nirmal-bhangoos-daughter-gets-two-week-interim-bail-101798855242507.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:16:15.000Z"
+   },
+   {
+    "title": "Blanket noise limit will no longer apply to battery-powered EVs",
+    "summary": "Battery-operated vehicles will no longer be subjected to a blanket noise limit requirement based on the lowest permissible levels prescribed for their vehicle category, with the government bringing in category and…",
+    "link": "https://www.hindustantimes.com/india-news/blanket-noise-limit-will-no-longer-apply-to-battery-powered-evs-101798830167926.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:13:40.000Z"
+   },
+   {
+    "title": "Vehicle insurance premiums may rise 1-2% for traffic violations, fall for clean records",
+    "summary": "Vehicles with traffic violations recorded against them could face higher third-party insurance premiums, while those with a clean record may get discounts, under draft changes to the motor insurance framework published…",
+    "link": "https://www.hindustantimes.com/india-news/vehicle-insurance-premiums-may-rise-1-2-for-traffic-violations-fall-for-clean-records-101798829978910.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:13:10.000Z",
+    "also": [
+     {
+      "source": "Times of India",
+      "link": "https://timesofindia.indiatimes.com/india/drive-safe-pay-less-government-links-insurance-premiums-to-traffic-violations/articleshow/137231820.cms"
+     }
+    ]
+   },
+   {
+    "title": "7 pilgrims charred to death in car-truck collision in Andhra Pradeh",
+    "summary": "The truck reportedly lost control after a tyre burst. Three other people escaped with injuries.",
+    "link": "https://www.hindustantimes.com/india-news/7-pilgrims-charred-to-death-in-car-truck-collision-in-andhra-pradeh-101798855733756.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:12:22.000Z"
+   },
    {
     "title": "MCC allows resigned candidates to re-enter NEET-PG Round 3",
     "summary": "MCC will let candidates resigning within the allowed window re-enter Round 3 of NEET-PG 2026 counselling. They must register again, pay deposits and submit fresh preferences; earlier choices are cancelled. After…",
@@ -22,13 +91,6 @@
     "link": "https://www.hindustantimes.com/india-news/nta-to-expand-biometric-face-authentication-trials-101798853235048.html",
     "source": "Hindustan Times",
     "date": "2027-01-02T01:33:42.000Z"
-   },
-   {
-    "title": "Another Jammu and Kashmir hamlet found buried in snow",
-    "summary": "Hundreds have been evacuated, while search operations face delays from bad weather and difficult terrain.",
-    "link": "https://www.hindustantimes.com/india-news/another-jammu-and-kashmir-hamlet-found-buried-in-snow-101798851974463.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-02T01:11:46.000Z"
    },
    {
     "title": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
@@ -141,26 +203,6 @@
     "date": "2027-01-01T19:36:42.000Z"
    },
    {
-    "title": "BJP earned 5.8 times over Cong, spent 3.3 times more in FY26",
-    "summary": "BJP reported ₹3,178 crore income and ₹1,789 crore spending in 2025-26, far above Congress, as both parties’ finances fell from election-year highs.",
-    "link": "https://www.hindustantimes.com/india-news/bjp-earned-five-times-over-cong-spent-3-3-times-more-in-fy26-101798831299632.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T19:21:39.000Z"
-   },
-   {
-    "title": "7 burnt alive in Andhra Pradesh as India sees 30 road deaths on 1st day of year",
-    "summary": "At least 30 people were killed and 20 injured in multiple road accidents across India since December 31. Andhra Pradesh reported the deadliest crash, with seven people burnt alive after a container truck collided with…",
-    "link": "https://timesofindia.indiatimes.com/india/7-burnt-alive-in-andhra-pradesh-as-india-sees-30-road-deaths-on-1st-day-of-year/articleshow/137233264.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T19:16:47.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece"
-     }
-    ]
-   },
-   {
     "title": "Ayodhya consecration day in Keralam's 2027 calendar sparks row, CM orders probe",
     "summary": "",
     "link": "https://www.indiatoday.in/india/story/row-over-ayodhya-consecration-day-in-keralams-2027-calendar-cm-orders-probe-3073589-2027-01-02?utm_source=rss",
@@ -219,41 +261,6 @@
     "date": "2027-01-01T18:28:59.000Z"
    },
    {
-    "title": "Serious injustice: Karnataka CM slams Centre over drought relief allocation",
-    "summary": "",
-    "link": "https://www.indiatoday.in/india/karnataka/story/karnataka-drought-relief-dk-shivakumar-centre-rs-2760-crore-aid-3073563-2027-01-01?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T18:01:04.000Z"
-   },
-   {
-    "title": "NEET-PG cut-off lowered by 10 percentile for all categories to fill vacant PG seats",
-    "summary": "The move came as nearly 20,000 postgraduate medical seats remain vacant across the country.",
-    "link": "https://www.hindustantimes.com/india-news/neetpg-cut-off-lowered-by-10-percentile-for-all-categories-to-fill-vacant-pg-seats-101798804462381.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T17:59:24.000Z"
-   },
-   {
-    "title": "Kerala court sentences man to 10 years in jail for sexually abusing daughter",
-    "summary": "Thiruvananthapuram Fast Track Special Court judge Anju Meera Birla also imposed a fine of ₹27,000 on the accused.",
-    "link": "https://www.hindustantimes.com/india-news/kerala-court-sentences-man-to-10-years-in-jail-for-sexually-abusing-daughter-101798824122806.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T17:33:04.000Z"
-   },
-   {
-    "title": "TV, radio broadcasters can face suspension of up to 7 days for first breach as Centre's new telecom rules kick in",
-    "summary": "A second breach can bring up to 14 days off air and a sixth can mean cancellation, but action is not automatic and the Centre decides after a hearing.",
-    "link": "https://www.hindustantimes.com/india-news/tv-radio-broadcasters-can-face-suspension-of-up-to-7-days-for-first-breach-as-centres-new-telecom-rules-kick-in-101798821678266.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T17:28:23.000Z"
-   },
-   {
-    "title": "Akhilesh Yadav takes dig at Congress, stresses winnability as rift over UP poll pact simmers",
-    "summary": "\"First, we have to wipe out the BJP. If our candidates do not win, how will anyone move forward?\" Akhilesh Yadav said.",
-    "link": "https://www.hindustantimes.com/india-news/akhilesh-yadav-takes-dig-at-congress-stresses-winnability-as-rift-over-uttar-pradesh-elections-2027-pact-simmers-seat-sharing-101798822925377.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T17:09:46.000Z"
-   },
-   {
     "title": "Minority report",
     "summary": "",
     "link": "https://frontline.thehindu.com/newsletter/poll-vault-anand-mishra/uttar-pradesh-elections-muslim-voters-political-representation-owaisi-akhilesh/article71879525.ece",
@@ -296,19 +303,6 @@
     "date": "2027-01-01T13:20:58.000Z"
    },
    {
-    "title": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace'",
-    "summary": "The Bangladesh PM on Friday called for a reset of relations with India in a New Year’s message to Modi, against the backdrop of fresh strains in ties.",
-    "link": "https://www.hindustantimes.com/india-news/look-forward-to-advancing-shared-aspirations-for-peace-modi-on-bangladesh-pm-s-new-year-wish-101798809161579.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T13:18:32.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/india/amid-hasina-row-pm-modi-and-tarique-rahman-hit-reset/articleshow/137233750.cms"
-     }
-    ]
-   },
-   {
     "title": "Chinakuri: The deadly cost of coal privatisation",
     "summary": "The government cannot celebrate private participation in coal mining while evading responsibility for the safety of those underground. The Chinakuri mine disaster demands scrutiny of the entire Mine Development and…",
     "link": "https://frontline.thehindu.com/the-nation/chinakuri-mine-disaster-coal-mining-privatisation-safety/article71879685.ece",
@@ -325,11 +319,66 @@
   ],
   "international": [
    {
-    "title": "US, Israel Strike Iran Again, Tehran Warns To Bring Them \"To Their Knees\"",
+    "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's guards targeting 'U.S., Israeli targets'",
+    "summary": "Iranian state media reports explosions in Tehran and other cities",
+    "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T02:50:24.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/us-iran-isreal-war-long-wait-is-over-us-president-donald-trump-on-renewed-attacks-on-iran-mojtana-khamenei-target-12540334#publisher=newsstand"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/iran-strikes-trump-mar-a-lago-briefing-us-israeli-attack-this-cancer-must-be-eradicated-trump-after-us-israeli-joint-strikes-on-iran-3073605-2027-01-02?utm_source=rss"
+     },
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "title": "Iran missile fire forces Tel Aviv residents underground",
+    "summary": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park",
+    "link": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T02:48:49.000Z"
+   },
+   {
+    "title": "US Drops 'Mother Of All Bombs' On Iran, Mojtaba Khamenei Was In Building: Report",
     "summary": "The US and Israel said they targeted Iran's nuclear and other military sites in fresh strikes.",
     "link": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294#publisher=newsstand",
     "source": "NDTV",
-    "date": "2027-01-02T01:52:36.000Z"
+    "date": "2027-01-02T02:36:25.000Z"
+   },
+   {
+    "title": "Iran Arrests Dozens Over Alleged Links To Anti-Government Protests",
+    "summary": "Iranian authorities have accused their arch-foes the United States and Israel of fomenting unrest in the country, while repeatedly accusing separatist and opposition groups of aligning with them.",
+    "link": "https://www.ndtv.com/world-news/iran-arrests-dozens-over-alleged-links-to-anti-government-protests-12540424#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2027-01-02T02:35:31.000Z"
+   },
+   {
+    "title": "Trump’s renewed Iran attack sets up clash with Democratic Congress",
+    "summary": "The U.S. and Israeli strikes reignited a highly unpopular war, following months of economic pressure on Tehran that failed to bring an end to the conflict launched by Trump last February",
+    "link": "https://www.thehindu.com/news/international/trumps-renewed-iran-attack-sets-up-clash-with-democratic-congress/article71882538.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T02:28:51.000Z"
+   },
+   {
+    "title": "Mojtaba Khamenei 'targeted' in US-Israeli strikes, nuclear negotiator Saeed Jalili killed",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/mojtaba-khamenei-top-iran-leaders-among-targets-in-us-israeli-strikes-reports-israel-assassination-attempt-3073607-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-02T02:20:55.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-other-top-leaders-targeted-in-new-us-israel-strikes-report-12540343#publisher=newsstand"
+     }
+    ]
    },
    {
     "title": "Explosions Heard In Dubai Amid Fresh US-Israel Strikes On Iran",
@@ -351,19 +400,6 @@
     "link": "https://www.thehindu.com/news/international/makeshift-stove-in-truck-causes-blast-in-new-york-eight-injured/article71882528.ece",
     "source": "The Hindu",
     "date": "2027-01-02T01:47:07.000Z"
-   },
-   {
-    "title": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report",
-    "summary": "Mojtaba Khamenei had suffered severe wounds in US, Israel attacks months ago, with reports suggesting facial disfigurement.",
-    "link": "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-other-top-leaders-targeted-in-new-us-israel-strikes-report-12540343#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-02T01:43:54.000Z",
-    "also": [
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/story/iran-war-live-us-israel-launch-new-wave-of-air-strikes-missiles-tehran-trump-middle-east-uae-explosions-3073602-2027-01-02?utm_source=rss"
-     }
-    ]
    },
    {
     "title": "5 Injured As JetBlue Plane Slides Off US Runway After Gear Failure",
@@ -393,32 +429,11 @@
     "date": "2027-01-02T01:25:44.000Z"
    },
    {
-    "title": "US, Israel-Iran War Live Updates: Israeli PM Says Iran Strikes Target Nuclear Capacity, Seek Long-Term Change",
-    "summary": "US, Israel-Iran War Live Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US.",
-    "link": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-02T01:18:30.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece"
-     },
-     {
-      "source": "India Today",
-      "link": "https://www.indiatoday.in/world/story/iran-strikes-trump-mar-a-lago-briefing-us-israeli-attack-this-cancer-must-be-eradicated-trump-after-us-israeli-joint-strikes-on-iran-3073605-2027-01-02?utm_source=rss"
-     },
-     {
-      "source": "BBC News",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "title": "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes",
-    "summary": "Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the US and Iran have ratcheted up.",
-    "link": "https://www.ndtv.com/world-news/explosions-heard-in-tehran-isfahan-amid-growing-tensions-with-us-12540109#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-02T01:05:06.000Z"
+    "title": "Live: US dropped 21,700-pound 'mother of all bombs' on Iran island in fresh strikes",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/iran-war-live-us-israel-launch-new-wave-of-air-strikes-missiles-tehran-trump-middle-east-uae-explosions-3073602-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-02T01:10:31.000Z"
    },
    {
     "title": "China making fewer nukes but preparing for faster strikes. What Pentagon found",
@@ -426,13 +441,6 @@
     "link": "https://www.indiatoday.in/world/story/china-nuclear-arsenal-warhead-production-slow-strike-capability-us-pentagon-report-advances-itspc-3073326-2027-01-02?utm_source=rss",
     "source": "India Today",
     "date": "2027-01-02T01:00:00.000Z"
-   },
-   {
-    "title": "U.S. and Israel launch joint campaign against Iran as unpopular war intensifies anew",
-    "summary": "The extent of the apparent strikes or their targets were not immediately clear",
-    "link": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
-    "source": "The Hindu",
-    "date": "2027-01-02T00:51:17.000Z"
    },
    {
     "title": "South African son wins R22 million inheritance battle after siblings try to exclude him from mother's will",
@@ -490,13 +498,6 @@
     "date": "2027-01-01T23:13:13.000Z"
    },
    {
-    "title": "US, Israel launch fresh airstrikes on Iran after months-long lull",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/explosions-rock-tehran-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran-3073599-2027-01-02?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T22:59:04.000Z"
-   },
-   {
     "title": "U.S. prepares for possible second round of strikes in Cuba, WSJ reports",
     "summary": "The Pentagon ‌is moving ​offensive military equipment ⁠into place for potential strikes ‌in Cuba should President Donald Trump order them",
     "link": "https://www.thehindu.com/news/international/us-prepares-for-possible-second-round-of-strikes-in-cuba-wsj-reports/article71881530.ece",
@@ -539,13 +540,6 @@
     "date": "2027-01-01T22:45:26.000Z"
    },
    {
-    "title": "Victim of ‘malicious paid news campaign’: Indian-origin businessman associated with U.S.-Iran talks",
-    "summary": "Mr. Srivastava came under the spotlight after a section of the media reported how the U.S.-based businessman became an intermediary in the U.S.-Iran talks, claiming ties with senior government functionaries in Tehran",
-    "link": "https://www.thehindu.com/news/international/victim-of-malicious-paid-news-campaign-indian-origin-businessman-associated-with-us-iran-talks/article71881517.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T22:37:04.000Z"
-   },
-   {
     "title": "81-year-old widower agreed to sell home for $4 million, then backed out; judges order new hearing",
     "summary": "David Pellone agreed to sell his California home for $4 million after meeting a buyer. He backed out after higher offers, alleging the buyer and broker pressured him to sign. Pellone argued undue influence and…",
     "link": "https://timesofindia.indiatimes.com/world/us/an-81-year-old-california-widower-agreed-to-sell-his-home-of-over-40-years-for-4-million-after-an-agent-knocked-on-his-door-higher-offers-followed-he-refused-to-go-ahead-and-judges-have-now-ordered-a-new-hearing/articleshow/137190797.cms",
@@ -558,6 +552,19 @@
     "link": "https://timesofindia.indiatimes.com/world/us/a-texas-man-began-transforming-his-backyard-fishpond-into-a-handmade-model-of-bethlehem-in-2014-and-opened-it-to-visitors-two-years-later-he-estimates-the-display-will-have-drawn-more-than-10000-people-in-a-decade/articleshow/137196541.cms",
     "source": "Times of India",
     "date": "2027-01-01T22:29:00.000Z"
+   },
+   {
+    "title": "New Year Ceasefire Between Russia And Ukraine Ends",
+    "summary": "A 48-hour New Year ceasefire between Russia and Ukraine came to an end on Friday, with an alert warning of possible missile strikes sounding in Kyiv a few seconds before the official deadline.",
+    "link": "https://www.ndtv.com/world-news/new-year-ceasefire-between-russia-and-ukraine-ends-12540067#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2027-01-01T22:25:33.000Z",
+    "also": [
+     {
+      "source": "BBC News",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
    },
    {
     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
@@ -581,11 +588,11 @@
     "date": "2027-01-01T19:52:32.000Z"
    },
    {
-    "title": "CBI arrests three Union Bank of India officials in bribery case",
-    "summary": "According to the complainant, the accused manager and credit officer had allegedly demanded a bribe of ₹1 crore from her to secure the closure of a vigilance matter and prevent disciplinary action, a CBI spokesperson…",
-    "link": "https://www.thehindu.com/news/international/cbi-arrests-three-union-bank-of-india-officials-in-bribery-case/article71881457.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T19:03:53.000Z"
+    "title": "'Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+    "summary": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries\" and that since 2003 Tehran had used the island as a platform for hostile activity against the US.",
+    "link": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2027-01-01T18:25:12.000Z"
    },
    {
     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -636,13 +643,6 @@
     "date": "2027-01-01T16:50:22.000Z"
    },
    {
-    "title": "John bolton critiques trump's cuba bombing and its implications on us foreign policy",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/video/john-bolton-analyzes-us-military-bombing-of-cuba-under-trump-ytvd-3073460-2027-01-01?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T15:59:02.000Z"
-   },
-   {
     "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
     "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
     "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
@@ -658,6 +658,27 @@
    }
   ],
   "sports": [
+   {
+    "title": "Marillier's scoop, Yuvraj's heroics: What happened on Zimbabwe's last India tour",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-last-odi-series-2002-marillier-yuvraj-mongia-3073350-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-02T02:30:00.000Z"
+   },
+   {
+    "title": "No short-term fixes: Mauricio Pochettino lays down transfer rule at Man United",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/football/story/manchester-united-transfers-pochettino-rules-out-short-term-january-signings-3073606-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-02T02:06:34.000Z"
+   },
+   {
+    "title": "'Deeply sinister': Gillespie hits out at Usman Khawaja over Sandpapergate book",
+    "summary": "Jason Gillespie believes the controversy surrounding Usman Khawaja's book Sabr affected the players and support staff during the ongoing summer. He described the timing of its release as \"deeply sinister\" and said…",
+    "link": "https://timesofindia.indiatimes.com/sports/cricket/news/deeply-sinister-jason-gillespie-hits-out-at-usman-khawaja-over-sandpapergate-book/articleshow/137237215.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T01:55:52.000Z"
+   },
    {
     "title": "India's 2027 ODI World Cup hopes under threat? Robin Uthappa warns Gill, Gambhir",
     "summary": "",
@@ -888,6 +909,13 @@
     "date": "2027-01-01T15:49:40.000Z"
    },
    {
+    "title": "Can Audrey Werro chase down athletics’ longest-standing mark?",
+    "summary": "The 22-year-old Swiss athlete in 2026 became the first woman since Jarmila Kratochvilova to run the 800m in under 1:54.00 — and she did it thrice. She faces stiff competition from Femke Broeders-Bol and Keely Hodgkinson…",
+    "link": "https://www.thehindu.com/sport/athletics/can-audrey-werro-chase-down-athletics-longest-standing-mark/article71880987.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T15:49:08.000Z"
+   },
+   {
     "title": "India's squad for BGT expected next week, Siraj faces tough competition",
     "summary": "",
     "link": "https://www.indiatoday.in/sports/cricket/story/india-border-gavaskar-trophy-squad-next-week-mohammed-siraj-selection-3073432-2027-01-01?utm_source=rss",
@@ -908,13 +936,6 @@
     ]
    },
    {
-    "title": "Hazare Trophy: Vidarbha eyeing an encore, says coach Ghani",
-    "summary": "He is glad the law of averages caught up with the team in the league stage itself, in a narrow one-run loss to Andhra",
-    "link": "https://www.thehindu.com/sport/cricket/hazare-trophy-vidarbha-eyeing-an-encore-says-coach-ghani/article71880880.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T14:43:25.000Z"
-   },
-   {
     "title": "After Rs 14 crore KKR deal, Stokes backs PSL's big-money strategy to challenge IPL",
     "summary": "Ben Stokes supported the PSL’s overseas spending, saying international stars can expand its commercial reach. He said increased revenue might eventually raise pay for Pakistani stars Babar Azam and Haris Rauf. On a…",
     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/after-rs-14-crore-kkr-deal-ben-stokes-backs-psls-big-money-strategy-to-challenge-ipl-cash-is-king/articleshow/137226269.cms",
@@ -926,20 +947,6 @@
       "link": "https://www.indiatoday.in/sports/cricket/story/ben-stokes-defends-psl-big-money-signings-local-players-pay-disparity-3073214-2027-01-01?utm_source=rss"
      }
     ]
-   },
-   {
-    "title": "Sports Ministry turns to IPL as it plans reforms for India's professional leagues",
-    "summary": "",
-    "link": "https://www.indiatoday.in/sports/cricket/story/sports-ministry-ipl-franchise-leaders-meeting-mansukh-mandaviya-sports-leagues-3073327-2027-01-01?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T13:30:18.000Z"
-   },
-   {
-    "title": "PSL could face schedule rejig as PAK's South Asian Games plan threatens clash",
-    "summary": "",
-    "link": "https://www.indiatoday.in/sports/cricket/story/psl-2027-schedule-rejig-south-asian-games-april-clash-pakistan-3073249-2027-01-01?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T12:08:58.000Z"
    },
    {
     "title": "Rohit on the verge of history! Two major records await India star against Zimbabwe",
@@ -954,16 +961,16 @@
     "link": "https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-batter-goes-level-with-rohit-sharma-scores-264-off-141-balls-in-one-day-game/articleshow/137223653.cms",
     "source": "Times of India",
     "date": "2027-01-01T12:02:50.000Z"
-   },
-   {
-    "title": "Six needed, four conceded: Chris Jordan pulls off last-over escape for Sixers",
-    "summary": "Defending a target of 165, the Sixers looked to be heading for defeat after the Renegades made a fine start to their chase. The home side were cruising at 72 without loss after five overs and needed just six runs from…",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/big-bash-league/chris-jordan-defends-six-runs-off-last-over-help-sydney-sixers-beat-renegades-by-one-run-in-thriller/articleshow/137222228.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T11:16:33.000Z"
    }
   ],
   "business": [
+   {
+    "title": "24 new Amrit Bharat trains in 2027; Delhi-Howrah fare may be one-third of Rajdhani",
+    "summary": "Faster rail travel at a more affordable fare is the promise behind the proposed daily Amrit Bharat service between Delhi and Howrah. The service aims to bring journey times closer to those of the Rajdhani Express while…",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/indian-railways-plans-24-new-amrit-bharat-train-services-in-2027-first-a-daily-delhi-howrah-service-is-expected-to-cover-the-journey-in-under-20-hours-offering-common-man-a-cheaper-alternative-at-nearly-one-third-of-rajdhani-express-fare/articleshow/137227648.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:31:00.000Z"
+   },
    {
     "title": "RBI forex swap collections swell to $167 billion",
     "summary": "",
@@ -1168,13 +1175,6 @@
     "link": "https://www.indiatoday.in/business/personal-finance/story/irdai-insurance-reforms-2027-explained-claim-reviews-mis-selling-grievance-redressal-3073059-2027-01-01?utm_source=rss",
     "source": "India Today",
     "date": "2027-01-01T08:13:13.000Z"
-   },
-   {
-    "title": "‘Real King of 2026’: Piyush Goyal hails India’s trade deals in 2026 and $859 billion exports",
-    "summary": "In December 2026, India advanced trade agreements with Canada, the United States and the European Union. Piyush Goyal described the progress as a “December trade hat-trick,” citing rising exports and stronger…",
-    "link": "https://timesofindia.indiatimes.com/business/india-business/real-king-of-2026-piyush-goyal-hails-indias-trade-deals-in-2026-and-859-billion-exports/articleshow/137218953.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T08:07:01.000Z"
    },
    {
     "title": "Pomegranate cultivation transforms western Rajasthan: The rise of red pearls in the Luni Basin",
@@ -1912,11 +1912,11 @@
     "date": "2026-12-31T04:57:37.000Z"
    },
    {
-    "title": "Planning a January detox after December binge? Does your body need it?",
+    "title": "All Nipah contacts in Jagtial released from quarantine",
     "summary": "",
-    "link": "https://www.indiatoday.in/health/story/detox-diets-after-festive-overeating-balanced-meals-expert-advice-3070175-2026-12-31?utm_source=rss",
-    "source": "India Today",
-    "date": "2026-12-31T02:32:22.000Z"
+    "link": "https://www.thehindu.com/news/national/telangana/all-nipah-contacts-in-jagtial-released-from-quarantine/article71873490.ece",
+    "source": "The Hindu",
+    "date": "2026-12-31T04:57:16.000Z"
    }
   ],
   "editorials": [
@@ -2505,6 +2505,27 @@
     "date": "2027-01-01T15:37:00.000Z"
    },
    {
+    "title": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months - www.pib.gov.in",
+    "summary": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months www.pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuNnlwV2VWSzdFd05VYTR6aEdDRWhHdWpjT2d5N3p4VHpUQkJsQndxeWV5VS1kM2c2LXdHeS0wT1dpWU1ZbU80VC1XSkN5cmFkenBqV19zU1k5X3dYZ01RVXNFeWt1bFN1SFJB?oc=5",
+    "source": "PIB via Google News",
+    "date": "2027-01-01T13:32:00.000Z"
+   },
+   {
+    "title": "Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68 - www.pib.gov.in",
+    "summary": "Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68 www.pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2c3g5b0JTUllsMTIySVV0ZTNOcVdtSGRHNkxBVnhBX2RRbWg0SWFEdHJPeU5ZQk5FVFJPdTdxbm1HUW9EaXNkZlFvVFppR1hHT2MyaTZCbXMyM0pDalJ1a0k0MlRYOE1T?oc=5",
+    "source": "PIB via Google News",
+    "date": "2027-01-01T12:29:00.000Z"
+   },
+   {
+    "title": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap - pib.gov.in",
+    "summary": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWdfWGY1bVVMMHlCRmRGLUFnZGRqYVJyMDR2QW4zUnNPd3VINmI1T1Z4VVJUWlNsdmNpSEtxSnhaZHJHRnlqeExSZW4wMkNrMHB6THVQSmdBeTNOUnJCTElVQW9qa0JPUkdDeGtWVWxSY3NZV3lOa093MDBwcWpXN2VMTkY?oc=5",
+    "source": "PIB via Google News",
+    "date": "2027-01-01T12:29:00.000Z"
+   },
+   {
     "title": "Chairperson Justice Satish Chandra Sharma (Retd.) writes to Speakers of Lok Sabha, State/UT Legislative Assemblies for nomination of Associate Members - www.pib.gov.in",
     "summary": "Chairperson Justice Satish Chandra Sharma (Retd.) writes to Speakers of Lok Sabha, State/UT Legislative Assemblies for nomination of Associate Members www.pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00VkVzcGUxa1V0U0oxQzFGcXBNMi1mY29ZSWxoSno3NVJ4Vks3a2taVzRVT0h3Ry0xR2xxcnQ5cUhVTEhacEcxSEgwdGlXa3ZrckhpX2pXVFZNRi04cmx6VmhIZ2NveHBPUF9R?oc=5",
@@ -2568,25 +2589,11 @@
     "date": "2027-01-01T10:47:00.000Z"
    },
    {
-    "title": "Government of India extends Customs Duty Exemption on Cotton imports up to 30th June 2027 - www.pib.gov.in",
-    "summary": "Government of India extends Customs Duty Exemption on Cotton imports up to 30th June 2027 www.pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OaWhVOXlHcUZzczVrb0E2bnBWR05Ya2xudmxETkczWjBkSUpZb1FKeUtTZjdUSXJTUDNTTXg3MHFSblRFcDBUa2NpdFBpa0NiUVMwSDluRWRkdnViVzBEY3NtaGhGUHVscjNsZVpNeHktVXQ2ZWRtTzYxUV8?oc=5",
-    "source": "PIB via Google News",
-    "date": "2027-01-01T10:37:00.000Z"
-   },
-   {
     "title": "MY Bharat – Where Digital India Meets Young India - pib.gov.in",
     "summary": "MY Bharat – Where Digital India Meets Young India pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0ekdRU0tyeVZRb2ltTmFqak9JLTgyY1hmY2ZtV0pkMXhlUmI2NWNnSUFxT0Y3d1RnRkZobUs4X3pPcGhkenB5ckktTzhXeVVURmd4R0xYY3VqLVJqeGw4VkhaR2pHdV9VZHA0WnhnbXo3WXZ3R3c4RnBB?oc=5",
     "source": "PIB via Google News",
     "date": "2027-01-01T10:23:51.000Z"
-   },
-   {
-    "title": "SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline - pib.gov.in",
-    "summary": "SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY2JpTmtsaWJhMXk3bFhMM3NVeGljNTJFcmYxdkFoRXZSTURsWk04YUR6MVpPOGUyUVJGMk5xTXdzTk04Y1JBbmdkVGQzWkRPS2dsLVlWU0Q5NFpfb09reVZrUm5sM1AtTUZB?oc=5",
-    "source": "PIB via Google News",
-    "date": "2027-01-01T10:22:00.000Z"
    },
    {
     "title": "Viksit Bharat- G RAM G - pib.gov.in",
@@ -2598,7 +2605,7 @@
    {
     "title": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance - www.pib.gov.in",
     "summary": "Shri Sunil Kumar Singh takes charge as Chairman, Central Board of Direct Taxes, Department of Revenue, Ministry of Finance www.pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VTndDckszVWt4eGM4Z1JCbzFRTXRYR0FQOVZubFBRa0FSNEZGdTJCWXlFVEt3dWVJY080LTRBcEdpRTRyRHFZY2NJd3A2UDZsMlRJUlFCU2J0dzktRHNSX0pQV3drLTd5MGZ0QWpSTHFWSVpZcHN2Umw0R3o?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2Z1poWVZOSHBQSDIwWUxucGtKMlVJUnQ4TmxEYzNwNnM5eTdTOVAyTWVqdXk0WV9rMVRBREp1X3UwckpTRnNodnhWMkFibGdrbnl5eF9sTUlnZENNZHQ0ZVhZV2JmcG05?oc=5",
     "source": "PIB via Google News",
     "date": "2027-01-01T09:10:00.000Z"
    },
@@ -2615,13 +2622,6 @@
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80am1DMmRFWHJWc09nYlZtUHlEMVJZcEE3cWNnRDlyZ09ZUzA0WVpYcnNBMmxfanJ2QjB1d0lPVEhCUzZQWnBkMjhiYWZwd0RTWTEtSjRUWnMtUnd5RnZYaXp3VDNRT0VhUzJUZV9Qb1ZpUlo5YXN0QThlNURZUQ?oc=5",
     "source": "PIB via Google News",
     "date": "2027-01-01T08:13:00.000Z"
-   },
-   {
-    "title": "Winter Session of Parliament Adjourns Sine-Die - www.pib.gov.in",
-    "summary": "Winter Session of Parliament Adjourns Sine-Die www.pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XOGU3XzB4VnkxOGVrenRadmcxekdEV2dLb1FYbVhiN3p3eXc4X0dUbU8zXy0tZkRZWG5KcnkwaTB5NHQzbmlkWjJvUEZCaG1jTGxmek1BUEgyd1dHRVJmU2ZCTDFEdFB1QURR?oc=5",
-    "source": "PIB via Google News",
-    "date": "2027-01-01T07:57:08.000Z"
    },
    {
     "title": "Press Note Details: Press Information Bureau - www.pib.gov.in",
@@ -2673,6 +2673,13 @@
     "date": "2026-12-31T23:20:11.000Z"
    },
    {
+    "title": "Winter Session of Parliament Adjourns Sine-Die - pib.gov.in",
+    "summary": "Winter Session of Parliament Adjourns Sine-Die pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NZlBwb0Q0dFZwLTJPbUl4NEdQcFJjNFZTU3BudDZYUzJXSnEtWWR4VHhvazlYdnRTRy1IMGNVZC1XVkdCajJaTnR4em8tU2RSRlEtbkE0S3dpX3JhOUROQl9WczJUZjZwYllTSDdmMHJnQ0VpcWxKRC1ZT08?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-31T17:27:00.000Z"
+   },
+   {
     "title": "INDIA- MONGOLIA JOINT MILITARY EXERCISE NOMADIC ELEPHANT COMMENCES AT PITHORAGARH - www.pib.gov.in",
     "summary": "INDIA- MONGOLIA JOINT MILITARY EXERCISE NOMADIC ELEPHANT COMMENCES AT PITHORAGARH www.pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlOGxvZlNsbndldlExSlNzSGs0VGxvOFpVVVNLZ0N5ZExla3ZwZUhuR18tUGFuTkJITTRVcUNGZTJ5QUhQYlN5eFJpU2dmdFppZ0NMTmU0RllsN1Q5WWwxcUl4T0g3OGc1YkZKb1kyMFdqNm1pdHg2QV9xYXQ?oc=5",
@@ -2694,11 +2701,11 @@
     "date": "2026-12-31T17:27:00.000Z"
    },
    {
-    "title": "Photo Album - Press Information Bureau",
-    "summary": "Photo Album Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lNXdxQmx5dDU2Q3BWX19DYkhFOGgyNTE3c0ZKWVotdFBEdjc4Z2l2SGJNb0ttY1ZIYTZ5THhUQ3Z4Rk56R0ZybGQwN3ZIYzJTbklEVE9VbC1rMFRUMGdHdnllQXhVM0d4aTlRam9UbEJ5N3pl?oc=5",
+    "title": "Photo Album 236519 - pib.gov.in",
+    "summary": "Photo Album 236519 pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uWlRwYmI0SUtrZGJ2MUpsdXRHSlhsNnNkcndVYVRmTXJxY2YyNEZxcnFjWFBsUVZkcVZZUnFNcTRyOWg5dzhUdHJJdGk5QlBmbm1PUTNWNklMZkU5NzlMUHVZRHlIYXpIczhnLWdvcXkzaEJr?oc=5",
     "source": "PIB via Google News",
-    "date": "2026-12-31T14:24:00.000Z"
+    "date": "2026-12-31T16:16:00.000Z"
    },
    {
     "title": "Press Release - Press Information Bureau",
@@ -2722,8 +2729,8 @@
     "date": "2026-12-31T13:18:00.000Z"
    },
    {
-    "title": "Features | PIB - Press Information Bureau",
-    "summary": "Features | PIB Press Information Bureau",
+    "title": "Features | PIB - pib.gov.in",
+    "summary": "Features | PIB pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92SXdITnZndFl6ZEl2LVhVSXVUa2NmQ2kwbHpJZ2t2VndLajEwTnZ5Rm1Gc3kyVEY2MjExWUtEVjBtUVZzd0o1SXFyMjJ5M2R1aGZORzNYSkNlcE1IR1JvbDZZNmpyQndv?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-31T13:13:02.000Z"
@@ -2762,16 +2769,16 @@
     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01WHhVdHFoSHIwUngyaHUzaDN3QTY4LWxHUDBJRUtNM0hlZXZOcTFOMzJtY3VPb253NWI5TFl0YWp1YXVvSXNzVzlDQWc1bVdmbkdGUUpmT2pQZDZyLURRSHJJYlhNOUNSRU54QnpXNG1WaGhPMVNaSWtNWVk?oc=5",
     "source": "PIB via Google News",
     "date": "2026-12-31T10:58:00.000Z"
-   },
-   {
-    "title": "Shivraj Singh Chouhan presents Rural Development Ministry’s 2026 achievements at Delhi press conference - Press Information Bureau",
-    "summary": "Shivraj Singh Chouhan presents Rural Development Ministry’s 2026 achievements at Delhi press conference Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mZXVCTlJSRm5hcGZhY0ZIQVc3TFA0ZUhsSHNoZ2gwQWdKbGZEMzQweGRQYUVoZ2c3V0lvWGkwUnlRREctOFJyS09UY3RDVkZ4OHRFdktsWkJuVjF2Ql9XRGwzY1k1bG9pOVg4?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-31T10:44:00.000Z"
    }
   ],
   "tourism": [
+   {
+    "title": "Hyderabad’s favourite hangout spots: 5 places to spend a day outdoors",
+    "summary": "The calendar changes every year, but some places in Hyderabad remain perennial favourites. Come a festival or a long weekend, these popular hangouts draw families and visitors in large numbers.",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-favourite-hangout-spots-5-places-to-spend-a-day-outdoors/article71867886.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T00:55:45.000Z"
+   },
    {
     "title": "New Year 2027: Experts across fields share their plans to slow down, take a pause, and embrace the joy of missing out.",
     "summary": "Happy New Year! After a hectic 2026, we ask experts how they plan to slow down, navigate technology that overwhelms, AI, and embrace the Joy of Missing Out (JOMO) in the year ahead",
@@ -2823,6 +2830,13 @@
    }
   ],
   "city-delhi": [
+   {
+    "title": "In 2019, a 9-year-old girl was raped and murdered in Delhi, with no eyewitness to the crime; 6 years later, court sentences accused to life imprisonment on forensic evidence",
+    "summary": "A Delhi court sentenced Wasim Ahmad to life imprisonment for the 2019 rape and murder of a nine-year-old girl. The girl lived with her family in a parking area beneath a building operating as paying-guest accommodation…",
+    "link": "https://timesofindia.indiatimes.com/city/delhi/in-2019-a-9-year-old-girl-was-raped-and-murdered-in-delhi-with-no-eyewitness-to-the-crime-6-years-later-court-convicts-him-on-forensic-evidence/articleshow/137237258.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:00:44.000Z"
+   },
    {
     "title": "Retired SC judge Ranjana Prakash Desai to head Delhi UCC panel",
     "summary": "Three States have implemented the uniform legal framework so far — Uttarakhand, Assam and Gujarat. Justice (retd.) Desai and Mr. Shatrughan Singh were also part of the five-member panel constituted to draft the law for…",
@@ -2992,13 +3006,6 @@
     "date": "2027-01-01T15:22:05.000Z"
    },
    {
-    "title": "Inter-state cyber scam: HC declines pre-arrest bail to woman who cheated 25 people",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/delhi/inter-state-cyber-scam-hc-declines-pre-arrest-bail-to-woman-who-cheated-25-people/articleshow/137228130.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T15:17:30.000Z"
-   },
-   {
     "title": "Drivers wary of EV shift amid charging, financial concerns",
     "summary": "Delhi’s EV Policy 2.0 makes electric models mandatory for new registrations of L5-category three-wheelers and N1 goods carriers from January 1, 2027; drivers cite high vehicle costs, inadequate charging infrastructure…",
     "link": "https://www.thehindu.com/news/cities/Delhi/drivers-wary-of-ev-shift-amid-charging-financial-concerns/article71876919.ece",
@@ -3106,6 +3113,20 @@
   ],
   "city-mumbai": [
    {
+    "title": "Maharashtra Lokayukta received 4,678 complaints in 2025, but only 122 involved allegations against public servants; just three complaints targeted ministers, while 56 cases saw action recommended",
+    "summary": "Maharashtra’s Lokayukta registered 4,678 complaints in 2025, mostly grievances, with 122 alleging public servants’ wrongdoing. Revenue and forest departments led complaints, followed by municipal corporations, zilla…",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-lokayukta-received-4678-complaints-in-2025-but-only-122-involved-allegations-against-public-servants-just-three-complaints-targeted-ministers-while-56-cases-saw-action-recommended/articleshow/137237567.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:41:56.000Z"
+   },
+   {
+    "title": "For 11 months, not a single baby was born in 149 villages of Maharashtra's Ratnagiri district; most have small populations, with 49 villages having 101-200 residents and 14 having fewer than 50, while 180 of the 888 couples of reproductive age have no children",
+    "summary": "Ratnagiri reviewed reports of zero births in 149 villages during January-November 2026, citing small populations. Officials counted 888 reproductive-age couples in these villages, including 180 couples who had no…",
+    "link": "https://timesofindia.indiatimes.com/city/mumbai/for-11-months-not-a-single-baby-was-born-in-149-villages-of-maharashtras-ratnagiri-district-most-have-small-populations-with-49-villages-having-101-200-residents-and-14-having-fewer-than-50-while-180-of-the-888-couples-of-reproductive-age-have-no-children/articleshow/137237525.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:30:42.000Z"
+   },
+   {
     "title": "Bombay HC quashes stop-work notices against Juhu redevelopment project, says property falls outside revised defence restriction zone",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/mumbai/bombay-hc-quashes-stop-work-notices-against-juhu-redevelopment-project-says-property-falls-outside-revised-defence-restriction-zone/articleshow/137232434.cms",
@@ -3141,8 +3162,8 @@
     "date": "2027-01-01T19:19:00.000Z"
    },
    {
-    "title": "Maharashtra FDA suspends licence of BMC-run Bhabha Hospital’s blood bank in Mumbai yet again",
-    "summary": "",
+    "title": "Maharashtra FDA suspends BMC-run Bhabha Hospital’s blood bank licence yet again",
+    "summary": "The FDA suspended Bhabha Hospital’s blood bank licence from January 1 to 5, its fourth suspension in 2026. Officials cited regulatory breaches, while earlier closures involved inadequate staffing. A civic official said…",
     "link": "https://timesofindia.indiatimes.com/city/mumbai/maharashtra-fda-suspends-licence-of-bmc-run-bhabha-hospitals-blood-bank-in-mumbai-yet-again/articleshow/137231643.cms",
     "source": "Times of India",
     "date": "2027-01-01T19:18:00.000Z"
@@ -3244,20 +3265,6 @@
     "link": "https://timesofindia.indiatimes.com/city/mumbai/a-mumbai-woman-travelling-in-a-ladies-coach-was-drugged-with-diwali-sweets-offered-as-prasad-and-robbed-of-rs-3-5-lakh-worth-of-jewellery-before-reaching-dadar/articleshow/137220011.cms",
     "source": "Times of India",
     "date": "2027-01-01T08:59:43.000Z"
-   },
-   {
-    "title": "Mumbai records 158,044 property registrations in 2026, up 5% and 14-year high, state earns Rs 14,035 crore, Dec registrations rise 5% to 15,075 but revenue dips 3% to Rs 1,210 crore, Knight Frank says",
-    "summary": "Greater Mumbai recorded 158,044 property registrations in 2026, up 5% year on year and a 14-year high, with the state collecting Rs 14,035 crore, Knight Frank India data shows. December registrations rose 5% to 15,075…",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/mumbai-records-158044-property-registrations-in-2026-up-5-and-14-year-high-state-earns-rs-14035-crore-dec-registrations-rise-5-to-15075-but-revenue-dips-3-to-rs-1210-crore-knight-frank-says/articleshow/137220054.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T08:56:04.000Z"
-   },
-   {
-    "title": "Paid Rs 5,000 for New Year party, got chaos instead: Scenes at Mumbai's Sahara Star Hotel as organisers fail to turn up; watch",
-    "summary": "A Sahara Star New Year’s Eve party descended into chaos when organisers failed to appear. Attendees paid Rs 5,000 or more per person, but found no organisers when they arrived. Police reached the venue to control the…",
-    "link": "https://timesofindia.indiatimes.com/city/mumbai/paid-rs-5000-for-new-year-party-got-chaos-instead-scenes-at-mumbais-sahara-star-hotel-as-organisers-fail-to-turn-up-watch/articleshow/137219528.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T08:33:06.000Z"
    },
    {
     "title": "Sharad Pawar admitted to south Mumbai hospital for follow-up tests: Supriya Sule",
@@ -4208,6 +4215,14 @@
   ],
   "city-hyderabad": [
    {
+    "title": "Hyderabad’s favourite hangout spots: 5 places to spend a day outdoors",
+    "summary": "The calendar changes every year, but some places in Hyderabad remain perennial favourites. Come a festival or a long weekend, these popular hangouts draw families and visitors in large numbers.",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-favourite-hangout-spots-5-places-to-spend-a-day-outdoors/article71867886.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T00:55:45.000Z",
+    "event": true
+   },
+   {
     "title": "Land transfer to Exhibition Society soon, say ministers at Numaish inauguration",
     "summary": "",
     "link": "https://www.thehindu.com/news/cities/Hyderabad/land-transfer-to-exhibition-society-soon-say-ministers-at-numaish-inauguration/article71881157.ece",
@@ -4482,13 +4497,6 @@
     "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-police-book-1472-drunk-driving-cases-from-new-years-eve-to-6-am-on-january-1/article71879323.ece",
     "source": "The Hindu",
     "date": "2027-01-01T13:20:43.000Z"
-   },
-   {
-    "title": "Telugu cinema in 2027: ‘Varanasi’, ‘Spirit’, ‘Dragon’ and other releases to look out for",
-    "summary": "From tentpole films starring Mahesh Babu, Prabhas and Jr NTR to fresh genre bets, here’s what Telugu cinema has in store",
-    "link": "https://www.thehindu.com/entertainment/movies/telugu-cinema-in-2027-mahesh-babus-varanasi-prabhas-spirit-jr-ntr-dragon-and-other-releases-to-look-out-for/article71871981.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T12:26:08.000Z"
    }
   ],
   "city-shillong": [
@@ -4569,7 +4577,7 @@
     "summary": "US, Israel-Iran War Live Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US.",
     "link": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
     "source": "NDTV",
-    "date": "2027-01-02T01:18:30.000Z",
+    "date": "2027-01-02T02:29:06.000Z",
     "category": "international",
     "papers": 4,
     "also": [
@@ -4586,7 +4594,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "top": true
+    "top": true,
+    "brief": "The United States and Israel launched joint missile and drone strikes against Iran, targeting its nuclear capacity and responding to alleged hostile activities. In retaliation, Iran fired missiles and drones at U.S. and Israeli targets, leading to regional explosions."
    },
    {
     "title": "Gaza sees deadliest day since Eisenkot took power as Israeli strikes kill 20",
@@ -4639,11 +4648,11 @@
     "brief": "The Reserve Bank of India will issue new ten and twenty rupee banknotes with enhanced security features and increased thickness for better durability. Existing notes in these denominations and all prior one hundred rupee notes will remain legal tender."
    },
    {
-    "title": "Salman Khan shares selfie of his bruised face hours after cosy photo with Iulia Vantur, leaves fans worried",
-    "summary": "Salman Khan posted a New Year selfie showing bruises and bandages near his eye, prompting fans to wonder whether he was injured while filming Monster.",
-    "link": "https://www.hindustantimes.com/entertainment/bollywood/salman-khan-shares-selfie-of-his-bruised-face-hours-after-cosy-photo-with-iulia-vantur-leaves-fans-worried-monster-101798822006244.html",
+    "title": "King box office collection day 9: Shah Rukh Khan’s film crosses Dunki’s lifetime haul after New Year’s Day boost",
+    "summary": "Shah Rukh Khan and Suhana Khan’s King saw a jump in box office collection aided by the New Year holiday.",
+    "link": "https://www.hindustantimes.com/entertainment/bollywood/king-box-office-collection-day-9-shah-rukh-khan-suhana-khan-film-sees-jump-on-new-year-day-2027-deepika-padukone-101798819422504.html",
     "source": "Hindustan Times",
-    "date": "2027-01-01T16:57:56.000Z",
+    "date": "2027-01-01T16:44:20.000Z",
     "category": "entertainment",
     "papers": 3,
     "also": [
@@ -4702,27 +4711,51 @@
     "brief": "India's gross GST collections rose 24 percent to over ₹2.16 lakh crore in December compared to the previous year. This marks the third straight month of growth exceeding 20 percent, driven largely by import-linked revenues."
    },
    {
-    "title": "US, Israel Strike Iran Again, Tehran Warns To Bring Them \"To Their Knees\"",
-    "summary": "The US and Israel said they targeted Iran's nuclear and other military sites in fresh strikes.",
-    "link": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-02T01:52:36.000Z",
+    "title": "Iran missile fire forces Tel Aviv residents underground",
+    "summary": "In the centre of the city, incoming missiles forced partygoers who had been hoping to attend a rave to head below ground into a car park",
+    "link": "https://www.thehindu.com/news/international/iran-missile-fire-forces-tel-aviv-residents-underground/article71882545.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T02:48:49.000Z",
     "category": "international"
    },
    {
-    "title": "Explosions Heard In Dubai Amid Fresh US-Israel Strikes On Iran",
-    "summary": "Explosions were heard on Saturday in Dubai following the launch of fresh Israeli-US strikes against Iran, witnesses told AFP.",
-    "link": "https://www.ndtv.com/world-news/explosions-heard-in-dubai-amid-fresh-us-israel-strikes-on-iran-12540360#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-02T01:50:37.000Z",
-    "category": "international"
+    "title": "24 new Amrit Bharat trains in 2027; Delhi-Howrah fare may be one-third of Rajdhani",
+    "summary": "Faster rail travel at a more affordable fare is the promise behind the proposed daily Amrit Bharat service between Delhi and Howrah. The service aims to bring journey times closer to those of the Rajdhani Express while…",
+    "link": "https://timesofindia.indiatimes.com/business/india-business/indian-railways-plans-24-new-amrit-bharat-train-services-in-2027-first-a-daily-delhi-howrah-service-is-expected-to-cover-the-journey-in-under-20-hours-offering-common-man-a-cheaper-alternative-at-nearly-one-third-of-rajdhani-express-fare/articleshow/137227648.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:31:00.000Z",
+    "category": "business"
    },
    {
-    "title": "India's 2027 ODI World Cup hopes under threat? Robin Uthappa warns Gill, Gambhir",
+    "title": "Madhya Pradesh recorded 65 tiger deaths in 2026",
+    "summary": "Experts linked the toll partly to the state’s growing tiger population of 785, while citing disease, territorial fights and poaching among the causes.",
+    "link": "https://www.hindustantimes.com/india-news/madhya-pradesh-recorded-65-tiger-deaths-in-2026-101798856926058.html",
+    "source": "Hindustan Times",
+    "date": "2027-01-02T02:30:31.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Air India issues travel advisory amid fresh escalations in Middle East, warns of delays & cancellations",
     "summary": "",
-    "link": "https://www.indiatoday.in/sports/cricket/story/india-2027-odi-world-cup-robin-uthappa-selection-warning-gill-gambhir-3073603-2027-01-02?utm_source=rss",
+    "link": "https://timesofindia.indiatimes.com/india/air-india-issues-travel-advisory-amid-fresh-escalations-in-middle-east-warns-of-delays-cancellations/articleshow/137237473.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T02:30:27.000Z",
+    "category": "national"
+   },
+   {
+    "title": "Marillier's scoop, Yuvraj's heroics: What happened on Zimbabwe's last India tour",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/cricket/story/india-vs-zimbabwe-last-odi-series-2002-marillier-yuvraj-mongia-3073350-2027-01-02?utm_source=rss",
     "source": "India Today",
-    "date": "2027-01-02T01:50:22.000Z",
+    "date": "2027-01-02T02:30:00.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "No short-term fixes: Mauricio Pochettino lays down transfer rule at Man United",
+    "summary": "",
+    "link": "https://www.indiatoday.in/sports/football/story/manchester-united-transfers-pochettino-rules-out-short-term-january-signings-3073606-2027-01-02?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-02T02:06:34.000Z",
     "category": "sports"
    },
    {
@@ -4740,30 +4773,6 @@
     "source": "Times of India",
     "date": "2027-01-02T01:42:49.000Z",
     "category": "entertainment"
-   },
-   {
-    "title": "MCC allows resigned candidates to re-enter NEET-PG Round 3",
-    "summary": "MCC will let candidates resigning within the allowed window re-enter Round 3 of NEET-PG 2026 counselling. They must register again, pay deposits and submit fresh preferences; earlier choices are cancelled. After…",
-    "link": "https://timesofindia.indiatimes.com/india/mcc-allows-resigned-candidates-to-re-enter-neet-pg-round-3/articleshow/137237115.cms",
-    "source": "Times of India",
-    "date": "2027-01-02T01:40:34.000Z",
-    "category": "national"
-   },
-   {
-    "title": "AIIMS-led Indian trial helps stroke device secure European certification",
-    "summary": "A multicentre Indian trial led by AIIMS explored the Supernova stent retriever as a treatment option for ischaemic stroke. Among 32 adults treated at eight hospitals, blood flow was restored in 93.8 per cent of cases…",
-    "link": "https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms",
-    "source": "Times of India",
-    "date": "2027-01-02T01:36:23.000Z",
-    "category": "national"
-   },
-   {
-    "title": "Kishan would've been SRH captain if Vettori wasn't there: Chopra's huge claim",
-    "summary": "Pat Cummins was unavailable for the first half of the Indian Premier League season last year, forcing SRH to hand over the captaincy to Kishan. The wicketkeeper-batter led the side during Cummins' absence and also took…",
-    "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ishan-kishan-would-have-been-srh-captain-if-vettori-was-not-there-aakash-chopras-makes-huge-claim/articleshow/137226512.cms",
-    "source": "Times of India",
-    "date": "2027-01-02T01:30:00.000Z",
-    "category": "sports"
    },
    {
     "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
@@ -4787,14 +4796,6 @@
     "link": "https://timesofindia.indiatimes.com/business/india-business/rbi-forex-swap-collections-swell-to-167-billion/articleshow/137234109.cms",
     "source": "Times of India",
     "date": "2027-01-01T22:03:26.000Z",
-    "category": "business"
-   },
-   {
-    "title": "Trump names India-US trade deal among major achievements of 2026",
-    "summary": "",
-    "link": "https://www.indiatoday.in/business/story/trump-counts-india-trade-deal-among-key-achievements-of-his-administration-in-2026-3073598-2027-01-02?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T22:00:57.000Z",
     "category": "business"
    },
    {

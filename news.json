@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:44:30.471Z",
+ "updated": "2027-01-02T00:15:01.224Z",
  "categories": {
   "national": [
    {
@@ -331,6 +331,20 @@
   ],
   "international": [
    {
+    "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's armed forces 'firing at targets'",
+    "summary": "Iranian state media reports explosions in Tehran and other cities",
+    "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T00:08:34.000Z"
+   },
+   {
+    "title": "US, Israel, Iran War Live News Updates: Trump Says US, Israel Launched Joint Campaign Against Iran",
+    "summary": "US, Israel, Iran War Live News Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US",
+    "link": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2027-01-02T00:03:30.000Z"
+   },
+   {
     "title": "One dead, five injured as Awami League activists clash with forces in Bangladesh",
     "summary": "",
     "link": "https://www.indiatoday.in/world/story/one-killed-five-injured-in-clash-between-awami-league-activists-and-security-forces-in-bangladesh-3073597-2027-01-02?utm_source=rss",
@@ -351,18 +365,28 @@
     "date": "2027-01-01T23:42:46.000Z"
    },
    {
+    "title": "U.S., Israel launch fresh strikes on Iran",
+    "summary": "The extent of the apparent strikes or their targets were not immediately clear",
+    "link": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T23:41:52.000Z",
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/explosions-heard-in-tehran-isfahan-amid-growing-tensions-with-us-12540109#publisher=newsstand"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/explosions-rock-tehran-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran-3073599-2027-01-02?utm_source=rss"
+     }
+    ]
+   },
+   {
     "title": "Alabama man files for bankruptcy 105 minutes after foreclosure auction, fails to get sale reversed",
     "summary": "An Alabama man failed to reverse the $131,500 foreclosure sale of his property after filing for bankruptcy one hour and 45 minutes after the auction ended. A federal district court ruled that the sale was already…",
     "link": "https://timesofindia.indiatimes.com/world/us/an-alabama-mans-property-was-sold-at-a-foreclosure-auction-for-131500-at-110-pm-he-filed-for-bankruptcy-1-hour-45-minutes-later-and-a-judge-has-now-refused-to-undo-the-sale-because-it-was-already-over/articleshow/137190407.cms",
     "source": "Times of India",
     "date": "2027-01-01T23:32:00.000Z"
-   },
-   {
-    "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack",
-    "summary": "Iranian state media reports explosions in Tehran and other cities",
-    "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T23:30:04.000Z"
    },
    {
     "title": "Retired UK Builder Spends £250,000 on Barn Conversion and Appeals, Only to See It Demolished",
@@ -372,25 +396,11 @@
     "date": "2027-01-01T23:30:00.000Z"
    },
    {
-    "title": "Trump confirms US strike on Iran, issues fresh warning to Tehran",
+    "title": "Fresh blasts reported across Iran after Trump warns Tehran against 'misbehaving'",
     "summary": "",
-    "link": "https://www.indiatoday.in/world/story/explosions-rock-tehran-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran-3073599-2027-01-02?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T22:59:04.000Z",
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms"
-     },
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/explosions-heard-in-tehran-isfahan-amid-growing-tensions-with-us-12540109#publisher=newsstand"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece"
-     }
-    ]
+    "link": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:13:13.000Z"
    },
    {
     "title": "U.S. prepares for possible second round of strikes in Cuba, WSJ reports",
@@ -470,13 +480,6 @@
     "date": "2027-01-01T21:32:00.000Z"
    },
    {
-    "title": "Ladder Bridge Rescue: Minnesota couple saves two teens; occupants reach shore safely",
-    "summary": "While returning from Monticello, Minnesota couple Andrew and Gabby Ryski spotted two people stranded atop a car that had broken through Pelican Lake’s ice, about fifteen feet from shore. They used a ladder to help both…",
-    "link": "https://timesofindia.indiatimes.com/world/us/a-minnesota-couple-took-the-back-roads-home-in-a-snowstorm-and-found-two-people-stranded-on-a-car-in-a-frozen-lake-the-husband-turned-the-ladder-in-his-truck-into-a-bridge-to-the-shore/articleshow/137181337.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T21:29:00.000Z"
-   },
-   {
     "title": "Truck explosion in New York City injures eight people",
     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
     "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
@@ -524,6 +527,19 @@
     "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "date": "2027-01-01T18:18:02.000Z"
+   },
+   {
+    "title": "Trump Says Iran Is \"Misbehaving\" But No \"Imminent\" Strikes Planned Against It",
+    "summary": "Asked whether the US planned fresh strikes on Iran, Trump said no action was imminent but expressed frustration with Tehran, which has repeatedly attacked US installations in the region since the war began in February.",
+    "link": "https://www.ndtv.com/world-news/donald-trump-says-iran-is-misbehaving-but-no-imminent-strikes-planned-against-it-12539867#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2027-01-01T18:16:15.000Z",
+    "also": [
+     {
+      "source": "The Hindu",
+      "link": "https://www.thehindu.com/news/international/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/article71878970.ece"
+     }
+    ]
    },
    {
     "title": "Experts discuss global tensions and uncertainty during Trump's presidency",
@@ -581,13 +597,6 @@
     "date": "2027-01-01T17:09:05.000Z"
    },
    {
-    "title": "Train services resume on Benapole routes in Bangladesh after six-day suspension",
-    "summary": "The Benapole Express and Betna Express had remained suspended from December 26 to 31 amid political instability, the Dhaka Tribune newspaper said",
-    "link": "https://www.thehindu.com/news/international/train-services-resume-on-benapole-routes-in-bangladesh-after-six-day-suspension/article71881324.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T17:06:50.000Z"
-   },
-   {
     "title": "Elon Musk Ends 2026 With $953.2 Billion Fortune: 'Bigger Than Argentina's GDP'",
     "summary": "Elon Musk ends 2026 as the richest person with a $953.2 billion fortune, doubling Jeff Bezos's net worth.",
     "link": "https://www.ndtv.com/world-news/elon-musk-ends-2026-with-953-2-billion-fortune-bigger-than-argentinas-gdp-12539719#publisher=newsstand",
@@ -630,18 +639,11 @@
     "date": "2027-01-01T15:55:50.000Z"
    },
    {
-    "title": "In First Message After US Strike, Raul Castro Urges Cubans To Unite",
-    "summary": "While Cubans nervously welcomed 2027 with anti-aircraft guns stationed in central Havana, US President Donald Trump kept up pressure on the Castro family, saying they would have to leave the island.",
-    "link": "https://www.ndtv.com/world-news/in-first-message-after-us-strike-raul-castro-urges-cubans-to-unite-12539544#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-01T15:52:06.000Z"
-   },
-   {
-    "title": "Bangladesh Military Buildup: Chinese Jets, Turkish Helicopters And More Battleships",
-    "summary": "The spree of military acquisitions has led to concerns about Bangladesh's military plans and the purpose and strategy behind these purchases.",
-    "link": "https://www.ndtv.com/world-news/bangladesh-military-buildup-chinese-jets-turkish-helicopters-and-more-battleships-12539531#publisher=newsstand",
-    "source": "NDTV",
-    "date": "2027-01-01T15:49:27.000Z"
+    "title": "Anyone born after 2008 barred from buying cigarettes, tobacco under new law in UK",
+    "summary": "",
+    "link": "https://www.indiatoday.in/world/story/anyone-born-after-2008-will-never-be-allowed-to-buy-cigarettes-or-tobacco-products-under-a-new-law-3073329-2027-01-01?utm_source=rss",
+    "source": "India Today",
+    "date": "2027-01-01T13:31:39.000Z"
    },
    {
     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
@@ -662,6 +664,20 @@
    }
   ],
   "sports": [
+   {
+    "title": "Littler to face Humphries in huge semi-final clash",
+    "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2027-01-02T00:03:42.000Z"
+   },
+   {
+    "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+    "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2027-01-01T23:51:39.000Z"
+   },
    {
     "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
     "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
@@ -689,13 +705,6 @@
     "link": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2027-01-01T22:55:23.000Z"
-   },
-   {
-    "title": "Littler to face Humphries in huge semi-final clash",
-    "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2027-01-01T22:49:28.000Z"
    },
    {
     "title": "I'm happy to have Calvert-Lewin - Farke",
@@ -744,13 +753,6 @@
     "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "date": "2027-01-01T19:08:26.000Z"
-   },
-   {
-    "title": "Swansea boss plans one beer to mark first home win",
-    "summary": "Freyr Alexandersson pledges to allow himself one beer in celebration after registering the first home win of his Swansea City reign.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx244977l9e4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2027-01-01T19:05:32.000Z"
    },
    {
     "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
@@ -1293,6 +1295,13 @@
   ],
   "entertainment": [
    {
+    "title": "PM Narendra Modi invites Rema to visit India in 2027",
+    "summary": "Prime Minister Narendra Modi invited singer Rema to visit India in 2027, promoting exchange between cultures. He praised Rema's reach and urged him to explore folk music in India during his next visit. The PM…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/music/news/pm-narendra-modi-invites-rema-to-visit-india-in-2027-nigerian-singer-says-theres-no-better-way-to-start-the-new-year/articleshow/137236211.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:39:57.000Z"
+   },
+   {
     "title": "Salman Khan's injury sparks concern; producer says 'he fell badly...'",
     "summary": "Salman Khan’s New Year greeting concerned fans after he posted a photograph showing bruising and swelling near his eye. He also shared a picture embracing Iulia Vantur, prompting online speculation about their…",
     "link": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/salman-khan-sparks-concern-as-he-extends-new-year-greetings-with-black-eye-producer-says-he-fell-badly-in-love/articleshow/137234081.cms",
@@ -1565,13 +1574,6 @@
     "date": "2027-01-01T11:03:10.000Z"
    },
    {
-    "title": "Yash and Radhika Pandit share heartwarming family picture on New Year",
-    "summary": "Yash and Radhika Pandit welcomed 2027 with their children on a seaside vacation. In an Instagram post, Yash carried daughter Ayra beside Radhika and son Yatharv. The couple wished followers hope and happiness, urging…",
-    "link": "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/yash-and-radhika-pandit-share-an-adorable-family-picture-with-children-ayra-and-yatharv-as-they-welcome-2027/articleshow/137222367.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T10:58:22.000Z"
-   },
-   {
     "title": "Bigg Boss 20's Mahhi Vij inconsolable after father's death, ex-husband Jay Bhanushali seen by her side",
     "summary": "Jay Bhanushali was by Mahhi Vij’s side after her father died, helping bring his body home for the last rites.",
     "link": "https://www.hindustantimes.com/entertainment/tv/bigg-boss-20-mahhi-vij-inconsolable-after-father-death-ex-husband-jay-bhanushali-seen-by-her-side-in-time-of-grief-101798798831201.html",
@@ -1642,6 +1644,20 @@
     "date": "2027-01-01T21:49:30.000Z"
    },
    {
+    "title": "The need for a robust paternity leave framework in India",
+    "summary": "The Supreme Court’s intervention, fresh policy recommendations, and State-level initiatives point to a growing recognition that childcare is a shared responsibility. But access to paternity leave remains uneven, with…",
+    "link": "https://www.thehindu.com/sci-tech/health/the-need-for-a-robust-paternity-leave-framework-in-india/article71876272.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T20:05:22.000Z"
+   },
+   {
+    "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
+    "summary": "The number of deaths from rabies, however, fell from 34 last year to 29 this year",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T19:19:53.000Z"
+   },
+   {
     "title": "Cardiac surgeon shares 5 ways to protect your heart amid parties and late-night dinners during New Year celebrations",
     "summary": "New Year celebrations will be in full swing over the weekend, but be mindful of your eating and drinking habits, as they may exert stress on your heart.",
     "link": "https://www.hindustantimes.com/lifestyle/health/cardiac-surgeon-shares-5-ways-to-protect-your-heart-amid-parties-and-late-night-dinners-during-new-year-celebrations-101798799705483.html",
@@ -1689,13 +1705,6 @@
     "link": "https://www.thehindu.com/sci-tech/health/south-africa-confirms-zika-virus-in-traveller-from-vietnam/article71879679.ece",
     "source": "The Hindu",
     "date": "2027-01-01T09:25:02.000Z"
-   },
-   {
-    "title": "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
-    "summary": "The number of deaths from rabies, however, fell from 34 last year to 29 this year",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/dog-bite-cases-surge-in-tamil-nadu-salem-district-tops-the-list/article71877016.ece",
-    "source": "The Hindu",
-    "date": "2027-01-01T09:21:48.000Z"
    },
    {
     "title": "Experts share how to increase protein intake in 2027 without drastically changing your everyday Indian diet",
@@ -1856,13 +1865,6 @@
     "link": "https://www.hindustantimes.com/htcity/wellness/the-year-we-maxxed-out-on-wellness-a-look-at-the-health-trends-that-ruled-2026-and-our-feeds-101798700218826.html",
     "source": "Hindustan Times",
     "date": "2026-12-31T07:10:46.000Z"
-   },
-   {
-    "title": "From skinimalism to barrier repair, experts decode the skincare trends that defined the year",
-    "summary": "As 2026 comes to a close, HT Lifestyle reached out to skincare experts to decode the year's biggest beauty trends, from skinimalism to preventive ageing.",
-    "link": "https://www.hindustantimes.com/lifestyle/health/from-skinimalism-to-barrier-repair-experts-decode-the-skincare-trends-that-defined-the-year-101798697260485.html",
-    "source": "Hindustan Times",
-    "date": "2026-12-31T07:01:54.000Z"
    },
    {
     "title": "MBE for campaigner who got menopause on curriculum",
@@ -2507,18 +2509,11 @@
     "date": "2027-01-01T15:37:00.000Z"
    },
    {
-    "title": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months - www.pib.gov.in",
-    "summary": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months www.pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuNnlwV2VWSzdFd05VYTR6aEdDRWhHdWpjT2d5N3p4VHpUQkJsQndxeWV5VS1kM2c2LXdHeS0wT1dpWU1ZbU80VC1XSkN5cmFkenBqV19zU1k5X3dYZ01RVXNFeWt1bFN1SFJB?oc=5",
+    "title": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap - pib.gov.in",
+    "summary": "Second Defence Estates Centenary Lecture focuses on intelligent land management and future roadmap pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUWdfWGY1bVVMMHlCRmRGLUFnZGRqYVJyMDR2QW4zUnNPd3VINmI1T1Z4VVJUWlNsdmNpSEtxSnhaZHJHRnlqeExSZW4wMkNrMHB6THVQSmdBeTNOUnJCTElVQW9qa0JPUkdDeGtWVWxSY3NZV3lOa093MDBwcWpXN2VMTkY?oc=5",
     "source": "PIB via Google News",
-    "date": "2027-01-01T13:32:00.000Z"
-   },
-   {
-    "title": "Doloo Greenfield Airport, Silchar - pib.gov.in",
-    "summary": "Doloo Greenfield Airport, Silchar pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tbXVFTm1zU05jbmhYMXU1bTc0OHRuOEdHNDJZWEVZTVAybE1LeHJpX1BnN1l6cE9LcWdwUnpWaU9nQUVkMTlmZDdDMHVsOUcxeUV6UEpVX292SU1NYmQzM2JjMkVzZ25PenNUVVc5LXZPcUdPQWZJ?oc=5",
-    "source": "PIB via Google News",
-    "date": "2027-01-01T12:41:00.000Z"
+    "date": "2027-01-01T12:29:00.000Z"
    },
    {
     "title": "Chairperson Justice Satish Chandra Sharma (Retd.) writes to Speakers of Lok Sabha, State/UT Legislative Assemblies for nomination of Associate Members - www.pib.gov.in",
@@ -2682,6 +2677,13 @@
     "date": "2026-12-31T23:20:11.000Z"
    },
    {
+    "title": "INDIA- MONGOLIA JOINT MILITARY EXERCISE NOMADIC ELEPHANT COMMENCES AT PITHORAGARH - www.pib.gov.in",
+    "summary": "INDIA- MONGOLIA JOINT MILITARY EXERCISE NOMADIC ELEPHANT COMMENCES AT PITHORAGARH www.pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlOGxvZlNsbndldlExSlNzSGs0VGxvOFpVVVNLZ0N5ZExla3ZwZUhuR18tUGFuTkJITTRVcUNGZTJ5QUhQYlN5eFJpU2dmdFppZ0NMTmU0RllsN1Q5WWwxcUl4T0g3OGc1YkZKb1kyMFdqNm1pdHg2QV9xYXQ?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-31T17:27:00.000Z"
+   },
+   {
     "title": "MeitY–STPI's IGNITE Centre in Dehradun Provides Ready-to-Use Incubation Space and Tech Labs to Industry 4.0 Startups - pib.gov.in",
     "summary": "MeitY–STPI's IGNITE Centre in Dehradun Provides Ready-to-Use Incubation Space and Tech Labs to Industry 4.0 Startups pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV1VyeDlLWTltUVo0YWNFSEtURzFwQ3lpalptM0EwcWhpV0Q0NGhzS0FZRlhwdklBSzNsOEJ0QXVEUXhyV1hEMERNcE9kT0xtampua0FwNEhqUnRLeGxOMEdqbTdDRWhrd1BSdkNDNkZPVGlveFEwOENsTk1MQUJMX2FibGJVQQ?oc=5",
@@ -2731,13 +2733,6 @@
     "date": "2026-12-31T13:02:00.000Z"
    },
    {
-    "title": "Inauguration of Domestic Electrical Appliances Testing Facility, NTH Kolkata - www.pib.gov.in",
-    "summary": "Inauguration of Domestic Electrical Appliances Testing Facility, NTH Kolkata www.pib.gov.in",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KcXRCakZibEJ2LXZrMFlaREpncExHNEczbFF5Q3FNRG9WY2IwdVRfVGtFM0VZdmZXZ1VSb3dFcjY1UjJocG5uSVQ2RTRVcDY3V1k5bjZ5V09icnoxQVJEMzF4Y1VBcHRfNWlZUG9xVVR4czl5ZzNWbFNHdHM?oc=5",
-    "source": "PIB via Google News",
-    "date": "2026-12-31T11:59:00.000Z"
-   },
-   {
     "title": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027 - www.pib.gov.in",
     "summary": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027 www.pib.gov.in",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VOC1GNlM2QnNZOXp6Q01YakdYZFM0Qmw2bVpIbC1paFNBczlJYWNCSldlY3EyRzBkTUdueXNsZkZMaTI2MlBNLUdzYUJxMW5GcjlCZjhnVmJNdTdMYkg3d2ctNlZ3UC1HZ3cw?oc=5",
@@ -2766,11 +2761,18 @@
     "date": "2026-12-31T10:44:00.000Z"
    },
    {
-    "title": "Digital India Drives Inclusive Growth: Aadhaar, UPI and DigiLocker Transform Citizen-Centric Governance Across the Country - Press Information Bureau",
-    "summary": "Digital India Drives Inclusive Growth: Aadhaar, UPI and DigiLocker Transform Citizen-Centric Governance Across the Country Press Information Bureau",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96Z2xFY0E5NlRoaURHY3FPajlTVkp0TERnMXF6N2VhaHRVMG9ua1NfTGpyUGlGemU0ZFhWb2dodS1iR0h6MGtDTjhCQ25venNpRFBBeGxsZzJjU1NzdHdhNEJuTktCR3pGYU9v?oc=5",
+    "title": "Ten Years of Pradhan Mantri Matru Vandana Yojana - Press Information Bureau",
+    "summary": "Ten Years of Pradhan Mantri Matru Vandana Yojana Press Information Bureau",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YMnczY3pzX3dlMWcxRzNYV3owNV9zX2QtcUN1ZlREMk1fc1NpX2M0NENuZkNUemlmMFNFUVE0Mm5NcGItNEJVRVFvQWxHSDJWenpWLXJhQjJDNFhuNFBETmptWExONlB1SGRj?oc=5",
     "source": "PIB via Google News",
-    "date": "2026-12-31T10:26:00.000Z"
+    "date": "2026-12-31T08:28:00.000Z"
+   },
+   {
+    "title": "India’s Services Sector - www.pib.gov.in",
+    "summary": "India’s Services Sector www.pib.gov.in",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfUlBQNy1sblhXUlcyR2lBUEhJbFB3eUZ5dkpNVlBJeXNyWU5ZYzV1QkctY3NaT3pFWnBnSlplV2ZvX1ZMcGRVeW9ZVmt1bEM1aXBLSmV1QndYLWk2NTl3LWNCdDZvU2FVT2pGMlNoY0QzYlJuaGU1ZFFQRll1dw?oc=5",
+    "source": "PIB via Google News",
+    "date": "2026-12-31T08:20:00.000Z"
    }
   ],
   "tourism": [
@@ -3278,6 +3280,13 @@
   ],
   "city-bengaluru": [
    {
+    "title": "Civic workers clear 10 tonnes of New Year’s Eve waste by 7am in Bengaluru",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/bengaluru/civic-workers-clear-10-tonnes-of-new-years-eve-waste-by-7am-in-bengaluru/articleshow/137232843.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T00:02:00.000Z"
+   },
+   {
     "title": "Karnataka seeks Rs 2,000-crore World Bank loan for electric bus project",
     "summary": "",
     "link": "https://timesofindia.indiatimes.com/city/bengaluru/karnataka-seeks-rs-2000-crore-world-bank-loan-for-electric-bus-project/articleshow/137232665.cms",
@@ -3488,13 +3497,6 @@
     "date": "2027-01-01T00:26:00.000Z"
    },
    {
-    "title": "Tumkuru subway works: 9 rail services from Bengaluru cancelled",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/bengaluru/tumkuru-subway-works-9-rail-services-from-bengaluru-cancelled/articleshow/137208663.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T21:10:00.000Z"
-   },
-   {
     "title": "As ‘lavender flowers’ bloom on Bengaluru’s outskirts, so does the income of farmers",
     "summary": "These vibrant flowers have drawn crowds of photography enthusiasts and social media influencers, eager to capture videos and also some flowers back home.",
     "link": "https://www.thehindu.com/news/national/karnataka/as-lavender-flowers-bloom-on-bengalurus-outskirts-so-does-the-income-of-farmers/article71869158.ece",
@@ -3559,6 +3561,55 @@
    }
   ],
   "city-chennai": [
+   {
+    "title": "Bacteria found in Tamil Nadu cattle may pose risk to human health: Study",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/bacteria-found-in-tamil-nadu-cattle-may-pose-risk-to-human-health-study/articleshow/137232847.cms",
+    "source": "Times of India",
+    "date": "2027-01-02T00:02:00.000Z"
+   },
+   {
+    "title": "Panchayat areas near Tambaram struggle with decade-old garbage menace",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/panchayat-areas-near-tambaram-struggle-with-decade-old-garbage-menace/articleshow/137232761.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:58:00.000Z"
+   },
+   {
+    "title": "62-year-old worker dies after suffering head injury in open lift",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/62-year-old-worker-dies-after-suffering-head-injury-in-open-lift/articleshow/137232828.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:46:00.000Z"
+   },
+   {
+    "title": "TASMAC delays bar tender again, leaving customers with run-down bars",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/tasmac-delays-bar-tender-again-leaving-customers-with-run-down-bars/articleshow/137232789.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:45:00.000Z"
+   },
+   {
+    "title": "Parkour goes beyond sport, helps children with disabilities and seniors",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/parkour-goes-beyond-sport-helps-children-with-disabilities-and-seniors/articleshow/137232726.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:41:00.000Z"
+   },
+   {
+    "title": "Vijay announces Pongal bonus for govt employees",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/vijay-announces-pongal-bonus-for-govt-employees/articleshow/137232716.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:39:00.000Z"
+   },
+   {
+    "title": "Drought-hit TN faces double whammy as Rs 876 cr in job scheme wage pile up",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/chennai/drought-hit-tn-faces-double-whammy-as-rs-876-cr-in-job-scheme-wage-pile-up/articleshow/137232714.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:39:00.000Z"
+   },
    {
     "title": "Udhayanidhi, Anbumani slam TVK govt over gang rape of UP minor in Thanjavur",
     "summary": "",
@@ -3789,58 +3840,23 @@
     "link": "https://timesofindia.indiatimes.com/city/chennai/murders-fall-but-road-deaths-rise-in-chennai-in-2026/articleshow/137208362.cms",
     "source": "Times of India",
     "date": "2026-12-31T20:29:00.000Z"
-   },
-   {
-    "title": "Stalin flays Vijay for transferring water supply portfolio to Aadhav Arjuna amid drought crisis",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/stalin-flays-vijay-for-transferring-water-supply-portfolio-to-aadhav-arjuna-amid-drought-crisis/articleshow/137208234.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T20:10:00.000Z"
-   },
-   {
-    "title": "DMK moves privilege notice against two ministers derogatory remarks against LOP",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/dmk-moves-privilege-notice-against-two-ministers-derogatory-remarks-against-lop/articleshow/137207959.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:48:00.000Z"
-   },
-   {
-    "title": "14 NH projects worth ₹7,846 cr missed deadlines in 7 months of TVK rule: DMK MP Wilson",
-    "summary": "‘Land not handed over. Line clearance not given. Files not moving’",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/14-nh-projects-worth-7846-cr-missed-deadlines-in-7-months-of-tvk-rule-dmk-mp-wilson/articleshow/137207882.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:15:00.000Z"
-   },
-   {
-    "title": "Drought-hit farmers in Tamil Nadu get 12-month loan moratorium",
-    "summary": "Repayment Window Of Up To 5 Years",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/drought-hit-farmers-in-tamil-nadu-get-12-month-loan-moratorium/articleshow/137207841.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:13:00.000Z"
-   },
-   {
-    "title": "Koyambedu onions cheap, but city pays up to ₹60/kg",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/koyambedu-onions-cheap-but-city-pays-up-to-60/kg/articleshow/137207814.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T19:12:00.000Z"
-   },
-   {
-    "title": "Driver suffers seizure behind wheel, MTC bus runs amok on Chennai's Radial Road, kills 2 pedestrians and damages 11 vehicles",
-    "summary": "An MTC bus ran out of control on Pallavaram-Thoraipakkam Radial Road in Velachery Thursday evening. Two pedestrians died while several others were injured and vehicles were damaged during the accident. Police said…",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/driver-suffers-seizure-behind-wheel-mtc-bus-runs-amok-on-chennais-radial-road-kills-2-pedestrians-and-damages-11-vehicles/articleshow/137206784.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T17:31:35.000Z"
-   },
-   {
-    "title": "Chennai suburban rail timetable changes from January 1: 13 trains on Arakkonam, Sullurupeta and Chengalpet routes affected",
-    "summary": "Southern Railway will revise 13 suburban train service timings in Chennai Division from January 1 under its new timetable. Changes will affect routes linking Chennai Central with Arakkonam and Sullurupeta, and Chennai…",
-    "link": "https://timesofindia.indiatimes.com/city/chennai/chennai-suburban-rail-timetable-changes-from-january-1-13-trains-on-arakkonam-sullurupeta-and-chengalpet-routes-affected/articleshow/137204746.cms",
-    "source": "Times of India",
-    "date": "2026-12-31T15:31:43.000Z"
    }
   ],
   "city-kolkata": [
+   {
+    "title": "Man detained in Dinhata for posing as food safety official",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/man-detained-in-dinhata-for-posing-as-food-safety-official/articleshow/137232763.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:58:00.000Z"
+   },
+   {
+    "title": "CM threat case: Cops claim Pakistan, Bangladesh links in accused trucker’s social accounts",
+    "summary": "",
+    "link": "https://timesofindia.indiatimes.com/city/kolkata/cm-threat-case-cops-claim-pakistan-bangladesh-links-in-accused-truckers-social-accounts/articleshow/137232826.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:46:00.000Z"
+   },
    {
     "title": "Govt allows departments to sanction 80% of budget for state schemes",
     "summary": "",
@@ -3987,20 +4003,6 @@
     "link": "https://timesofindia.indiatimes.com/city/kolkata/orange-line-run-from-beleghata-to-it-centre-gets-crs-approval/articleshow/137228715.cms",
     "source": "Times of India",
     "date": "2027-01-01T15:56:54.000Z"
-   },
-   {
-    "title": "Man found hanging, wife found with charger wire around neck",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/man-found-hanging-wife-found-with-charger-wire-around-neck/articleshow/137228645.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T15:55:39.000Z"
-   },
-   {
-    "title": "Edu dept tightens norms for school admission",
-    "summary": "",
-    "link": "https://timesofindia.indiatimes.com/city/kolkata/edu-dept-tightens-norms-for-school-admission/articleshow/137228739.cms",
-    "source": "Times of India",
-    "date": "2027-01-01T15:53:19.000Z"
    },
    {
     "title": "Tiger that strayed into West Bengal’s Purulia district remains elusive",
@@ -4540,31 +4542,6 @@
   ],
   "flash": [
    {
-    "title": "Trump confirms US strike on Iran, issues fresh warning to Tehran",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/explosions-rock-tehran-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran-3073599-2027-01-02?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T22:59:04.000Z",
-    "category": "international",
-    "papers": 4,
-    "also": [
-     {
-      "source": "Times of India",
-      "link": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms"
-     },
-     {
-      "source": "NDTV",
-      "link": "https://www.ndtv.com/world-news/explosions-heard-in-tehran-isfahan-amid-growing-tensions-with-us-12540109#publisher=newsstand"
-     },
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece"
-     }
-    ],
-    "top": true,
-    "brief": "Media reports claimed that the United States and Israel launched fresh strikes on Iran. However, President Trump stated that no military action was imminent, despite his frustration with Tehran."
-   },
-   {
     "title": "Gaza sees deadliest day since Eisenkot took power as Israeli strikes kill 20",
     "summary": "",
     "link": "https://www.indiatoday.in/world/story/israeli-attacks-leave-20-dead-in-gaza-deadliest-day-since-eisenkot-took-office-3073595-2027-01-02?utm_source=rss",
@@ -4665,6 +4642,27 @@
     "brief": "A new pre-teaser for the upcoming film Spirit was released at midnight to mark the New Year. The Sandeep Reddy Vanga film stars Prabhas and Triptii Dimri as intense lovers."
    },
    {
+    "title": "U.S., Israel launch fresh strikes on Iran",
+    "summary": "The extent of the apparent strikes or their targets were not immediately clear",
+    "link": "https://www.thehindu.com/news/international/usa-america-israel-strike-iran-updates-january-2-2027/article71881676.ece",
+    "source": "The Hindu",
+    "date": "2027-01-01T23:41:52.000Z",
+    "category": "international",
+    "papers": 3,
+    "also": [
+     {
+      "source": "NDTV",
+      "link": "https://www.ndtv.com/world-news/explosions-heard-in-tehran-isfahan-amid-growing-tensions-with-us-12540109#publisher=newsstand"
+     },
+     {
+      "source": "India Today",
+      "link": "https://www.indiatoday.in/world/story/explosions-rock-tehran-as-reports-emerge-of-fresh-us-israeli-strikes-on-iran-3073599-2027-01-02?utm_source=rss"
+     }
+    ],
+    "top": true,
+    "brief": "Media reports claimed that the United States and Israel launched fresh strikes on Iran. However, President Trump stated that no military action was imminent, despite his frustration with Tehran."
+   },
+   {
     "title": "Salman Khan shares bruised-eye pic after affectionate Iulia Vantur photo, fans react",
     "summary": "",
     "link": "https://www.indiatoday.in/movies/celebrities/story/salman-khan-bruised-eye-photo-iulia-vantur-hug-fan-reactions-3073487-2027-01-01?utm_source=rss",
@@ -4686,42 +4684,44 @@
     "brief": "Bollywood actors Shah Rukh Khan and Salman Khan shared updates with their fans on New Year's Day. Shah Rukh Khan posted a photo with Suhana, while Salman Khan shared pictures involving Iulia Vantur and his bruised face."
    },
    {
-    "title": "One dead, five injured as Awami League activists clash with forces in Bangladesh",
-    "summary": "",
-    "link": "https://www.indiatoday.in/world/story/one-killed-five-injured-in-clash-between-awami-league-activists-and-security-forces-in-bangladesh-3073597-2027-01-02?utm_source=rss",
-    "source": "India Today",
-    "date": "2027-01-01T23:43:13.000Z",
-    "also": [
-     {
-      "source": "The Hindu",
-      "link": "https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece"
-     }
-    ],
+    "title": "U.S.-Israel strikes on Iran LIVE updates: Trump says U.S. struck Iran in missile, aerial and drone attack; Iran's armed forces 'firing at targets'",
+    "summary": "Iranian state media reports explosions in Tehran and other cities",
+    "link": "https://www.thehindu.com/news/international/us-america-trump-israel-strikes-on-iran-on-january-2-2027-toll-updates/article71881679.ece",
+    "source": "The Hindu",
+    "date": "2027-01-02T00:08:34.000Z",
     "category": "international"
    },
    {
-    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "date": "2027-01-01T23:42:46.000Z",
+    "title": "Littler to face Humphries in huge semi-final clash",
+    "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "date": "2027-01-02T00:03:42.000Z",
+    "category": "sports"
+   },
+   {
+    "title": "US, Israel, Iran War Live News Updates: Trump Says US, Israel Launched Joint Campaign Against Iran",
+    "summary": "US, Israel, Iran War Live News Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US",
+    "link": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168#publisher=newsstand",
+    "source": "NDTV",
+    "date": "2027-01-02T00:03:30.000Z",
     "category": "international"
    },
    {
-    "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-    "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+    "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+    "summary": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
-    "date": "2027-01-01T23:17:56.000Z",
+    "date": "2027-01-01T23:51:39.000Z",
     "category": "sports"
    },
    {
-    "title": "Knight shines as Gloucester beat Bristol in snow",
-    "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxx248y7d0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "date": "2027-01-01T23:06:34.000Z",
-    "category": "sports"
+    "title": "PM Narendra Modi invites Rema to visit India in 2027",
+    "summary": "Prime Minister Narendra Modi invited singer Rema to visit India in 2027, promoting exchange between cultures. He praised Rema's reach and urged him to explore folk music in India during his next visit. The PM…",
+    "link": "https://timesofindia.indiatimes.com/entertainment/english/music/news/pm-narendra-modi-invites-rema-to-visit-india-in-2027-nigerian-singer-says-theres-no-better-way-to-start-the-new-year/articleshow/137236211.cms",
+    "source": "Times of India",
+    "date": "2027-01-01T23:39:57.000Z",
+    "category": "entertainment"
    },
    {
     "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
@@ -4788,12 +4788,12 @@
     "category": "national"
    },
    {
-    "title": "Sangita Kalanidhi conferred on veena exponent Jayanthi Kumaresh",
-    "summary": "Jayanthi Kumaresh announces launch of Saraswathi Veena Research Grant, jointly with the Music Academy",
-    "link": "https://www.thehindu.com/entertainment/music/sangita-kalanidhi-conferred-on-veena-exponent-jayanthi-kumaresh/article71881130.ece",
+    "title": "The need for a robust paternity leave framework in India",
+    "summary": "The Supreme Court’s intervention, fresh policy recommendations, and State-level initiatives point to a growing recognition that childcare is a shared responsibility. But access to paternity leave remains uneven, with…",
+    "link": "https://www.thehindu.com/sci-tech/health/the-need-for-a-robust-paternity-leave-framework-in-india/article71876272.ece",
     "source": "The Hindu",
-    "date": "2027-01-01T18:55:36.000Z",
-    "category": "entertainment"
+    "date": "2027-01-01T20:05:22.000Z",
+    "category": "health"
    },
    {
     "title": "Photo Album - www.pib.gov.in",
@@ -4810,14 +4810,6 @@
     "source": "PIB via Google News",
     "date": "2027-01-01T15:37:00.000Z",
     "category": "govt"
-   },
-   {
-    "title": "Cardiac surgeon shares 5 ways to protect your heart amid parties and late-night dinners during New Year celebrations",
-    "summary": "New Year celebrations will be in full swing over the weekend, but be mindful of your eating and drinking habits, as they may exert stress on your heart.",
-    "link": "https://www.hindustantimes.com/lifestyle/health/cardiac-surgeon-shares-5-ways-to-protect-your-heart-amid-parties-and-late-night-dinners-during-new-year-celebrations-101798799705483.html",
-    "source": "Hindustan Times",
-    "date": "2027-01-01T12:31:58.000Z",
-    "category": "health"
    }
   ]
  },
